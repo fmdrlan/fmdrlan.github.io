@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-21",
   "windowDays": 30,
   "journals": [
     {
@@ -35,585 +35,811 @@
       "name": "BJGP"
     }
   ],
-  "count": 50,
+  "count": 52,
   "articles": [
     {
-      "pmid": "43183190",
-      "title": "Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia",
-      "journal": "NEJM",
-      "category": "四大綜合",
-      "date": "2026 Dec 13",
-      "sortDate": "2026-12-13",
-      "authors": "Wouters BJ, Döhner H, Gradowska PL, Récher C, Marlton P, Peterlin P, Fiedler W, Pigneux A, et al.",
-      "abstract": [
-        {
-          "label": "BACKGROUND",
-          "text": "The feasibility of adding ivosidenib, an isocitrate dehydrogenase 1 (IDH1) inhibitor, to intensive chemotherapy was shown previously in patients with newly diagnosed IDH1-mutant acute myeloid leukemia (AML).",
-          "labelZh": "背景",
-          "textZh": "先前已在初診為 IDH1 突變急性骨髓性白血病 (AML) 的患者中，證實將異檸檬酸脫氫酶 1 (IDH1) 抑制劑 Ivosidenib 加入強化化療的可行性。"
-        },
-        {
-          "label": "METHODS",
-          "text": "In this phase 3, double-blind, placebo-controlled trial, we enrolled patients with newly diagnosed IDH1-mutant AML or myelodysplastic syndrome (MDS) with excess blasts 2 who were eligible for intensive chemotherapy. Patients were randomly assigned in a 1:1 ratio to receive oral ivosidenib (500 mg once daily) or placebo alongside induction chemotherapy, followed by consolidation therapy and then single-agent maintenance therapy (with ivosidenib or placebo). Consolidation therapy consisted of chemotherapy (alongside ivosidenib or placebo) or hematopoietic-cell transplantation. The primary end point (event-free survival) and key secondary end point (overall survival) were tested for significance after a prespecified number of events had occurred and 12 months after the last patient underwent randomization, respectively.",
-          "labelZh": "方法",
-          "textZh": "在這項第 3 期、雙盲、安慰劑對照試驗中，我們招募了新診斷為 IDH1 突變 AML 或伴過度原始細胞 2 的骨髓增生異常症候群 (MDS) 的患者，這些患者符合接受強化化療的條件。患者以 1:1 的比例被隨機分配接受口服 ivosidenib（每日一次，每次 500 毫克）或安慰劑，同時進行誘導化療，接著進行鞏固治療，然後進行單一藥物維持治療（使用 ivosidenib 或安慰劑）。鞏固治療包括化療（合併 ivosidenib 或安慰劑）或造血幹細胞移植。在發生預先指定的事件數後，以及在最後一位患者接受隨機分組後 12 個月，分別對主要終點（無事件存活期）和關鍵次要終點（整體存活期）進行顯著性檢測。"
-        },
-        {
-          "label": "RESULTS",
-          "text": "In total, 487 patients underwent randomization (244 were assigned to receive ivosidenib and 243 to receive placebo). Event-free and overall survival significantly favored ivosidenib. The median follow-up was 24.4 and 35.9 months, respectively. The hazard ratio for a primary end-point event was 0.32 (95% CI, 0.23 to 0.44; P<0.001), and the estimated event-free survival at 2 years was 73.5% (95% confidence interval [CI], 66.7 to 79.1) with ivosidenib and 34.7% (95% CI, 27.7 to 41.7) with placebo. The hazard ratio for death was 0.49 (95% CI, 0.35 to 0.68; P<0.001), and the estimated overall survival at 3 years was 76.8% (95% CI, 70.6 to 81.9) with ivosidenib and 56.8% (95% CI, 49.7 to 63.3) with placebo. In both groups, the most frequently reported adverse events of grade 3 or higher were hematologic.",
-          "labelZh": "結果",
-          "textZh": "共有 487 名患者接受隨機分組（244 名患者被分配接受 ivosidenib 治療，243 名患者被分配接受安慰劑治療）。無事件存活期和整體存活期明顯傾向於 ivosidenib。中位數追蹤期分別為 24.4 個月和 35.9 個月。主要終點事件的風險比為 0.32（95% CI，0.23 至 0.44；P<0.001），使用 ivosidenib 的 2 年估計無事件存活率為 73.5%（95% 信賴區間 [CI]，66.7 至 79.1），使用安慰劑的 2 年估計無事件存活率為 34.7%（95% CI，27.7 至 41.7）。死亡的風險比為 0.49 (95% CI, 0.35 至 0.68；P<0.001)，使用 ivosidenib 的 3 年估計整體存活率為 76.8% (95% CI, 70.6 至 81.9)，使用安慰劑的 3 年估計整體存活率為 56.8% (95% CI, 49.7 至 63.3)。在兩組中，最常報告的第 3 級或以上不良事件是血液學方面的不良事件。"
-        },
-        {
-          "label": "CONCLUSIONS",
-          "text": "In this phase 3 trial, adding ivosidenib to intensive chemotherapy improved event-free survival and overall survival among patients with newly diagnosed IDH1-mutant AML or MDS with excess blasts 2. (Funded by Servier; HOVON150/AMLSG29-18 ClinicalTrials.gov number, NCT03839771; EudraCT number, 2018-000451-41; EU Clinical Trials Register number, 2022-502832-37-00.).",
-          "labelZh": "結論",
-          "textZh": "在這項第 3 期試驗中，在強化化療中合併使用 Ivosidenib，改善了新診斷為 IDH1 突變型 AML 或伴過度原始細胞增生的 MDS 患者的無事件存活期與整體存活期2。（由 Servier 贊助；HOVON150/AMLSG29-18 ClinicalTrials.gov 編號，NCT03839771；EudraCT 編號，2018-000451-41；歐盟臨床試驗登記編號，2022-502832-37-00）。"
-        }
-      ],
-      "doi": "10.1056/NEJMoa2612594",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43183190/",
-      "titleZh": "Ivosidenib 與強化性化療用於 IDH1 突變的急性骨髓性白血病"
-    },
-    {
-      "pmid": "43181264",
-      "title": "Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial",
+      "pmid": "43112881",
+      "title": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials",
       "journal": "Lancet",
       "category": "四大綜合",
-      "date": "2026 Dec 13",
-      "sortDate": "2026-12-13",
-      "authors": "Williams TN, Amorut D, Ongodia P, Connon R, Okalebo CB, Abeso J, Alaroker F, Asio S, et al.",
+      "date": "2027 Dec 19",
+      "sortDate": "2027-12-19",
+      "authors": "Gold LS, Hong HC, Simpson E, Mendes-Bastos P, Magnolo N, Reguiai Z, Igawa K, Kabashima K, et al.",
       "abstract": [
         {
           "label": "BACKGROUND",
-          "text": "Malaria causes substantial morbidity and mortality in children with sickle cell anaemia in sub-Saharan Africa. Monthly sulfadoxine-pyrimethamine is often recommended for chemoprevention but increasing Plasmodium falciparum antifolate resistance might limit the drug's effectiveness. We therefore aimed to compare dihydroartemisinin-piperaquine with sulphonamide-based chemoprevention.",
+          "text": "Amlitelimab (SAR445229) is a fully human, non-depleting, anti-OX40 ligand (OX40L) monoclonal antibody that blocks OX40L during the inflammatory prequel, which is upstream of T-cell expansion and inflammatory cytokine production in atopic dermatitis. COAST-1 and COAST-2 were pivotal phase 3, replicate trials evaluating the efficacy and safety of amlitelimab monotherapy in moderate-to-severe atopic dermatitis.",
           "labelZh": "背景",
-          "textZh": "在撒哈拉以南非洲地區，瘧疾導致鐮狀細胞性貧血兒童的發病率和死亡率顯著上升。每月服用磺胺多辛-乙胺嘧啶通常被推薦用於化學預防，但惡性瘧原蟲對抗葉酸的抗藥性日益增強，可能會限制該藥物的療效。因此，我們的目標是比較雙氫青蒿素-哌 ക് 奎因與磺胺類化學預防。"
+          "textZh": "Amlitelimab (SAR445229) 是一種全人類、非消耗性、抗 OX40 配體 (OX40L) 的單株抗體，可在發炎前階段阻斷 OX40L，該階段位於異位性皮膚炎中 T 細胞增生和發炎性細胞激素產生的上游。COAST-1 和 COAST-2 是樞紐性第 3 期重複試驗，旨在評估 amlitelimab 單一療法對中重度異位性皮膚炎的療效和安全性。"
         },
         {
           "label": "METHODS",
-          "text": "H-PRIME is a multicentre, phase 3, open-label, 2 ×2 × 2 factorial, randomised controlled trial in eastern Uganda. Children aged 1-10 years with laboratory-confirmed sickle cell anaemia were randomly assigned (1:1) to malaria chemoprevention with either weekly oral dihydroartemisinin-piperaquine or monthly oral sulfadoxine-pyrimethamine (standard of care in Uganda). Participants were also randomly assigned to oral hydroxyurea at a higher dose versus a lower dose and bacterial chemoprevention with twice-daily oral penicillin V versus once-daily oral co-trimoxazole. To avoid prescribing two similar sulphonamide-based drugs, children randomly assigned to both sulfadoxine-pyrimethamine and co-trimoxazole received co-trimoxazole alone. The primary outcome was malaria-associated hospital admission. In intention-to-treat analyses, we used negative binomial regression to estimate rate ratios (RRs) and linear regression to estimate mean changes, adjusted for weight-band, site, and factorial randomisations. H-PRIME is registered with ISRCTN, ISRCTN15724013, and PACTR, PACTR202401802272880, and is ongoing.",
+          "text": "COAST-1 and COAST-2 were 24-week, randomised, double-blind, placebo-controlled phase 3 trials conducted at 127 and 139 centres (hospitals and outpatient clinics) across 15 and 16 countries, respectively. Eligible participants were aged 12 years or older with a confirmed atopic dermatitis diagnosis (per American Academy of Dermatology Consensus Criteria) for at least 1 year before study entry and with moderate-to-severe disease defined by an Eczema Area and Severity Index (EASI) score of at least 16 points, validated Investigator Global Assessment for Atopic Dermatitis (vIGA-AD) score of 3 (moderate) or 4 (severe), at least 10% affected body surface area, and weekly average of daily Peak Pruritus Numerical Rating Scale scores of at least 4. Participants were randomly assigned 2:1:1 to receive subcutaneous amlitelimab every 4 weeks with a loading dose, every 12 weeks with a loading dose, or placebo for 24 weeks. Amlitelimab was given as a 500 mg loading dose followed by 250 mg subsequent doses for patients weighing more than 40 kg or as a 250 mg loading dose followed by 125 mg subsequent doses for patients weighing between 25 and 40 kg. Randomisation was stratified by age (adolescents 12-17 years; adults ≥18 years), and within adults by geographical region, baseline atopic dermatitis severity (vIGA-AD score of 3 or 4), and previous systemic therapy for atopic dermatitis. The primary endpoint for the USA and US reference countries (non-responder imputation) was the proportion of participants with a vIGA-AD score of 0 or 1 (clear skin or almost clear skin), with an improvement from baseline of 2 or more points at week 24. This endpoint, together with the proportion of participants with at least 75% improvement in EASI score (EASI-75) at week 24 were the coprimary endpoints for EU, EU reference countries, and Japan (treatment policy analysis). Efficacy analyses were conducted in the intention-to-treat population; safety analyses included all participants who received at least one dose of the study treatment. The complete trials were registered on ClinicalTrials.gov (COAST-1: NCT06130566; and COAST-2: NCT06181435).",
           "labelZh": "方法",
-          "textZh": "H-PRIME 是一項在烏干達東部進行的多中心、第 3 期、開放標籤、2 ×2 × 2 因子設計的隨機對照試驗。經實驗室證實患有鐮狀細胞性貧血的 1 至 10 歲兒童被隨機分配（1:1）接受瘧疾化學預防，方法是每週口服二氫青蒿素-哌夸磷或每月口服磺胺多辛-乙胺嘧啶（烏干達的標準治療）。參與者也被隨機分配至高劑量與低劑量口服羥基脲組，以及每日兩次口服青黴素 V 與每日一次口服複方新諾明之細菌化學預防組。為了避免同時開立兩種類似的磺胺類藥物，被隨機分配至磺胺多辛-乙胺嘧啶組和複方新諾明組的兒童僅接受複方新諾明治療。主要療效指標是與瘧疾相關的住院次數。在意圖治療分析中，我們使用負二項式迴歸來估計發生率比（RR），並使用線性迴歸來估計平均變化，並根據體重區間、研究中心和因子隨機分配進行調整。H-PRIME 已在 ISRCTN（ISRCTN15724013）和 PACTR（PACTR202401802272880）註冊，目前仍在進行中。"
+          "textZh": "COAST-1 和 COAST-2 是為期 24 週的隨機、雙盲、安慰劑對照的第 3 期試驗，分別在 15 和 16 個國家的 127 和 139 個中心（醫院和門診）進行。符合條件的參與者年齡為 12 歲或以上，在進入研究前至少 1 年已確診患有異位性皮膚炎（根據美國皮膚科醫學會共識標準），且患有中度至重度疾病，其定義為濕疹面積與嚴重度指數 (EASI) 分數至少為 16 分、經驗證的異位性皮膚炎研究者整體評估 (vIGA-AD) 分數為 3 分（中度）或 4 分（重度）、受影響的體表面積至少為 10%，以及每日峰值搔癢數值評分量表分數的每週平均值至少為 4 分。參與者以 2:1:1 的比例隨機分配，接受每 4 週一次皮下注射 amlitelimab（含負荷劑量）、每 12 週一次皮下注射 amlitelimab（含負荷劑量）或 24 週的安慰劑。對於體重超過 40 公斤的患者，Amlitelimab 以 500 毫克的負載劑量給藥，隨後以 250 毫克的劑量持續給藥；對於體重介於 25 至 40 公斤的患者，則以 250 毫克的負載劑量給藥，隨後以 125 毫克的劑量持續給藥。隨機分組依年齡（青少年 12-17 歲；成人 ≥18 歲）進行分層，成人組則依地理區域、基線期異位性皮膚炎嚴重程度（vIGA-AD 分數為 3 或 4）以及既往異位性皮膚炎全身性治療進行分層。美國及美國參考國家（非反應者填補）的主要療效指標是"
         },
         {
           "label": "FINDINGS",
-          "text": "Between Jan 16, 2024, and June 18, 2025, we screened 2352 participants, of whom 1801 were randomly assigned. Six participants were excluded after randomisation; therefore, 1795 received treatment (893 [50%] were female, 902 [50%] were male, and the median age was 5 years [IQR 3-7]). At the fourth interim analysis, the randomisation to malaria prevention was stopped early for efficacy. Median follow-up was 21 months (IQR 18-24). Malaria-associated hospital admissions were lower in children randomly assigned to dihydroartemisinin-piperaquine than to sulfadoxine-pyrimethamine (120 vs 260 events; seven vs 16 per 100 child-years; RR 0·45 [95% CI 0·34-0·60]; p<0·0001), with no evidence of interaction by other factorial allocations (hydroxyurea heterogeneity p=0·89 and antibiotic heterogeneity p=0·47), age (heterogeneity p=0·94), or follow-up time (heterogeneity p=0·77). Dihydroartemisinin-piperaquine also reduced all-cause hospital admissions (RR 0·69 [0·57-0·83]) and there was no evidence of differences in mortality (hazard ratio 0·64 [0·34-1·19]). In an ECG substudy, conducted in 200 children at only one of the sites, no clinically important cardiac safety signal was identified with dihydroartemisinin-piperaquine (adjusted between-group difference in change in rate-corrected QT intervals using Fridericia's correction at 12 months +2 ms [95% CI -3 to 7 ms]; p=0·43). Follow-up for the remaining randomisations is still ongoing.",
+          "text": "COAST-1 enrolled 601 (320 [53%] male and 281 [47%] female) participants between Nov 22, 2023, and Feb 4, 2025: 298 to 4-weekly amlitelimab, 151 to 12-weekly amlitelimab, and 152 to placebo. COAST-2 enrolled 589 participants (321 [54%] male and 268 [46%] female) between Jan 18, 2024, and June 11, 2025: 292 to 4-weekly amlitelimab, 148 to 12-weekly amlitelimab, and 149 to placebo. The primary endpoint was met in both trials in the non-responder imputation analysis.In COAST-1, 63 (21%) and 34 (23%) participants in the 4-weekly and 12-weekly amlitelimab groups, respectively, had a vIGA-AD score of 0 or 1 at week 24 compared with 14 (9%) participants in the placebo group (percentage difference vs placebo: 10·9% [95% CI 4·4-17·4] for 4-weekly amlitelimab, p=0·0033; 12·7% [4·6-20·9] for 12-weekly amlitelimab, p=0·0029). In COAST-2, 74 (25%) and 38 (26%) participants in the 4-weekly and 12-weekly amlitelimab groups had a vIGA-AD score of 0 or 1 at week 24, respectively, compared with 22 (15%) participants in the placebo group (percentage difference vs placebo: 4-weekly amlitelimab 10·0% [95% CI 2·5-17·4], p=0·015; 12-weekly amlitelimab 10·9% [1·7-20·1], p=0·020). In the treatment policy analysis, the coprimary endpoints were met at week 24 in COAST-1: 79 (27%) of participants in the 4-weekly and 44 (29%) participants in the 12-weekly amlitelimab groups versus 16 (11%) participants in the placebo group had a vIGA-AD score of 0 or 1 (percentage difference vs placebo: 15·2 [8·23-22·23] for 4-weekly amlitelimab, p=0·0002; 18·1 [9·28-26·90] for 12-weekly amlitelimab; p<0·0001), and 137 (46%) and 76 (50%) versus 42 (28%) participants, respectively, had EASI-75 (percentage difference vs placebo: 16·8 [7·67-25·91] for 4-weekly amlitelimab, p=0·0006; 22·3 [11·69-32·82] for 12-weekly amlitelimab, p<0·0001). In COAST-2, the coprimary endpoints were not met: 84 (29%) and 41 (28%) participants in the 4-weekly and 12-weekly amlitelimab groups, respectively, had a vIGA-AD score of 0 or 1 at week 24 compared with 28 (19%) participants in the placebo group (percentage difference vs placebo: 9·4 [1·32 to 17·42] for 4-weekly amlitelimab, p=0·031; 9·0 [-0·70 to 18·61] for 12-weekly amlitelimab, p=0·068), and 145 (50%) of patients in the 4-weekly and 68 [46%] in the 12-weekly amlitelimab groups, respectively, had EASI-75 at week 24 versus 45 (30%) participants in the placebo group (percentage difference vs placebo: 18·9 [9·80 to 28·01] for 4-weekly amlitelimab, p=0·0001; 14·9 [4·17 to 25·72] for 12-weekly amlitelimab, p=0·0066). Incidences of treatment-emergent adverse events were generally similar across amlitelimab and placebo groups in both trials. The most common treatment-emergent adverse events (≥5% in any group) were atopic dermatitis, nasopharyngitis, and upper respiratory tract infection. The rate of treatment-emergent serious adverse events ranged from 1% to 2% in all the amlitelimab dosing groups and was 3% across the placebo groups. No deaths were reported.",
           "labelZh": "發現",
-          "textZh": "在 2024 年 1 月 16 日至 2025 年 6 月 18 日期間，我們篩選了 2352 名參與者，其中 1801 名被隨機分配。在隨機分組後，有 6 名參與者被排除；因此，共有 1795 名參與者接受了治療（893 名 [50%] 為女性，902 名 [50%] 為男性，中位數年齡為 5 歲 [四分位距 3-7]）。在第四次期中分析時，由於療效原因，提前停止了瘧疾預防的隨機分配。中位數追蹤時間為 21 個月（四分位距 18-24）。與磺胺多辛-乙胺嘧啶相比，被隨機分配至雙氫青蒿素-哌夸磷組的兒童中，與瘧疾相關的住院次數較少（120 例對 260 例；每 100 名兒童-年 7 例對 16 例；RR 0·45 [95% CI 0·34-0·60]；p<0·0001），且沒有證據顯示其他因素分配（羥基脲異質性 p=0·89 和抗生素異質性 p=0·47）、年齡（異質性 p=0·94）或追蹤時間（異質性 p=0·77）存在交互作用。青蒿琥酯-哌夸酮也降低了所有原因的住院率（RR 0·69 [0·57-0·83]），且沒有證據顯示死亡率存在差異（風險比 0·64 [0·34-1·19]）。在一項僅在其中一個研究中心對 200 名兒童進行的心電圖子研究中，未發現與雙氫青蒿素-哌 ക്維隆相關的臨床上重要的心臟安全性訊號（使用 Fridericia 校正法在 12 個月時對心率校正的 QT 間期的變化進行組間差異調整為 +2 毫秒 [95% CI -3 至 7 毫秒]；p=0.43）。其餘隨機分配的追蹤仍在進行中。"
+          "textZh": "COAST-1 於 2023 年 11 月 22 日至 2025 年 2 月 4 日期間招募了 601 名參與者（320 名 [53%] 男性及 281 名 [47%] 女性）：298 名參與者接受每 4 週一次的 amlitelimab 治療、151 名參與者接受每 12 週一次的 amlitelimab 治療，以及 152 名參與者接受安慰劑治療。COAST-2 於 2024 年 1 月 18 日至 2025 年 6 月 11 日期間招募了 589 名參與者（321 名 [54%] 男性及 268 名 [46%] 女性）：292 名參與者接受每 4 週一次的 amlitelimab 治療，148 名參與者接受每 12 週一次的 amlitelimab 治療，149 名參與者接受安慰劑治療。在兩項試驗的無反應者填補分析中均達到了主要療效指標。在 COAST-1 中，每 4 週一次 amlitelimab 組和每 12 週一次 amlitelimab 組分別有 63 名 (21%) 和 34 名 (23%) 參與者在第 24 週時的 vIGA-AD 分數為 0 或 1，而安慰劑組有 14 名 (9%) 參與者（與安慰劑相比的百分比差異：每 4 週一次 amlitelimab 為 10·9% [95% CI 4·4-17·4]，p=0·0033；每 12 週一次 amlitelimab 為 12·7% [4·6-20·9]，p=0·0029）。在 COAST-2 中，每 4 週一次 amlitelimab 組和每 12 週一次 amlitelimab 組分別有 74 名 (25%) 和 38 名 (26%) 參與者在第 24 週時的 vIGA-AD 分數為 0 或 1，而安慰劑組有 22 名 (15%) 參與者（與安慰劑相比的百分比差異：每 4 週一次 amlitelimab 10·0% [95% CI 2·5-17·4]，p=0·015；每 12 週一次 amlitelimab 10·9% [1·7-20·1]，p=0·020）。在治療政策分析中，COAST-1 在第 24 週達成了共同主要療效指標：每 4 週一次 amlitelimab 組中有 79 名 (27%) 參與者，每 12 週一次 amlitelimab 組中有 44 名 (29%) 參與者，而安慰劑組中有 16 名 (11%) 參與者的 vIGA-AD 分數為 0 或 1（與安慰劑相比的百分比差異："
         },
         {
           "label": "INTERPRETATION",
-          "text": "Compared with sulphonamide-based chemoprevention, weekly dihydroartemisinin-piperaquine significantly reduced malaria-associated and all-cause hospital admissions, without an identified cardiac safety signal. These findings support a review of malaria chemoprevention policy for children with sickle cell anaemia in malaria-endemic settings.",
+          "text": "Amlitelimab given every 4 weeks or 12 weeks showed improvements across efficacy endpoints over time and was well tolerated in participants with moderate-to-severe atopic dermatitis. No clinically meaningful differences were observed in efficacy and safety between the two dose regimens. These results suggest amlitelimab could address a high unmet need for patients with atopic dermatitis.",
           "labelZh": "詮釋",
-          "textZh": "與磺胺類藥物化學預防相比，每週使用雙氫青蒿素-哌 ക്維奎因顯著減少了與瘧疾相關和所有原因的住院次數，且未發現心臟安全性訊號。這些發現支持對瘧疾流行地區患有鐮狀細胞性貧血的兒童進行瘧疾化學預防政策的審查。"
+          "textZh": "每 4 週或每 12 週一次的 amlitelimab 用藥，隨著時間的推移，在多項療效指標上均有改善，且在中重度異位性皮膚炎參與者中耐受性良好。在兩種劑量方案之間，未觀察到療效和安全性方面有臨床意義的差異。這些結果顯示，amlitelimab 可能能滿足異位性皮膚炎患者的重大未滿足需求。"
         },
         {
           "label": "FUNDING",
-          "text": "UK Department of Health and Social Care; UK Foreign, Commonwealth & Development Office; UK Medical Research Council; and the Wellcome Trust (via the Joint Global Health Trials funding scheme).",
+          "text": "Sanofi.",
           "labelZh": "經費來源",
-          "textZh": "英國衛生與社會保健部、英國外交、聯邦與發展事務部、英國醫學研究委員會以及威康信託基金會（透過全球衛生聯合試驗資助計畫）。"
+          "textZh": "赛诺菲"
         }
       ],
-      "doi": "10.1016/S0140-6736(26)02410-4",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43181264/",
-      "titleZh": "在烏干達東部患有鐮狀細胞性貧血的兒童中，每週使用二氫青蒿素-哌夸酮與磺胺類藥物進行瘧疾化學預防的比較（H-PRIME）：一項多中心、開放標籤、因子設計、隨機、第 3 期試驗"
+      "doi": "10.1016/S0140-6736(26)01499-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112881/",
+      "titleZh": "非耗竭性抗 OX40 配體抗體 amlitelimab 作為單一療法治療中重度異位性皮膚炎的療效與安全性：COAST-1 和 COAST-2 隨機化第 3 期試驗的結果"
     },
     {
-      "pmid": "43183201",
-      "title": "Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease",
-      "journal": "NEJM",
-      "category": "四大綜合",
-      "date": "2026 Dec 12",
-      "sortDate": "2026-12-12",
-      "authors": "Gladwin MT, Brooks MM, Campbell-Lee S, Bertolet M, Novelli EM, Villanueva F, Herbert BM, McLemore M, et al.",
-      "abstract": [
-        {
-          "label": "BACKGROUND",
-          "text": "Adults with sickle cell disease and pulmonary hypertension or chronic kidney disease are at increased risk for hospitalization, organ dysfunction, and death.",
-          "labelZh": "背景",
-          "textZh": "患有鐮狀細胞性貧血症且合併肺動脈高壓或慢性腎臟病的成年人，住院、器官功能障礙和死亡的風險較高。"
-        },
-        {
-          "label": "METHODS",
-          "text": "We randomly assigned adults with sickle cell disease who were at high risk for death to receive monthly red-cell exchange transfusion plus standard care or standard care alone for 13 months. The primary outcome was the annualized rate of emergency clinical visits (i.e., nonelective visits to a hospital, emergency department, or infusion center) related to sickle cell disease or death. Secondary outcomes included the Desirability of Outcome Ranking (DOOR) score, which ranges from 1 (no emergency clinical visits or death) to 6 (death).",
-          "labelZh": "方法",
-          "textZh": "我們將具有高死亡風險的鐮狀細胞病成年患者隨機分配至接受每月紅血球交換輸血加標準照護或僅接受標準照護的組別，為期 13 個月。主要療效指標是與鐮狀細胞疾病或死亡相關的緊急臨床就診（即非擇期就診至醫院、急診室或輸液中心）的年化率。次要療效指標包括結果期望度排名 (DOOR) 分數，範圍從 1 分（無緊急臨床就診或死亡）到 6 分（死亡）。"
-        },
-        {
-          "label": "RESULTS",
-          "text": "A total of 173 patients underwent randomization. During the period from 4 to 12 months after randomization, the median hemoglobin (Hb) level was 9.3 g per deciliter in the exchange-transfusion group and 8.0 g per deciliter in the standard-care group; the percentage of abnormal hemoglobin (HbS or HbC) was 22% and 68% in the two groups, respectively. The annualized rate of a primary-outcome event was 2.09 in the exchange-transfusion group and 3.45 in the standard-care group (rate ratio, 0.66; 95% confidence interval [CI], 0.44 to 1.00; P = 0.049). The proportional odds ratio for a worse outcome in the DOOR analysis was 0.49 (95% CI, 0.28 to 0.87).",
-          "labelZh": "結果",
-          "textZh": "共有 173 名患者接受隨機分組。在隨機分組後 4 至 12 個月期間，交換輸血組的血紅蛋白 (Hb) 水平中位數為每分升 9.3 克，標準治療組為每分升 8.0 克；兩個組中異常血紅蛋白（HbS 或 HbC）的比例分別為 22% 和 68%。交換輸血組的主要療效指標事件年發生率為 2.09，標準治療組為 3.45（發生率比值為 0.66；95% 信賴區間 [CI] 為 0.44 至 1.00；P = 0.049）。在 DOOR 分析中，較差結果的比例勝算比為 0.49（95% CI，0.28 至 0.87）。"
-        },
-        {
-          "label": "CONCLUSIONS",
-          "text": "Among high-risk adults with sickle cell disease, long-term exchange transfusion resulted in a lower rate of emergency clinical visits or death than standard care. (Funded by the National Heart, Lung, and Blood Institute; SCD-CARRE ClinicalTrials.gov number, NCT04084080.).",
-          "labelZh": "結論",
-          "textZh": "在高風險的鐮狀細胞疾病成人患者中，長期交換輸血導致的緊急臨床就診或死亡率低於標準治療。（由美國國家心肺血液研究所資助；SCD-CARRE ClinicalTrials.gov 編號：NCT04084080）。"
-        }
-      ],
-      "doi": "10.1056/NEJMoa2606549",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43183201/",
-      "titleZh": "高風險鐮狀細胞病成人患者的長期紅細胞置換"
-    },
-    {
-      "pmid": "43183195",
-      "title": "Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma",
-      "journal": "NEJM",
-      "category": "四大綜合",
-      "date": "2026 Dec 12",
-      "sortDate": "2026-12-12",
-      "authors": "Smith SD, Tam CS, Huang H, Jain P, Le Gouill S, Ladetto M, Phillips T, Opat S, et al.",
-      "abstract": [
-        {
-          "label": "BACKGROUND",
-          "text": "Mantle-cell lymphoma is currently unlikely to be cured with available treatments, and the disease affects older adults, who face substantial risks from standard chemoimmunotherapy. Zanubrutinib is a covalent Bruton's tyrosine kinase inhibitor with an established efficacy and safety profile in mantle-cell lymphoma.",
-          "labelZh": "背景",
-          "textZh": "目前，使用現有治療方法不太可能治癒套細胞淋巴瘤，且該疾病影響老年人，他們面臨標準化療免疫治療的重大風險。Zanubrutinib 是一種共價型 Bruton 酪氨酸激酶抑制劑，在套細胞淋巴瘤中具有公認的療效和安全性特徵。"
-        },
-        {
-          "label": "METHODS",
-          "text": "In this phase 3 trial, we randomly assigned patients with previously untreated mantle-cell lymphoma who were 70 years of age or older, or 60 to 69 years of age and considered to be unsuitable candidates for autologous stem-cell transplantation, to receive zanubrutinib plus rituximab followed by zanubrutinib monotherapy (zanubrutinib group) or bendamustine plus rituximab followed by observation (bendamustine group). The primary end point was progression-free survival, assessed by an independent review committee. Overall survival was a key secondary end point, with a P value of less than 0.0001 indicating statistical significance.",
-          "labelZh": "方法",
-          "textZh": "在這項第 3 期試驗中，我們將先前未接受過治療的套細胞淋巴瘤患者（年滿 70 歲或 60 至 69 歲，且被認為不適合接受自體幹細胞移植）隨機分配接受 zanubrutinib 聯合 rituximab，接著是 zanubrutinib 單藥治療（zanubrutinib 組），或接受 bendamustine 聯合 rituximab，接著是觀察（bendamustine 組）。主要終點是由獨立審查委員會評估的無惡化存活期。整體存活期是關鍵的次要終點， P 值小於 0.0001 表示具有統計顯著性。"
-        },
-        {
-          "label": "RESULTS",
-          "text": "A total of 510 patients underwent randomization: 257 were assigned to the zanubrutinib group and 253 to the bendamustine group. At a median follow-up of 44.1 months, the estimated 48-month progression-free survival was 62.4% with zanubrutinib and 46.2% with bendamustine (hazard ratio for disease progression or death, 0.57; 95% confidence interval [CI], 0.43 to 0.76; P<0.001). In the interim analysis of overall survival, data were immature and did not meet the prespecified criterion for significance; 48-month overall survival was 75.1% with zanubrutinib and 67.6% with bendamustine. In the context of longer safety follow-up in the zanubrutinib group than in the bendamustine group (treatment plus post-treatment period), the incidence of adverse events of any grade was similar in the two groups (98.0% with zanubrutinib and 96.0% with bendamustine), as was the incidence of adverse events of grade 3 or higher (75.0% and 73.6%, respectively). Serious adverse events occurred in 56.6% of the patients in the zanubrutinib group and in 46.0% of those in the bendamustine group.",
-          "labelZh": "結果",
-          "textZh": "共有 510 名患者接受隨機分組：257 名患者被分配至 zanubrutinib 組，253 名患者被分配至 bendamustine 組。在中位數追蹤時間為 44.1 個月時，估計的 48 個月無惡化存活率為：zanubrutinib 組 62.4%，bendamustine 組 46.2%（疾病惡化或死亡的風險比為 0.57；95% 信賴區間 [CI] 為 0.43 至 0.76；P<0.001）。在整體存活期的期中分析中，資料尚不成熟，未達到預先指定的顯著性標準；使用 zanubrutinib 的 48 個月整體存活期為 75.1%，使用 bendamustine 則為 67.6%。在 zanubrutinib 組的安全追蹤時間長於 bendamustine 組（治療期加治療後期）的情況下，兩組中任何等級不良事件的發生率相似（zanubrutinib 組為 98.0%，bendamustine 組為 96.0%），第 3 級或以上不良事件的發生率也相似（分別為 75.0% 和 73.6%）。Zanubrutinib 組中有 56.6% 的患者發生嚴重不良事件，bendamustine 組中有 46.0% 的患者發生嚴重不良事件。"
-        },
-        {
-          "label": "CONCLUSIONS",
-          "text": "Treatment with zanubrutinib plus rituximab led to significantly longer progression-free survival than treatment with bendamustine plus rituximab among older patients with previously untreated mantle-cell lymphoma, with a similar adverse-event profile. (Funded by BeOne Medicines; MANGROVE ClinicalTrials.gov number, NCT04002297.).",
-          "labelZh": "結論",
-          "textZh": "在先前未接受過治療的披膜細胞淋巴瘤老年患者中，使用 zanubrutinib 聯合 rituximab 治療的無惡化存活期顯著長於使用 bendamustine 聯合 rituximab 治療，且不良事件特徵相似。（由 BeOne Medicines 贊助；MANGROVE ClinicalTrials.gov 編號：NCT04002297）。"
-        }
-      ],
-      "doi": "10.1056/NEJMoa2610754",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43183195/",
-      "titleZh": "Zanubrutinib 和 Rituximab 治療先前未曾接受治療的套細胞淋巴瘤"
-    },
-    {
-      "pmid": "43183165",
-      "title": "Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma",
-      "journal": "NEJM",
-      "category": "四大綜合",
-      "date": "2026 Dec 12",
-      "sortDate": "2026-12-12",
-      "authors": "Freeman CL, Patel K, Kaur G, Anderson LD, Maziarz RT, Jakubowiak A, Varga C, Biran N, et al.",
-      "abstract": [
-        {
-          "label": "BACKGROUND",
-          "text": "Anitocabtagene autoleucel (anito-cel) is an autologous B-cell maturation antigen-targeting chimeric antigen receptor (CAR) T-cell therapy with a d-domain binder that may optimize T-cell signaling and reduce toxic effects. In a phase 1 study, anito-cel showed promising efficacy and safety results in patients with heavily pretreated relapsed or refractory multiple myeloma.",
-          "labelZh": "背景",
-          "textZh": "Anitocabtagene autoleucel (anito-cel) 是一種自體 B 細胞成熟抗原靶向嵌合抗原受體 (CAR) T 細胞療法，具有 d 域結合劑，可最佳化 T 細胞訊號傳導並減少毒性作用。在一項第 1 期研究中，anito-cel 在曾接受過大量治療的復發性或難治性多發性骨髓瘤患者中展現出令人鼓舞的療效和安全性結果。"
-        },
-        {
-          "label": "METHODS",
-          "text": "We conducted a phase 2, open-label, single-group study involving patients with relapsed or refractory multiple myeloma who had received at least three previous lines of therapy (with disease that was refractory to their last therapy). A single infusion of anito-cel was administered at a target dose of 115×106 (±10×106) CAR+ T cells (the recommended phase 2 dose). The primary end point was overall response (defined as a partial response or better) as assessed by an independent review committee. Key secondary end points were a complete or stringent complete response among patients who could be evaluated for efficacy and overall response among patients who had received three previous lines of therapy.",
-          "labelZh": "方法",
-          "textZh": "我們進行了一項第 2 期、開放標籤、單組研究，研究對象為曾接受過至少三線治療（且疾病對最後一次治療無反應）的復發性或難治性多發性骨髓瘤患者。以 115×106 (±10×106) 個 CAR+ T 細胞（建議的第 2 期劑量）的目標劑量單次輸注 anito-cel。主要終點是由獨立審查委員會評估的整體反應（定義為部分反應或更好）。主要次要終點是可評估療效的患者中達到完全緩解或嚴格完全緩解，以及先前接受過三線治療的患者中達到整體緩解。"
-        },
-        {
-          "label": "RESULTS",
-          "text": "A total of 117 patients received anito-cel at the recommended phase 2 dose and were able to be evaluated for efficacy. The median follow-up was 23.5 months (range, 0.3 to 41.9). The percentage of patients who had a response as assessed by the independent review committee was 96% (97.5% confidence interval [CI], 89 to 99), with a complete or stringent complete response in 76% (97.5% CI, 66 to 84). Among the 65 patients who had received three previous lines of therapy, 95% had a response (97.5% CI, 86 to 99). Adverse events of grade 3 or higher, most of which were cytopenias, occurred in 100 patients (85%). Cytokine release syndrome occurred in 100 patients (85%; 1 had an event of grade ≥3 [grade 5]). Immune effector cell-associated neurotoxicity syndrome (ICANS) occurred in 9 patients (8%; 1 had an event of grade ≥3 [grade 3]). No patients had immune effector cell-associated parkinsonism, cranial-nerve palsies, or polyneuropathies, and no cases of immune effector cell-associated enterocolitis were reported.",
-          "labelZh": "結果",
-          "textZh": "共有 117 名患者以建議的第 2 期劑量接受 anito-cel 治療，並能夠進行療效評估。中位數追蹤時間為 23.5 個月（範圍：0.3 至 41.9）。經獨立審查委員會評估，有反應的患者比例為 96%（97.5% 信賴區間 [CI]，89 至 99），其中 76% 達到完全反應或嚴格完全反應（97.5% CI，66 至 84）。在 65 名先前接受過三線治療的患者中，95% 有反應（97.5% CI，86 至 99）。100 名患者 (85%) 出現第 3 級或更高級別的不良事件，其中大多數為血球減少症。100 名患者 (85%) 出現細胞激素釋放症候群；其中 1 名患者出現 ≥3 級 [第 5 級] 的事件。9 名患者 (8%) 出現免疫效應細胞相關神經毒性症候群 (ICANS)；其中 1 名患者出現 ≥3 級 (第 3 級) 的事件。沒有患者出現免疫效應細胞相關的帕金森氏症、腦神經麻痺或多發性神經病變，也沒有報告免疫效應細胞相關的腸炎病例。"
-        },
-        {
-          "label": "CONCLUSIONS",
-          "text": "Among patients with heavily pretreated relapsed or refractory multiple myeloma who received anito-cel, the incidence of response and complete response was high, with rare occurrences of cytokine release syndrome and ICANS of grade 3 or higher. (Funded by Kite, a Gilead company; iMMagine-1 ClinicalTrials.gov number, NCT05396885.).",
-          "labelZh": "結論",
-          "textZh": "在接受 anito-cel 治療的經過大量前期治療的復發性或難治性多發性骨髓瘤患者中，反應率和完全反應率很高，且很少發生 3 級或以上的細胞激素釋放症候群和 ICANS。（由 Gilead 旗下公司 Kite 贊助；iMMagine-1 ClinicalTrials.gov 編號：NCT05396885）。"
-        }
-      ],
-      "doi": "10.1056/NEJMoa2610130",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43183165/",
-      "titleZh": "Anitocabtagene Autoleucel 用於治療復發性或難治性多發性骨髓瘤患者"
-    },
-    {
-      "pmid": "43179928",
-      "title": "Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial",
+      "pmid": "41275879",
+      "title": "Preoperative mFOLFIRINOX versus PAXG for stage I-III resectable and borderline resectable pancreatic ductal adenocarcinoma (PACT-21 CASSANDRA): results of the first randomisation analysis of a randomised, open-label, 2 × 2 factorial phase 3 trial",
       "journal": "Lancet",
       "category": "四大綜合",
-      "date": "2026 Dec 12",
-      "sortDate": "2026-12-12",
-      "authors": "Dimopoulos MA, Gavriatopoulou M, Kim K, Min CK, Oriol A, Moreira CCC, Quach H, Qiu L, et al.",
+      "date": "2026 Dec 20",
+      "sortDate": "2026-12-20",
+      "authors": "Reni M, Macchini M, Orsi G, Procaccio L, Malleo G, Carconi C, Rapposelli IG, Bencardino K, et al.",
       "abstract": [
         {
           "label": "BACKGROUND",
-          "text": "The EXCALIBER-RRMM trial was designed to compare the efficacy and safety of iberdomide, daratumumab, and dexamethasone with daratumumab, bortezomib, and dexamethasone in individuals with relapsed or refractory multiple myeloma. The first dual primary endpoint was met: iberdomide, daratumumab, and dexamethasone significantly improved the minimal residual disease (MRD)-negative complete response rate at any time versus daratumumab, bortezomib, and dexamethasone. Here we report the prespecified interim results for the second dual primary endpoint, progression-free survival, with updated MRD and safety data.",
+          "text": "Perioperative chemotherapy is a standard option for treatment of patients with resectable and borderline resectable pancreatic ductal adenocarcinoma (PDAC). This study aimed to assess the superiority of PAXG (cisplatin, nab-paclitaxel, capecitabine, and gemcitabine) over mFOLFIRINOX (modified fluorouracil, leucovorin, irinotecan, and oxaliplatin) in this population.",
           "labelZh": "背景",
-          "textZh": "EXCALIBER-RRMM 試驗旨在比較 iberdomide、daratumumab 和 dexamethasone 與 daratumumab、bortezomib 和 dexamethasone 在復發性或難治性多發性骨髓瘤患者中的療效和安全性。達成了第一個雙重主要療效指標：與 daratumumab、bortezomib 和 dexamethasone 相比，iberdomide、daratumumab 和 dexamethasone 在任何時間點都顯著提高了微小殘存病灶 (MRD) 陰性的完全緩解率。在此，我們報告了第二個雙重主要療效指標（無惡化存活期）的預先指定期中結果，並提供了更新的 MRD 和安全性資料。"
+          "textZh": "圍手術期化療是治療可切除和臨界可切除胰導管腺癌 (PDAC) 患者的標準選項。本研究旨在評估 PAXG（順鉑、nab-紫杉醇、卡巴氮平與吉西他濱）相對於 mFOLFIRINOX（改良式氟尿嘧啶、亞葉酸、伊立替康與奧沙利鉑）在此族群中的優越性。"
         },
         {
           "label": "METHODS",
-          "text": "This ongoing, two-stage, open-label, randomised, controlled, phase 3 trial is being conducted at 211 sites in 31 countries across Asia, Europe, North and South America, and Oceania, in adults (aged ≥18 years) with relapsed or refractory multiple myeloma and one to two previous lines of therapy. In the iberdomide, daratumumab, and dexamethasone group, participants received oral iberdomide (1·0, 1·3, or 1·6 mg in stage 1; 1·0 mg in stage 2) daily on days 1-21 of each 28-day cycle; subcutaneous daratumumab (1800 mg) weekly during cycles 1-2, every 2 weeks during cycles 3-6, and every 4 weeks thereafter; and oral dexamethasone (40 mg; 20 mg permitted for participants aged >75 years) on days 1, 8, 15, and 22. In the daratumumab, bortezomib, and dexamethasone group, participants received subcutaneous daratumumab (1800 mg) weekly in 21-day cycles during cycles 1-3, every 3 weeks in 21-day cycles during cycles 4-8, and every 4 weeks in 28-day cycles thereafter; subcutaneous bortezomib (1·3 mg/m2) on days 1, 4, 8, and 11 of 21-day cycles for cycles 1-8 only; and oral dexamethasone (20 mg; 10 mg permitted for participants aged >75 years) on days 1, 2, 4, 5, 8, 9, 11, and 12 of 21-day cycles for cycles 1-8 only. Dual primary endpoints were the proportion of participants reaching MRD-negative complete response at any time (analysed in the first 420 participants randomly assigned to iberdomide, daratumumab, and dexamethasone at the optimised iberdomide dose [1·0 mg] or daratumumab, bortezomib, and dexamethasone) and progression-free survival (analysed in the confirmatory analysis set of 800 participants randomly assigned to iberdomide [1·0 mg], daratumumab, and dexamethasone or daratumumab, bortezomib, and dexamethasone). The primary MRD-negative complete response analysis has been reported previously. Safety was assessed in all participants who received at least one dose of iberdomide (1·0 mg), daratumumab, and dexamethasone or daratumumab, bortezomib, and dexamethasone. The trial is registered with ClinicalTrials.gov (NCT04975997) and EUClinicalTrials.eu (2024-510800-35-00). The trial is active but not recruiting.",
+          "text": "CASSANDRA is a randomised, open-label, 2 × 2 factorial phase 3 trial, involving 17 Italian academic hospitals. Eligible patients were aged 18-75 years with pathologically confirmed resectable or borderline resectable PDAC. Randomisation was performed by a central web-based system using R-code lists with a computerised algorithm. The design adopted a 1:1 randomisation, with a block stratification by centre and carbohydrate antigen 19-9. Participants were first randomly assigned PAXG (total daily capecitabine dose of 1250 mg/m2 in a 625 mg/m2 twice a day dosage and intravenous cisplatin 30 mg/m2, nab-paclitaxel 150 mg/m2, and gemcitabine 800 mg/m2 every 14 days) or mFOLFIRINOX (intravenous fluorouracil 2400 mg/m2, leucovorin 400 mg/m2, irinotecan 150 mg/m2, and oxaliplatin 85 mg/m2 every 14 days) for 4 months, followed by a second randomisation to 2 months of additional chemotherapy either before or after surgery. The primary endpoint was event-free survival (EFS) in the intention-to-treat population and the safety population included all patients who received at least one cycle of the assigned therapy. The results of the first randomisation are reported here. The trial, registered on ClinicalTrials.gov (NCT04793932) and EudraCT (2020-003080-26 and 2024-519031-42-00), completed accrual and reached the necessary events for first randomisation primary analysis but follow-up of overall survival is ongoing.",
           "labelZh": "方法",
-          "textZh": "這項正在進行的兩階段、開放標籤、隨機、對照的第 3 期試驗正在亞洲、歐洲、北美洲、南美洲和大洋洲 31 個國家／地區的 211 個試驗中心進行，對象為患有復發性或難治性多發性骨髓瘤且先前接受過一至兩線治療的成人（年齡 ≥18 歲）。在 iberdomide、daratumumab 和 dexamethasone 組中，參與者在每個 28 天療程的第 1 至 21 天每日口服 iberdomide（第 1 階段為 1·0、1·3 或 1·6 mg；第 2 階段為 1·0 mg）；在第 1 至 2 個療程期間每週皮下注射 daratumumab (1800 mg)，在第 3 至 6 個療程期間每 2 週注射一次，此後每 4 週注射一次；並在第 1、8、15 和 22 天口服 dexamethasone (40 mg；年齡 >75 歲的參與者可服用 20 mg)。在 daratumumab、bortezomib 和 dexamethasone 組中，參與者在第 1 至 3 個週期中每週以 21 天為一個週期接受皮下注射 daratumumab (1800 mg)；在第 4 至 8 個週期中每 3 週以 21 天為一個週期接受皮下注射 daratumumab；此後每 4 週以 28 天為一個週期接受皮下注射 daratumumab；僅在第 1 至 8 個週期中，於 21 天週期的第 1、4、8 和 11 天接受皮下注射 bortezomib (1·3 mg/m2)；僅在第 1 至 8 個週期中，於 21 天週期的第 1、2、4、5、8、9、11 和 12 天口服 dexamethasone (20 mg；年齡 >75 歲的參與者可服用 10 mg)。雙重主要評估指標是在任何時間達到 MRD 陰性完全緩解的參與者比例（在以最佳化劑量 [1·0 mg] 艾伯多胺、達雷木單抗和地塞米松治療的最初 420 名隨機分配的參與者中進行分析）或"
+          "textZh": "CASSANDRA 是一項隨機、開放標籤、2 × 2 因子設計的第 3 期試驗，涉及 17 家義大利教學醫院。符合資格的患者年齡為 18-75 歲，經病理證實為可切除或臨界可切除的 PDAC。隨機分組是由一個中央網路系統使用帶有電腦演算法的 R 程式碼清單進行。該設計採用 1:1 的隨機分組，並依據中心和醣類抗原 19-9 進行區塊分層。參與者首先被隨機分配至 PAXG（每日總劑量為 1250 mg/m2 的卡培他濱，劑量為 625 mg/m2，每日兩次，以及靜脈注射順鉑 30 mg/m2、nab-紫杉醇 150 mg/m2 和吉西他濱 800 mg/m2，每 14 天一次）或 mFOLFIRINOX（靜脈注射氟尿嘧啶 2400 mg/m2、亞葉酸 400 mg/m2、伊立替康 150 mg/m2 和奧沙利鉑 85 mg/m2，每 14 天一次），為期 4 個月，然後進行第二次隨機分配，在手術前或手術後接受 2 個月的額外化療。主要療效指標是意圖治療族群的無事件存活期 (EFS)，安全性族群包括所有接受至少一個週期指定治療的患者。在此報告第一次隨機分組的結果。該試驗已在 ClinicalTrials.gov (NCT04793932) 和 EudraCT (2020-003080-26 和 2024-519031-42-00) 上登記，已完成招募並達到第一次隨機分組主要分析所需的事件數，但整體存活期的追蹤仍在進行中。"
         },
         {
           "label": "FINDINGS",
-          "text": "1163 individuals were screened for eligibility, of whom 939 were enrolled between July 14, 2022, and June 16, 2025; 800 participants (median age 67·0 years [IQR 60·0-72·0]; 350 [44%] female and 450 [56%] male) were randomly assigned to iberdomide (1·0 mg), daratumumab, and dexamethasone (n=400) or daratumumab, bortezomib, and dexamethasone (n=400). At a median follow-up of 23·0 months (IQR 19·5-28·3), iberdomide, daratumumab, and dexamethasone significantly improved progression-free survival versus daratumumab, bortezomib, and dexamethasone (median 42·1 months [95% CI 39·5-not reached] vs 19·7 months [16·6-23·1]; hazard ratio 0·49 [95% CI 0·39-0·61]; p<0·0001). The safety profile remained consistent with previous reports. Grade 3 or 4 treatment-emergent adverse events occurred in 378 (95%) of 396 participants in the iberdomide, daratumumab, and dexamethasone group and 296 (76%) of 387 in the daratumumab, bortezomib, and dexamethasone group. The most common grade 3 or 4 treatment-emergent adverse event with iberdomide, daratumumab, and dexamethasone was neutropenia (323 [82%] of 396; 48 [12%] of 387 with daratumumab, bortezomib, and dexamethasone), and with daratumumab, bortezomib, and dexamethasone was thrombocytopenia (171 [44%] of 387; 43 [11%] of 396 with iberdomide, daratumumab, and dexamethasone). Serious treatment-emergent adverse events occurred in 245 (62%) participants in the iberdomide, daratumumab, and dexamethasone group and in 165 (43%) in the daratumumab, bortezomib, and dexamethasone group. Grade 5 treatment-emergent adverse events occurred in 25 (6%) participants in the iberdomide, daratumumab, and dexamethasone group and 11 (3%) participants in the daratumumab, bortezomib, and dexamethasone group, with four (1%) and two (1%) participants having events considered related to iberdomide and bortezomib, respectively.",
+          "text": "Between Nov 3, 2020, and April 24, 2024, 132 eligible patients were assigned to PAXG and 128 to mFOLFIRINOX. In the PAXG group, the median age was 65 years (IQR 60-70), 68 (52%) of 132 patients were female, and 64 (48%) were male. In the mFOLFIRNOX group, the median age was 63 years (IQR 57-69), 62 (48%) of 128 patients were female, and 66 (52%) were male. All 260 patients received at least one assigned chemotherapy administration. PAXG prolonged the median EFS compared with mFOLFIRINOX (16·0 months [95% CI 12·4-19·8] vs 10·2 months [8·6-13·5]; hazard ratio 0·63 [0·47-0·84]; p=0·0018). At least one grade 3 or worse adverse event was observed in 87 (66%) of 132 patients in the PAXG group and in 78 (61%) of 128 patients in the mFOLFIRINOX group, including one fatal event.",
           "labelZh": "發現",
-          "textZh": "1163 名受試者接受了資格篩選，其中 939 名受試者在 2022 年 7 月 14 日至 2025 年 6 月 16 日期間入組；800 名參與者（中位數年齡 67.0 歲 [四分位距 60.0-72.0]；350 名 [44%] 女性和 450 名 [56%] 男性）被隨機分配至 iberdomide (1.0 mg)、daratumumab 和 dexamethasone 組 (n=400) 或 daratumumab、bortezomib 和 dexamethasone 組 (n=400)。在中位數追蹤時間為 23.0 個月 (IQR 19.5-28.3) 時，與 daratumumab、bortezomib 和 dexamethasone 相比，iberdomide、daratumumab 和 dexamethasone 顯著改善了無惡化存活期（中位數 42.1 個月 [95% CI 39.5-未達到] 對比 19.7 個月 [16.6-23.1]；風險比 0.49 [95% CI 0.39-0.61]；p<0.0001）。安全性特徵與先前的報告一致。在 iberdomide、daratumumab 和 dexamethasone 組的 396 名參與者中，有 378 名 (95%) 發生第 3 或 4 級治療中發生的不良事件；在 daratumumab、bortezomib 和 dexamethasone 組的 387 名參與者中，有 296 名 (76%) 發生第 3 或 4 級治療中發生的不良事件。使用 iberdomide、daratumumab 和 dexamethasone 時，最常見的 3 或 4 級治療中出現的不良事件是嗜中性白血球減少症（396 人中有 323 人 [82%]；使用 daratumumab、bortezomib 和 dexamethasone 時，387 人中有 48 人 [12%]）；使用 daratumumab、bortezomib 和 dexamethasone 時，最常見的 3 或 4 級治療中出現的不良事件是血小板減少症（387 人中有 171 人 [44%]；使用 iberdomide、daratumumab 和 dexamethasone 時，396 人中有 43 人 [11%]）。iberdomide、daratumumab 和 dexamethasone 組中有 245 名 (62%) 參與者發生嚴重治療中出現的不良事件，而"
+          "textZh": "在 2020 年 11 月 3 日至 2024 年 4 月 24 日期間，132 名符合條件的患者被分配至 PAXG 組，128 名患者被分配至 mFOLFIRINOX 組。在 PAXG 組中，中位數年齡為 65 歲（四分位距 60-70），132 名患者中有 68 名（52%）為女性，64 名（48%）為男性。在 mFOLFIRNOX 組中，中位數年齡為 63 歲（四分位距 57-69），128 名患者中有 62 名（48%）為女性，66 名（52%）為男性。所有 260 名患者都至少接受了一次指定的化療。與 mFOLFIRINOX 相比，PAXG 延長了中位數 EFS（16.0 個月 [95% CI 12.4-19.8] 對比 10.2 個月 [8.6-13.5]；風險比 0.63 [0.47-0.84]；p=0.0018）。在 PAXG 組的 132 名患者中，有 87 名 (66%) 觀察到至少一項第 3 級或更嚴重的不良事件；在 mFOLFIRINOX 組的 128 名患者中，有 78 名 (61%) 觀察到至少一項第 3 級或更嚴重的不良事件，其中包含一例致死性事件。"
         },
         {
           "label": "INTERPRETATION",
-          "text": "Higher MRD-negative complete response rates with iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone translated into a significant improvement in progression-free survival with a manageable safety profile. The triplet regimen of iberdomide, daratumumab, and dexamethasone represents a new standard of care option for individuals with relapsed or refractory multiple myeloma as early as first relapse.",
+          "text": "PAXG significantly improved EFS compared with mFOLFIRINOX in resectable or borderline resectable PDAC. Preopertive PAXG could be considered a standard option for resectable or borderline resectable PDAC. Accordingly, preoperative PAXG should be considered as the standard comparator group for future trials in this setting.",
           "labelZh": "詮釋",
-          "textZh": "與達雷木單抗、硼替佐米和地塞米松相比，艾伯多胺、達雷木單抗和地塞米松的 MRD 陰性完全緩解率更高，這意味著無惡化存活期顯著延長，且安全性可控。iberdomide、daratumumab 和 dexamethasone 的三聯療法代表了一種新的標準治療選項，適用於最早在第一次復發時就出現復發性或難治性多發性骨髓瘤的患者。"
+          "textZh": "在可切除或臨界可切除的 PDAC 中，與 mFOLFIRINOX 相比，PAXG 明顯改善了 EFS。術前 PAXG 可被視為可切除或臨界可切除 PDAC 的標準選項。因此，在這種情況下，術前 PAXG 應被視為未來試驗的標準對照組。"
         },
         {
           "label": "FUNDING",
-          "text": "Celgene, a Bristol-Myers Squibb Company.",
+          "text": "MyEverest and Codice Viola.",
           "labelZh": "經費來源",
-          "textZh": "Celgene，Bristol-Myers Squibb 公司。"
+          "textZh": "MyEverest 和 Codice Viola。"
         }
       ],
-      "doi": "10.1016/S0140-6736(26)02411-6",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43179928/",
-      "titleZh": "在復發性或難治性多發性骨髓瘤患者中，Iberdomide、Daratumumab 和地塞米松聯合療法與 Daratumumab、Bortezomib 和地塞米松聯合療法之比較（EXCALIBER-RRMM）：一項開放標籤、隨機、對照的第 3 期試驗的無惡化存活期和更新的微小殘留病灶結果"
+      "doi": "10.1016/S0140-6736(25)01685-X",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41275879/",
+      "titleZh": "用於可切除和臨界可切除的 I-III 期胰管腺癌的術前 mFOLFIRINOX 與 PAXG 比較（PACT-21 CASSANDRA）：一項隨機、開放標籤、2 × 2 因子設計的第 3 期試驗的首次隨機分配分析結果"
     },
     {
-      "pmid": "43057279",
-      "title": "Spontaneous coronary artery dissection: implications for women's health, clinical care, and future research",
+      "pmid": "41275876",
+      "title": "Comparison of inhalational methoxyflurane, intranasal fentanyl, and intravenous morphine for treatment of prehospital acute pain in Norway (PreMeFen): a randomised, non-inferiority, three-arm, phase 3 trial",
       "journal": "Lancet",
       "category": "四大綜合",
-      "date": "2026 Dec 12",
-      "sortDate": "2026-12-12",
-      "authors": "Bay B, Magnussen C, Adlam D, Al-Nasser LA, Al-Lamee R, Appelman Y, Alfonso F, Jobe M, et al.",
+      "date": "2026 Dec 20",
+      "sortDate": "2026-12-20",
+      "authors": "Simensen R, Fjose LO, Thorsen K, Olsen IC, Rehn M, Hagemo J, Smalberget L, Heyerdahl F",
       "abstract": [
         {
-          "text": "Spontaneous coronary artery dissection (SCAD) is an increasingly recognised cause of acute coronary syndromes, characterised by spontaneous separation of the layers of the coronary arterial wall. It predominantly affects younger women, and recent registry and imaging studies indicate that SCAD is more common than previously appreciated, challenging its historical classification as a rare condition. Clinically, SCAD is associated with a substantial early risk of adverse events, particularly in the first weeks after the index dissection. Given the high frequency of spontaneous healing, conservative management is preferred for most patients, whereas revascularisation is generally reserved for ongoing ischaemia or haemodynamic compromise. However, evidence to guide both pharmacological and interventional management remains scarce. This Review summarises current evidence on SCAD epidemiology, underlying mechanisms including genetic susceptibility, diagnostic approaches, management principles, implications for reproductive and women's health, and research priorities to improve outcomes for affected patients.",
+          "label": "BACKGROUND",
+          "text": "Adequate pain control is essential; however, acute pain is often undertreated in prehospital care. This study aimed to evaluate three analgesic regimens for treating acute pain in an ambulance setting.",
+          "labelZh": "背景",
+          "textZh": "充分的疼痛控制至關重要；然而，在院前照護中，急性疼痛往往未得到充分治療。本研究旨在評估在救護車環境中治療急性疼痛的三種止痛藥物方案。"
+        },
+        {
+          "label": "METHODS",
+          "text": "PreMeFen is a randomised, open-label, non-inferiority, three-arm, phase 3 trial conducted in the working areas of the ground ambulance service of the Innlandet Hospital Trust, Norway. Patients aged 18-69 years and 70 years and older with traumatic or medical acute pain scoring 4 or higher on the Numeric Rating Scale (NRS) were randomly assigned (1:1:1) to receive in titration doses 3 mL inhalational methoxyflurane, 50 μg or 100 μg intranasal fentanyl, or 0·05 mg/kg or 0·1 mg/kg intravenous morphine, respectively, depending on the age group. The primary endpoint was change in pain NRS score from baseline to 10 min after treatment start and was analysed per protocol. The non-inferiority margin was 1·3. This trial is registered with ClinicalTrials.gov (NCT05137184) and is completed.",
+          "labelZh": "方法",
+          "textZh": "PreMeFen 是一項隨機、開放標籤、非劣效性、三組、第 3 期試驗，在挪威 Innlandet 醫院信託的地面救護車服務工作區域進行。年齡在 18 至 69 歲之間以及 70 歲及以上的患者，若因外傷或疾病導致急性疼痛，且在數值評分量表 (NRS) 上的評分為 4 分或以上，則依年齡組別隨機分配 (1:1:1) 分別接受滴定劑量的 3 mL 吸入式美索西氟烷、50 μg 或 100 μg 鼻腔芬太尼，或 0.05 mg/kg 或 0.1 mg/kg 的靜脈注射嗎啡。主要療效指標是從基線到治療開始後 10 分鐘的疼痛 NRS 分數變化，並依據計畫書進行分析。非劣效性邊界值為 1·3。本試驗已在 ClinicalTrials.gov（NCT05137184）註冊，並已完成。"
+        },
+        {
+          "label": "FINDINGS",
+          "text": "Between Nov 12, 2021, and April 22, 2023, 632 patients were assessed for eligibility, and 338 were randomly assigned to methoxyflurane (n=112), fentanyl (n=115), or morphine (n=111). 281 patients were included in the per-protocol population. 145 (52%) of 281 patients were female and 136 (48%) were male. Median age was 61 years (IQR 47-75). The baseline NRS score was 7·6 (SD 1·8). Mean NRS score changes after 10 min were -3·31 (SD 2·67) for methoxyflurane, -1·98 (2·28) for fentanyl, and -2·74 (2·12) for morphine. Comparing changes in mean NRS score while adjusting for baseline showed that methoxyflurane was non-inferior to fentanyl (-1·33 [95% CI -2·01 to -0·64]) and morphine (-0·36 [-1·03 to 0·31]). Intranasal fentanyl was not non-inferior to morphine at 10 min (0·91 [0·27 to 1·55]). Adverse events occurred in 26 (24%) of 109 patients in the morphine group, 27 (24%) of 112 in the fentanyl group, and 24 (22%) of 111 in the methoxyflurane group. Two serious adverse events, respiratory depression (grade 2) and loss of consciousness (grade 3), occurred in the same patient in the methoxyflurane group. There were no treatment-related deaths.",
+          "labelZh": "發現",
+          "textZh": "在 2021 年 11 月 12 日至 2023 年 4 月 22 日期間，有 632 名患者接受了資格評估，其中 338 名患者被隨機分配至美索西氟烷（n=112）、芬太尼（n=115）或嗎啡（n=111）組。281 名患者被納入依計畫族群。在 281 名患者中，145 名（52%）為女性，136 名（48%）為男性。中位數年齡為 61 歲（四分位距 47-75）。基線 NRS 分數為 7·6（標準差 1·8）。10 分鐘後的平均 NRS 分數變化為：甲氧氟烷 -3·31（標準差 2·67）、芬太尼 -1·98（2·28）、嗎啡 -2·74（2·12）。在調整基線的同時比較平均 NRS 分數的變化顯示，甲氧氟烷不劣於芬太尼 (-1·33 [95% CI -2·01 至 -0·64]) 和嗎啡 (-0·36 [-1·03 至 0·31])。在 10 分鐘時，鼻腔芬太尼並不遜於嗎啡（0·91 [0·27 至 1·55]）。嗎啡組 109 名患者中有 26 名 (24%) 出現不良事件，芬太尼組 112 名患者中有 27 名 (24%) 出現不良事件，甲氧氟烷組 111 名患者中有 24 名 (22%) 出現不良事件。在甲氧氟烷組中，同一名患者發生兩起嚴重不良事件，即呼吸抑制（2 級）和意識喪失（3 級）。沒有發生與治療相關的死亡。"
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "Inhalational methoxyflurane is non-inferior to intranasal fentanyl and intravenous morphine for acute pain management in the prehospital environment, assessed 10 min after administration. Inhalational methoxyflurane serves as a valuable non-intravenous alternative in the early phase of treatment and might bridge the gap to longer-acting analgesics.",
+          "labelZh": "詮釋",
+          "textZh": "在院前環境中，吸入式美索西氟烷在急性疼痛管理方面不遜於鼻腔內芬太尼和靜脈注射嗎啡，並在給藥後 10 分鐘進行評估。吸入式甲氧氟烷在治療的早期階段是一種有價值的非靜脈注射替代藥物，可能彌補與長效止痛藥之間的差距。"
+        },
+        {
+          "label": "FUNDING",
+          "text": "Norwegian Air Ambulance Foundation and Innlandet Hospital Trust.",
+          "labelZh": "經費來源",
+          "textZh": "挪威空中救護基金會與 Innlandet 醫院信託。"
+        }
+      ],
+      "doi": "10.1016/S0140-6736(25)01575-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41275876/",
+      "titleZh": "在挪威，吸入式甲氧氟烷、鼻內芬太尼與靜脈注射嗎啡在治療院前急性疼痛方面的比較（PreMeFen）：一項隨機、非劣效、三組、第 3 期試驗"
+    },
+    {
+      "pmid": "41275875",
+      "title": "Orforglipron, an oral small-molecule GLP-1 receptor agonist, for the treatment of obesity in people with type 2 diabetes (ATTAIN-2): a phase 3, double-blind, randomised, multicentre, placebo-controlled trial",
+      "journal": "Lancet",
+      "category": "四大綜合",
+      "date": "2026 Dec 20",
+      "sortDate": "2026-12-20",
+      "authors": "Horn DB, Ryan DH, Kis SG, Alves B, Mu Y, Kim SG, Aberle J, Bain SC, et al.",
+      "abstract": [
+        {
+          "label": "BACKGROUND",
+          "text": "Obesity is a chronic disease that significantly contributes to type 2 diabetes and its complications. We aimed to evaluate orforglipron, an oral small-molecule (non-peptide) GLP-1 receptor agonist, for obesity treatment in adults with type 2 diabetes.",
+          "labelZh": "背景",
+          "textZh": "肥胖是一種慢性疾病，是導致第二型糖尿病及其併發症的主要原因之一。我們的目標是評估一種口服小分子（非胜肽）GLP-1 受體促效劑 Orforglipron，用於治療患有第二型糖尿病的成人肥胖症。"
+        },
+        {
+          "label": "METHODS",
+          "text": "This 72-week, phase 3, double-blind, placebo-controlled trial was conducted across 136 sites in ten countries. Participants with a BMI of 27 kg/m2 or higher and glycated haemoglobin (HbA1c) of 7-10% (53-86 mmol/mol) were randomly assigned (1:1:1:2) to once-daily orforglipron 6 mg, 12 mg, 36 mg, or placebo. The primary endpoint was the mean percent change in bodyweight from baseline to week 72. The treatment regimen estimand (using data from all randomly assigned participants, regardless of intercurrent events) was the primary estimand, with the efficacy estimand considered supportive. Safety was assessed in all patients who received at least one dose of study drug. This trial was registered at ClinicalTrials.gov (NCT05872620) and is completed.",
+          "labelZh": "方法",
+          "textZh": "這項為期 72 週的第 3 期雙盲、安慰劑對照試驗在 10 個國家／地區的 136 個試驗中心進行。身體質量指數 (BMI) 為 27 kg/m2 或以上且糖化血紅蛋白 (HbA1c) 為 7-10% (53-86 mmol/mol) 的參與者被隨機分配（1:1:1:2）至每日一次 Orforglipron 6 毫克、12 毫克、36 毫克或安慰劑組。主要療效指標是從基線到第 72 週體重的平均變化百分比。治療方案估計值（使用所有隨機分配的參與者的資料，無論是否發生併發事件）是主要估計值，而療效估計值被視為輔助性估計值。對所有至少接受過一次研究藥物劑量的患者進行了安全性評估。本試驗已在 ClinicalTrials.gov (NCT05872620) 註冊，並已完成。"
+        },
+        {
+          "label": "FINDINGS",
+          "text": "From June 5, 2023, to Feb 15, 2024, 2859 participants were screened, and 1613 (757 [46·9%] female) were randomly assigned, following a dose-escalation phase, to receive orforglipron 6 mg (n=329), 12 mg (n=332), 36 mg (n=322), or placebo (n=630), as an adjunct to lifestyle modification; 1444 (89·5%) completed the study. Baseline bodyweight was 101·4 kg (SD 22·5), BMI 35·6 kg/m2 (SD 6·6), and HbA1c 8·05% (SD 0·75; 64·4 mmol/mol [SD 8·2]). For the treatment regimen estimand, the mean percent change in bodyweight from baseline to week 72 was -5·1% (95% CI -6·0 to -4·2) with 6 mg (estimated treatment difference [ETD] -2·7 [95% CI -3·7 to -1·6]; p<0·0001), -7·0% (-7·8 to -6·2) with 12 mg (ETD -4·5 [-5·5 to -3·6]; p<0·0001), and -9·6% (-10·5 to -8·7) with 36 mg orforglipron (ETD -7·1 [-8·2 to -6·1]; p<0·0001), versus -2·5% (-3·0 to -1·9) with placebo (all p<0·0001 compared with placebo). All prespecified weight and cardiometabolic measures including HbA1c statistically significantly improved with orforglipron. Treatment discontinuations due to adverse events (mainly gastrointestinal-related) were higher for orforglipron (6·1-9·9%) versus placebo (4·1%). The most common adverse events with orforglipron were mild-to-moderate gastrointestinal events, predominantly occurring during dose escalation. Ten deaths were reported during the study: six with orforglipron and four with placebo. Investigators deemed all deaths unrelated to the study treatment, except for one case in the placebo group and one case in the 12 mg orforglipron group. For the case in the orforglipron group, no treatment-related association was reported.",
+          "labelZh": "發現",
+          "textZh": "從 2023 年 6 月 5 日至 2024 年 2 月 15 日，共有 2,859 名參與者接受篩選，其中 1,613 名（757 名 [46·9%] 女性）在劑量遞增階段後被隨機分配接受 orforglipron 6 毫克（n=329）、12 毫克（n=332）、36 毫克（n=322）或安慰劑（n=630），作為生活方式改變的輔助療法；1,444 名（89·5%）參與者完成了研究。基線體重為 101.4 公斤（標準差 22.5）、BMI 為 35.6 公斤／平方公尺（標準差 6.6），以及糖化血色素為 8.05%（標準差 0.75；64.4 毫莫耳／莫耳 [標準差 8.2]）。針對治療方案估計值，從基線到第 72 週，體重的平均變化百分比為：6 mg 組為 -5.1%（95% CI -6.0 至 -4.2）（估計治療差異 [ETD] 為 -2.7 [95% CI -3.7 至 -1.6]；p<0.0001）；12 mg 組為 -7.0%（-7.8 至 -6.2）（ETD 為 -4.5 [-5.5 至 -3.6]；p<0.0001）；36 mg orforglipron 組為 -9.6%（-10.5 至 -8.7）（ETD 為 -7.1 [-8.2 至 -6.1]；p<0.0001）；相較之下，安慰劑組為 -2.5%（-3.0 至 -1.9）（與安慰劑相比，所有 p 值均小於 0.0001）。使用 orforglipron 後，所有預先指定的體重和心臟代謝指標（包括 HbA1c）均有統計學上的顯著改善。與安慰劑組（4·1%）相比，orforglipron 組因不良事件（主要與胃腸道相關）而停藥的比例更高（6·1-9·9%）。orforglipron 最常見的不良事件是輕度至中度的胃腸道事件，主要發生在劑量增加期間。研究期間報告了 10 例死亡：6 例發生於使用 orforglipron 的受試者，4 例發生於使用安慰劑的受試者。研究人員認為所有死亡病例均與研究無關。"
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "In adults with obesity or overweight and type 2 diabetes, statistically superior reduction in bodyweight compared with placebo was demonstrated by once-daily orforglipron as an adjunct to lifestyle modification, with a safety profile similar to other GLP-1 receptor agonists.",
+          "labelZh": "詮釋",
+          "textZh": "在肥胖或超重且患有 2 型糖尿病的成人中，與安慰劑相比，每日一次的 Orforglipron 作為生活方式改變的輔助療法，顯示出統計學上更顯著的體重減輕，其安全性特徵與其他 GLP-1 受體激動劑相似。"
+        },
+        {
+          "label": "FUNDING",
+          "text": "Eli Lilly and Company.",
+          "labelZh": "經費來源",
+          "textZh": "禮來公司。"
+        }
+      ],
+      "doi": "10.1016/S0140-6736(25)02165-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41275875/",
+      "titleZh": "Orforglipron 是一種口服小分子 GLP-1 受體促效劑，用於治療患有 2 型糖尿病的肥胖患者 (ATTAIN-2)：一項第 3 期、雙盲、隨機、多中心、安慰劑對照試驗"
+    },
+    {
+      "pmid": "41240964",
+      "title": "Efficacy and safety of allogeneic CD19 CAR NK-cell therapy in systemic lupus erythematosus: a case series in China",
+      "journal": "Lancet",
+      "category": "四大綜合",
+      "date": "2026 Dec 20",
+      "sortDate": "2026-12-20",
+      "authors": "Gao J, Li M, Sun M, Yu Y, Kong R, Xu X, Liu S, Chen Q, et al.",
+      "abstract": [
+        {
+          "label": "BACKGROUND",
+          "text": "Lately, autologous CD19-targeting chimeric antigen receptor (CAR) T cells have shown excellent efficacy in treatment of autoimmune diseases, but with great safety concerns, such as infections. In this study, we aimed to evaluate the safety, tolerability, and efficacy of allogeneic CD19 CAR natural killer (NK)-cell therapy in patients with relapsed or refractory systemic lupus erythematosus (SLE).",
+          "labelZh": "背景",
+          "textZh": "最近，自體 CD19 靶向嵌合抗原受體 (CAR) T 細胞在治療自體免疫疾病方面顯示出卓越的療效，但存在諸多安全問題，例如感染。在本研究中，我們旨在評估同種異體 CD19 CAR 自然殺手 (NK) 細胞療法在復發性或難治性系統性紅斑狼瘡 (SLE) 患者中的安全性、耐受性和療效。"
+        },
+        {
+          "label": "METHODS",
+          "text": "In this open-label, single-arm, prospective, first-in-human case series, we evaluated allogeneic CD19 CAR NK-cell therapy in adult patients (aged 18-65 years) with relapsed or refractory SLE at one site in China. Patients who had received at least two previous standard systemic therapies and continued to exhibit moderate-to-severe disease activity were eligible for inclusion. This study consisted of schedule escalation and dose escalation, with schedule escalation from 7 days and dose escalation commencing at 0·75 × 109 CAR NK cells on day 0. All patients received a lymphodepleting conditioning regimen with fludarabine (25 mg/m2 per day) and cyclophosphamide (300 mg/m2 per day) administered daily from days -5 to -3, followed by three CAR NK-cell infusions within a single treatment cycle at identical dose levels and inter-infusion intervals. Dose-limiting adverse events were monitored in patients for 28 days. The primary endpoints of this study were safety and tolerability, including the incidence of dose-limiting toxicities and adverse events according to National Cancer Institute Common Terminology Criteria for Adverse Events version 5.0. This study was registered with ClinicalTrials.gov (NCT06010472) and follow-up is ongoing.",
+          "labelZh": "方法",
+          "textZh": "在這項開放標籤、單組、前瞻性、首次人體試驗的病例系列研究中，我們評估了同種異體 CD19 CAR NK 細胞療法在中國某個研究中心對患有復發性或難治性 SLE 的成年患者（18-65 歲）的療效。先前曾接受過至少兩種標準全身性治療，且持續表現出中度至重度疾病活動性的患者符合納入條件。本研究包括療程遞增和劑量遞增，療程遞增從 7 天開始，劑量遞增從第 0 天的 0·75 × 109 個 CAR NK 細胞開始。所有患者均接受淋巴細胞消融預處理方案，從第 -5 天至第 -3 天每日施用氟達拉濱 (25 mg/m2/天) 和環磷醯胺 (300 mg/m2/天)，然後在單一治療週期內以相同的劑量水準和輸注間隔進行三次 CAR-NK 細胞輸注。對患者進行為期 28 天的劑量限制性不良事件監測。本研究的主要終點是安全性與耐受性，包括根據美國國家癌症研究所《不良事件通用術語標準》第 5.0 版所定義的劑量限制性毒性與不良事件的發生率。本研究已在 ClinicalTrials.gov（NCT06010472）註冊，目前正在進行追蹤。"
+        },
+        {
+          "label": "FINDINGS",
+          "text": "18 patients with relapsed or refractory SLE with moderate-to-severe disease activity were enrolled between Aug 21, 2023, and June 16, 2024. Of the 18 patients, 17 (94%) were female; the median age was 37·5 years (IQR 32·0-39·8), and the median disease duration was 10·5 years (IQR 4·5-14·8). Patients had received at least two standard systemic therapies, including biological agents (belimumab and telitacicept) in 14 (78%) of 18 patients, and plasmapheresis in one patient. Cytokine release syndrome was reported in one (6%) of 18 patients (grade 1). Neurotoxicity and other CAR NK-cell therapy-related severe adverse events were not observed, and there were no dose-limiting toxicities. Of the nine patients with more than 12 months' follow-up, six (67%) attained DORIS remission and lupus low disease activity state.",
+          "labelZh": "發現",
+          "textZh": "2023 年 8 月 21 日至 2024 年 6 月 16 日期間，有 18 名患有復發性或難治性 SLE 且疾病活動度中度至重度的患者入組。在 18 名患者中，17 名 (94%) 為女性；中位數年齡為 37.5 歲（四分位距 32.0-39.8），中位數病程為 10.5 年（四分位距 4.5-14.8）。患者曾接受過至少兩種標準全身性治療，其中 18 名患者中有 14 名（78%）曾接受過生物製劑（貝利尤單抗和泰利塔西普）治療，1 名患者曾接受過血漿分離術治療。在 18 名患者中，有 1 名 (6%) 報告發生細胞激素釋放症候群（第 1 級）。未觀察到神經毒性和其他與 CAR NK 細胞治療相關的嚴重不良事件，也沒有劑量限制性毒性。在接受超過 12 個月追蹤的 9 名患者中，有 6 名 (67%) 達到 DORIS 緩解和狼瘡低疾病活動性狀態。"
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "This study suggests that allogeneic CAR NK-cell therapy is a potent option for treatment of autoimmune diseases and indicates that such a therapy might address limitations of current autologous CAR T-cell therapy, including manufacturing scale and time, access, safety, and cost.",
+          "labelZh": "詮釋",
+          "textZh": "本研究表明，同種異體 CAR-NK 細胞療法是治療自體免疫疾病的一種有效選擇，並指出這種療法可能解決目前自體 CAR-T 細胞療法的侷限性，包括製備規模和時間、可及性、安全性及成本。"
+        },
+        {
+          "label": "FUNDING",
+          "text": "Shanghai Municipal Health Commission, Changhai Hospital Affiliated to Naval Medical University, and National Natural Science Foundation of China.",
+          "labelZh": "經費來源",
+          "textZh": "上海市衛生健康委員會、海軍軍醫大學長海醫院及中國國家自然科學基金會。"
+        },
+        {
+          "label": "TRANSLATION",
+          "text": "For the Chinese translation of the abstract see Supplementary Materials section.",
+          "labelZh": "TRANSLATION",
+          "textZh": "摘要的中文譯文請參閱「補充資料」章節。"
+        }
+      ],
+      "doi": "10.1016/S0140-6736(25)01671-X",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41240964/",
+      "titleZh": "同種異體 CD19 CAR-NK 細胞療法在系統性紅斑狼瘡中的療效與安全性：中國的病例系列研究"
+    },
+    {
+      "pmid": "41207308",
+      "title": "Amylin and the renin-angiotensin system: risk or opportunity in amylin-based therapy?",
+      "journal": "Lancet",
+      "category": "四大綜合",
+      "date": "2026 Dec 20",
+      "sortDate": "2026-12-20",
+      "authors": "Muskiet MHA, Nardone M, Rensen PCN, Cherney DZI, Cooper ME",
+      "abstract": [
+        {
+          "text": "We hypothesise that amylin receptor agonists (eg, pramlintide) and dual amylin and calcitonin-receptor agonists (eg, cagrilintide), which are emerging treatments for obesity and type 2 diabetes, can activate the renin-angiotensin system (RAS) and potentially undermine the cardiorenal benefits of these therapies. Paradoxically, new-generation amylin-based therapies, such as CagriSema, showed substantial blood pressure reductions in phase 3 trials. Beyond amylin's weight loss-mediated effects, we hypothesise that concurrent use of RAS inhibitors (angiotensin-converting enzyme [ACE] inhibitors or angiotensin-receptor blockers) redirects amylin-induced RAS activation towards the protective alternative RAS pathway, which is characterised by vasodilatory, anti-inflammatory, and antiproliferative effects via Mas receptors, potentially explaining part of their therapeutic benefit and cardioprotective and renoprotective potential. To test this, we propose: (1) preclinical studies investigating amylin-RAS interactions with or without RAS blockade; (2) post-hoc analyses of phase 2/3 trials stratified by RAS inhibitor use; (3) biomarker studies monitoring renin, aldosterone, angiotensin-(1-7), and ACE2; and (4) mechanistic human studies prospectively assessing cardiovascular-kidney metabolic effects by RAS inhibitor status. These suggestions aim to determine whether RAS inhibition enhances the overall efficacy of amylin-based therapies, and whether RAS blockers should be strongly recommended in patients receiving them.",
           "labelZh": null,
-          "textZh": "自發性冠狀動脈剝離 (SCAD) 是越來越受認可的急性冠狀動脈症候群的病因，其特徵是冠狀動脈壁的各層自發性分離。該疾病主要影響年輕女性，而最近的登記和影像學研究顯示，SCAD 的發生率比先前認為的要高，這對其過去被歸類為罕見疾病的說法提出了質疑。在臨床上，SCAD 與早期發生不良事件的顯著風險有關，特別是在首次剝離後的最初幾週。鑑於自發性癒合的發生率很高，大多數患者首選保守治療，而血管重建通常僅用於持續性缺血或血流動力學受損的情況。然而，用於指導藥物治療與介入治療的證據仍然很少。本篇綜述總結了目前關於 SCAD 的流行病學、潛在機制（包括遺傳易感性）、診斷方法、治療原則、對生殖健康與婦女健康的影響，以及改善受影響患者預後的優先研究方向的證據。"
+          "textZh": "我們假設，作為肥胖症和第 2 型糖尿病的新興治療藥物，澱粉樣肽受體激動劑（例如普蘭林肽）以及澱粉樣肽和降鈣素受體雙重激動劑（例如卡格林肽）可以活化腎素-血管張力素系統（RAS），並可能削弱這些治療藥物對心腎的益處。具有諷刺意味的是，在第 3 期試驗中，CagriSema 等新一代以澱粉樣肽為基礎的療法顯示出顯著的血壓降低效果。除了胰澱澱素透過減重產生的作用外，我們假設同時使用 RAS 抑制劑（血管張力素轉換酶 [ACE] 抑制劑或血管張力素受體阻斷劑）會將胰澱澱素誘導的 RAS 活化轉向具有保護作用的替代 RAS 路徑，該路徑的特徵是透過 Mas 受體產生血管舒張、抗發炎和抗增生作用，這可能解釋了其部分治療益處以及心臟保護和腎臟保護潛力。為了驗證這一點，我們提出以下建議：(1) 進行臨床前研究，探討存在或不存在 RAS 阻斷作用情況下胰澱素與 RAS 的相互作用；(2) 對於依據 RAS 抑制劑使用情況分層的 2/3 期試驗進行事後分析；(3) 進行生物標誌物研究，監測腎素、醛固酮、血管緊張素-(1-7) 和 ACE2；以及 (4) 進行機制性人體研究，依據 RAS 抑制劑使用情況前瞻性評估心血管-腎臟代謝影響。這些建議旨在確定 RAS 抑制是否能增強以澱粉樣肽為基礎的治療的整體療效，以及是否應大力推薦使用 RAS 阻斷劑。"
         }
       ],
-      "doi": "10.1016/S0140-6736(26)01485-6",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43057279/",
-      "titleZh": "自發性冠狀動脈剝離：對婦女健康、臨床照護與未來研究的影響"
+      "doi": "10.1016/S0140-6736(25)01776-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41207308/",
+      "titleZh": "胰澱澱素與腎素－血管張力素系統：胰澱澱素療法中的風險還是機會？"
     },
     {
-      "pmid": "43057277",
-      "title": "Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial",
+      "pmid": "41202830",
+      "title": "Lessons from Africa: health diplomacy in HIV prevention",
       "journal": "Lancet",
       "category": "四大綜合",
-      "date": "2026 Dec 12",
-      "sortDate": "2026-12-12",
-      "authors": "Dabira ED, Natama HM, Erhart A, Bihoun B, Keita ML, Derra K, Bah A, Ilboudo N, et al.",
-      "abstract": [
-        {
-          "label": "BACKGROUND",
-          "text": "The R21/Matrix-M (R21) malaria vaccine candidate, recommended by WHO for use in young children, could be extended to the whole population. Seasonal mass vaccination (SMV) before peak malaria transmission could be a promising tool to accelerate progress towards malaria elimination. We aimed to evaluate the safety and effectiveness of SMV with R21 in two malaria-endemic settings in west Africa.",
-          "labelZh": "背景",
-          "textZh": "世界衛生組織建議在幼兒身上使用的 R21/Matrix-M（R21）瘧疾候選疫苗，其使用範圍可擴大至全體人口。在瘧疾傳播高峰期之前進行季節性大規模接種（SMV）可能是一個有希望的工具，有助於加速實現瘧疾消除的進程。我們的目標是評估在西非兩個瘧疾流行地區使用 R21 進行季節性大規模接種（SMV）的安全性和有效性。"
-        },
-        {
-          "label": "METHODS",
-          "text": "This open-label, cluster-randomised, controlled trial was conducted in The Gambia, a setting with low-to-moderate seasonal transmission, and Burkina Faso, a setting with intense seasonal transmission. 54 medium-sized villages (30 in The Gambia and 24 in Burkina Faso) were randomly assigned (1:1) by use of computer-restricted randomisation to receive either SMV with R21 (intervention group) or no SMV (control group). All study villages received national standard malaria control interventions. In the intervention group, residents who were aged 5 months and older, willing to comply with trial procedures, and could provide written informed consent (from parents or guardians for children aged <18 years plus assent for children aged 12-17 years) were eligible for vaccination. The intervention was delivered as three monthly doses of 5 μg (participants aged <15 years) or 10 μg (participants aged ≥15 years) R21 plus 50 μg of Matrix-M. The primary outcome was malaria prevalence at peak transmission, defined as the proportion of participants with Plasmodium falciparum infection assessed by quantitative PCR. This trial is registered with ClinicalTrials.gov (NCT06578572) and the Pan-African Clinical Trials Registry (PACTR202404544467702), and is ongoing.",
-          "labelZh": "方法",
-          "textZh": "這項開放標籤、叢集隨機對照試驗在季節性傳播率為低至中等的岡比亞以及季節性傳播率高的布吉納法索進行。54 個中型村莊（岡比亞 30 個，布吉納法索 24 個）透過電腦限制的隨機分配方式，以 1:1 的比例隨機分配接受含 R21 的 SMV（干預組）或不接受 SMV（對照組）。所有研究村莊均接受了國家標準的瘧疾防治干預措施。在介入組中，年滿 5 個月、願意遵守試驗程序且能夠提供書面知情同意書（18 歲以下兒童由父母或監護人提供，12 至 17 歲兒童另需提供同意書）的居民符合接種疫苗的資格。干預措施為每三個月接種一次，每次劑量為 5 μg（15 歲以下參與者）或 10 μg（15 歲及以上參與者）的 R21 加上 50 μg 的 Matrix-M。主要療效指標為瘧疾傳播高峰期的瘧疾盛行率，定義為透過定量 PCR 評估的惡性瘧原蟲感染參與者的比例。本試驗已在 ClinicalTrials.gov（NCT06578572）和泛非臨床試驗登記處（PACTR202404544467702）登記，目前仍在進行中。"
-        },
-        {
-          "label": "FINDINGS",
-          "text": "The intervention was delivered between May 30, and Aug 21, 2024. A cross-sectional survey to estimate the primary endpoint was conducted between Nov 18 and Dec 6, 2024. The population available for vaccination varied across the three rounds. In The Gambia, among 4311 total residents in intervention villages, 2565 (59·5%) received three vaccine doses; in Burkina Faso, among 6235 total residents in intervention villages, 4072 (65·3%) received three vaccine doses. SMV with R21 reduced the odds of malaria infection by 70% (adjusted odds ratio 0·30 [95% CI 0·20-0·44]; p<0·0001) in The Gambia and by 25% (0·75 [95% CI 0·58-0·98]; p=0·036) in Burkina Faso. In The Gambia, prevalence decreased across all age groups, whereas in Burkina Faso the largest effect was observed in children younger than 5 years. The vaccine was safe and well tolerated. 651 adverse events were reported in 581 (13·5%) vaccine recipients in The Gambia, and 795 adverse events were reported in 705 (11·3%) vaccine recipients in Burkina Faso. Among 69 serious adverse events reported overall, only one was considered related to vaccination (febrile convulsions in a female participant aged 8 years after the second dose in The Gambia).",
-          "labelZh": "發現",
-          "textZh": "該項介入措施於 2024 年 5 月 30 日至 8 月 21 日期間實施。2024 年 11 月 18 日至 12 月 6 日期間進行了一項橫斷面調查，以估計主要療效指標。在三輪接種中，可接種疫苗的人口有所不同。在甘比亞，在介入村莊的 4311 名居民中，有 2565 人（59.5%）接種了三劑疫苗；在布吉納法索，在介入村莊的 6235 名居民中，有 4072 人（65.3%）接種了三劑疫苗。在岡比亞，含有 R21 的 SMV 將瘧疾感染的機率降低了 70%（調整後的勝算比為 0·30 [95% CI 0·20-0·44]；p<0·0001）；在布吉納法索，則降低了 25%（0·75 [95% CI 0·58-0·98]；p=0·036）。在甘比亞，所有年齡組的盛行率都有所下降，而在布吉納法索，5 歲以下兒童的影響最大。該疫苗安全且耐受性良好。在甘比亞，581 名（13.5%）接種者中報告了 651 起不良事件；在布吉納法索，705 名（11.3%）接種者中報告了 795 起不良事件。在報告的 69 起嚴重不良事件中，只有一起被認為與接種疫苗有關（一名 8 歲的女性參與者在岡比亞接種第二劑後出現發燒性痙攣）。"
-        },
-        {
-          "label": "INTERPRETATION",
-          "text": "SMV with R21 reduced malaria prevalence in both settings. It could become an additional strategy for malaria control in endemic areas of seasonal transmission. In low-to-moderate transmission settings, the vaccine could accelerate progress towards elimination; in high-transmission areas it could further reduce the malaria burden.",
-          "labelZh": "詮釋",
-          "textZh": "在兩種環境中，含有 R21 的 SMV 都降低了瘧疾的盛行率。這可能成為在季節性傳播的流行地區控制瘧疾的另一項策略。在傳播率偏低至中等的地區，該疫苗可以加速根除瘧疾的進程；在傳播率高的地區，該疫苗可以進一步減輕瘧疾的負擔。"
-        },
-        {
-          "label": "FUNDING",
-          "text": "UK Medical Research Council and the UK Foreign, Commonwealth & Development Office.",
-          "labelZh": "經費來源",
-          "textZh": "英國醫學研究委員會與英國外交、聯邦及發展事務部。"
-        }
-      ],
-      "doi": "10.1016/S0140-6736(26)01562-X",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43057277/",
-      "titleZh": "在甘比亞和布吉納法索進行的 R21/Matrix-M 季節性大規模接種以預防瘧疾：一項開放標籤、群組隨機化、對照試驗"
+      "date": "2026 Dec 20",
+      "sortDate": "2026-12-20",
+      "authors": "Karim QA",
+      "abstract": [],
+      "doi": "10.1016/S0140-6736(25)01976-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41202830/",
+      "titleZh": "非洲的經驗：愛滋病毒預防的衛生外交"
     },
     {
-      "pmid": "43003106",
-      "title": "Cardiovascular outcomes with survodutide in adults with obesity at increased cardiovascular risk (SYNCHRONIZE-CVOT): a double-blind, randomised, placebo-controlled, phase 3 trial",
-      "journal": "Lancet",
+      "pmid": "43198043",
+      "title": "Polyendocrine Metabolic Ovarian Syndrome",
+      "journal": "NEJM",
       "category": "四大綜合",
-      "date": "2026 Dec 12",
-      "sortDate": "2026-12-12",
-      "authors": "Bozkurt B, le Roux CW, Wharton S, Butt JH, Startseva E, Sumin M, Marshall SR, Hussain SA, et al.",
+      "date": "2026 Dec 17",
+      "sortDate": "2026-12-17",
+      "authors": "Teede HJ",
       "abstract": [
         {
-          "label": "BACKGROUND",
-          "text": "Survodutide, a glucagon receptor and GLP-1 receptor dual agonist, improved markers of cardiometabolic health in people with obesity, but cardiovascular safety for this new class remains to be established.",
-          "labelZh": "背景",
-          "textZh": "Survodutide 是一種胰高血糖素受體和 GLP-1 受體的雙重激動劑，可改善肥胖患者的心臟代謝健康指標，但這一新類藥物的心血管安全性仍有待確定。"
-        },
-        {
-          "label": "METHODS",
-          "text": "SYNCHRONIZE-CVOT was a global, phase 3, randomised, double-blind, parallel-group, placebo-controlled, multicentre, event-driven, cardiovascular safety trial conducted at 524 clinical sites in 34 countries. We included participants aged 18 years or older with a BMI of 27 kg/m2 or greater and established cardiovascular disease or at least two obesity complications or risk factors for cardiovascular disease; participants with chronic kidney disease were eligible if they also had a BMI of 30 kg/m2 or greater. Participants were randomly assigned by interactive response technology (1:1:1) to once-weekly subcutaneous survodutide (up-titrated to 3·6 mg or 6·0 mg) or placebo. The primary endpoint was a composite of death from cardiovascular causes, non-fatal stroke, non-fatal myocardial infarction, ischaemia-related coronary revascularisation, or heart failure event (targeting 189 primary endpoint events). We assessed the non-inferiority of pooled survodutide compared with placebo with a margin of 1·65 for the upper limit of the two-sided 95% CI of the hazard ratio (HR). Efficacy and safety analyses included all randomly assigned participants who received at least one dose of survodutide or placebo. The primary analysis was performed according to the treatment-regimen estimand, which assessed treatment effects regardless of any early discontinuation of survodutide or placebo, temporary stop, the use of protocol-prohibited obesity medications, or a prolonged dose-escalation period. This completed trial is registered with ClinicalTrials.gov, NCT06077864.",
-          "labelZh": "方法",
-          "textZh": "SYNCHRONIZE-CVOT 是一項全球性、第 3 期、隨機、雙盲、平行組、安慰劑對照、多中心、事件驅動的心血管安全性試驗，在 34 個國家／地區的 524 個臨床試驗中心進行。我們納入的參與者年滿 18 歲，身體質量指數 (BMI) 為 27 kg/m2 或以上，且患有確診的心血管疾病或至少兩種肥胖併發症或心血管疾病的風險因子；患有慢性腎臟病的參與者若 BMI 也為 30 kg/m2 或以上，則符合資格。參與者透過互動式回覆技術（1:1:1）被隨機分配至每週一次皮下注射 survodutide（劑量上調至 3·6 毫克或 6·0 毫克）或安慰劑組。主要療效指標是由心血管疾病導致的死亡、非致死性中風、非致死性心肌梗塞、缺血相關的冠狀動脈血管重建或心臟衰竭事件組成的複合指標（目標為 189 起主要療效指標事件）。我們評估了合併 survodutide 與安慰劑相比的非劣效性，風險比 (HR) 雙側 95% CI 的上限邊際為 1·65。療效和安全性分析包括所有隨機分配且至少接受過一次 survodutide 或安慰劑的參與者。主要分析是根據治療方案估計值進行的，該估計值評估了治療效果，無論是否提前停用 survodutide 或安慰劑、暫時停藥、使用計畫書禁止的肥胖藥物，或延長劑量增加期。"
-        },
-        {
-          "label": "FINDINGS",
-          "text": "From Nov 20, 2023, to Nov 8, 2024, we screened 7753 participants, of whom 5530 (71·3%) participants were recruited and randomly assigned to treatment. 23 (0·4%) participants were not treated; 1836 (33·3%) of 5507 participants received survodutide 3·6 mg, 1835 (33·3%) received 6·0 mg, and 1836 (33·3%) received placebo; 2194 (39·8%) were female, 3313 (60·2%) were male, and 4332 (78·7%) were White. Median time in study was 22·0 months (IQR 20·1-23·7). 1029 (56·0%) in the survodutide 3·6 mg group, 1039 (56·6%) in the survodutide 6·0 mg group, and 1083 (59·0%) in the placebo group remained on treatment until study closeout. The primary endpoint occurred in 136 (3·7%) of 3671 participants in the survodutide group and in 76 (4·1%) 1836 participants in the placebo group (HR 0·89 [95% CI 0·67-1·18; p<0·0001 for non-inferiority). Adverse events occurred in 1708 (93·0%) of 1836 participants with survodutide 3·6 mg, 1708 (93·1%) of 1835 with survodutide 6·0 mg, and 1571 (85·6%) of 1836 with placebo. Gastrointestinal adverse events were more frequent with survodutide than in the placebo group (nausea occurred in 882 [48·0%] of 1836 participants in the 3·6 mg group and 900 [49·0%] of 1835 in the 6·0 mg group vs 223 [12·1%] of 1836 in the placebo group, and vomiting occurred in 582 [31·7%] participants in the 3·6 mg group and 623 [34·0%] in the 6·0 mg group vs 89 [4·8%] in the placebo group). Gastrointestinal adverse events leading to treatment discontinuations occurred in 354 (19·3%) participants in the survodutide 3·6 mg group, 381 (20·8%) in the survodutide 6·0 mg, and 34 (1·9%) in the placebo group. Serious adverse events occurred at similar rates across treatment groups (413 [22·5%] in the survodutide 3·6 mg group, 381 [20·8%] in the survodutide 6·0 mg, and 439 [23·9%] in the placebo group). Fatal adverse events were similar across treatment groups (16 [0·9%] in the survodutide 3·6 mg group, 16 [0·9%] in the survodutide 6·0 mg, and 11 [0·6%] in the placebo group) and were primarily due to cardiac disorders (six [0·3%] in the survodutide 3·6 mg group, seven [0·4%] in the survodutide 6·0 mg, and six [0·3%] in the placebo group).",
-          "labelZh": "發現",
-          "textZh": "從 2023 年 11 月 20 日至 2024 年 11 月 8 日，我們篩選了 7753 名參與者，其中 5530 名 (71·3%) 參與者被招募並隨機分配接受治療。23 名 (0·4%) 參與者未接受治療；5507 名參與者中有 1836 名 (33·3%) 接受 survodutide 3·6 毫克治療，1835 名 (33·3%) 接受 6·0 毫克治療，1836 名 (33·3%) 接受安慰劑治療；2194 名 (39·8%) 為女性，3313 名 (60·2%) 為男性，4332 名 (78·7%) 為白人。研究的中位時間為 22.0 個月（四分位距 20.1-23.7）。survodutide 3.6 毫克組中有 1029 人（56.0%）、survodutide 6.0 毫克組中有 1039 人（56.6%）、安慰劑組中有 1083 人（59.0%）持續接受治療至研究結束。survodutide 組 3671 名參與者中有 136 名 (3·7%) 出現主要療效指標，安慰劑組 1836 名參與者中有 76 名 (4·1%) 出現主要療效指標（風險比 0·89 [95% 信賴區間 0·67-1·18；非劣效性 p<0·0001）。在 1836 名使用 survodutide 3·6 mg 的參與者中，有 1708 人 (93·0%) 發生不良事件；在 1835 名使用 survodutide 6·0 mg 的參與者中，有 1708 人 (93·1%) 發生不良事件；在 1836 名使用安慰劑的參與者中，有 1571 人 (85·6%) 發生不良事件。使用 survodutide 的胃腸道不良事件發生率高於安慰劑組（3·6 mg 組 1836 名參與者中有 882 名 [48·0%] 出現噁心，6·0 mg 組 1835 名參與者中有 900 名 [49·0%] 出現噁心，而安慰劑組 1836 名參與者中有 223 名 [12·1%] 出現噁心；3·6 mg 組 582 名參與者中有 582 名 [31·7%] 出現嘔吐，6·0 mg 組 623 名參與者中有 623 名 [34·0%] 出現嘔吐，而安慰劑組 89 名參與者中有 89 名 [4·8%] 出現嘔吐）。導致停藥的胃腸道不良事件"
-        },
-        {
-          "label": "INTERPRETATION",
-          "text": "In participants with obesity with established cardiovascular disease or chronic kidney disease or at increased risk of cardiovascular disease, survodutide was not associated with increased risk for the primary composite endpoint of death from cardiovascular causes, non-fatal stroke, non-fatal myocardial infarction, ischaemia-related coronary revascularisation, or heart failure event compared with placebo. This cardiovascular safety trial provides clinicians with reassuring data that treatment with survodutide, a novel glucagon receptor-GLP-1 receptor dual agonist, is not associated with increased cardiovascular risk.",
-          "labelZh": "詮釋",
-          "textZh": "在患有已確診心血管疾病或慢性腎臟疾病或心血管疾病風險增加的肥胖參與者中，與安慰劑相比，survodutide與主要複合終點（心血管疾病導致的死亡、非致死性中風、非致死性心肌梗塞、缺血相關冠狀動脈血運重建或心臟衰竭事件）的風險增加無關。這項心血管安全性試驗為臨床醫師提供了令人安心的資料，顯示使用新型胰高血糖素受體-GLP-1 受體雙重激動劑 survodutide 進行治療與心血管風險增加無關。"
-        },
-        {
-          "label": "FUNDING",
-          "text": "Boehringer Ingelheim.",
-          "labelZh": "經費來源",
-          "textZh": "勃林格殷格翰。"
-        }
-      ],
-      "doi": "10.1016/S0140-6736(26)02140-9",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43003106/",
-      "titleZh": "在心血管風險增加的肥胖成人中，使用 survodutide 的心血管結果（SYNCHRONIZE-CVOT）：一項雙盲、隨機、安慰劑對照的第三期試驗"
-    },
-    {
-      "pmid": "42982076",
-      "title": "Preparing for responsive management versus renal dialysis in older people living with kidney failure and frailty or multimorbidity in the UK (Prepare for Kidney Care): a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial",
-      "journal": "Lancet",
-      "category": "四大綜合",
-      "date": "2026 Dec 12",
-      "sortDate": "2026-12-12",
-      "authors": "Caskey FJ, Worthington J, Liu Y, MacNeill SJ, Rooshenas L, Garfield K, Frost J, Soundy A, et al.",
-      "abstract": [
-        {
-          "label": "BACKGROUND",
-          "text": "The comparative effectiveness of conservative kidney management and dialysis in older people (aged ≥80 years regardless of frailty and comorbidity or aged 65-79 years if frailty or multimorbidity are present) living with kidney failure is unknown. We aimed to assess the relative effectiveness of preparing for responsive management-a protocolised version of conservative kidney management-and preparing for renal dialysis.",
-          "labelZh": "背景",
-          "textZh": "對於患有腎衰竭的老年人（無論是否存在虛弱和合併症，年齡 ≥80 歲，或如果存在虛弱或多重合併症，年齡為 65-79 歲），保守性腎臟管理與透析的比較療效尚不清楚。我們的目標是評估準備應對性治療（保守性腎臟治療的標準化版本）與準備腎臟透析的相對療效。"
-        },
-        {
-          "label": "METHODS",
-          "text": "Prepare for Kidney Care was a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial conducted in 31 kidney centres in England, Wales, Scotland, and Northern Ireland. Eligible patients had an estimated glomerular filtration rate below 15 mL/min per 1·73 m2, confirmed by at least one confirmatory reading in the 12 months preceding consent that was not due to acute kidney injury, and were either aged 80 years or older, or aged 65-79 years with a WHO performance status of at least 3 or a Davies comorbidity score of at least 2. Eligible participants were randomly assigned (1:1) to prepare for responsive management-a patient-centred approach focused on slowing disease progression, active symptom management, and preserving quality of life without the use of dialysis or kidney transplantation-or to prepare for renal dialysis. Randomisation was stratified by centre and minimised by age; a centralised system ensured allocation concealment until randomisation had taken place. The primary outcome was the mean difference in quality-adjusted life-years (QALYs), combining length and health-related quality of life from the patient-reported EQ-5D-5L scale, including all follow-up from randomisation to Aug 31, 2025. The primary outcome was analysed by intention to treat in the full analysis set, which included all randomly assigned participants, with missing EQ-5D-5L values for living participants imputed. Harms (hospital admissions and dialysis access complications) and adverse events (deaths and hospital admissions, by cause) were assessed in the full analysis set. The trial was registered with ISRCTN, 17133653 (completed).",
-          "labelZh": "方法",
-          "textZh": "「為腎臟照護做好準備」是一項兩組、優效性、平行組、開放標籤、實用性、第 3 期、個別隨機對照試驗，在英格蘭、威爾斯、蘇格蘭和北愛爾蘭的 31 家腎臟中心進行。符合條件的患者估計腎小球濾過率低於每 1·73 m2 15 mL/min，並在簽署同意書前 12 個月內至少有一次確認性檢測結果，且非因急性腎損傷所致，且年滿 80 歲或年齡在 65-79 歲之間，且世界衛生組織 (WHO) 體能狀態評分為至少 3 分或 Davies 共病分數至少為 2 分。符合條件的參與者被隨機分配（1:1）至「準備接受積極管理」組（一種以患者為中心的治療方法，著重於減緩疾病惡化、積極管理症狀，並在不使用透析或腎臟移植的情況下維持生活品質）或「準備接受腎臟透析」組。隨機分組依中心分層，並依年齡最小化；在隨機分組完成前，由集中式系統確保分配的隱蔽性。主要療效指標是品質調整生命年數（QALY）的平均差異，結合患者回報的 EQ-5D-5L 量表中的壽命與健康相關生活品質，包括從隨機分組到 2025 年 8 月 31 日的所有追蹤。主要療效指標在全分析族群中按意圖治療原則進行分析，該族群包括所有隨機分配的參與者，並對存活參與者缺失的 EQ-5D-5L 值進行填補。不良事件（住院次數、"
-        },
-        {
-          "label": "FINDINGS",
-          "text": "From July 1, 2017, to Aug 31, 2024, 6120 patients were screened across 31 kidney centres in the UK, 445 (7%) of whom were eligible and agreed to be randomly assigned. 228 (51%) of 445 participants were randomly assigned to prepare for responsive management and 217 (49%) of 445 participants were randomly assigned to prepare for renal dialysis. Median age was 82 years (IQR 80 to 86) and 137 (31%) of 445 participants were female. After a mean follow-up duration of 4·5 years (SD 2·1), mean QALYs were 1·354 (95% CI 1·201 to 1·508) in the prepare for responsive management group and 1·472 (1·288 to 1·655) in the prepare for renal dialysis group (adjusted mean difference -0·147 [95% CI -0·350 to 0·056] p=0·16). Specific harms outcomes were not prespecified, but hospital admission rates were similar in the two groups and dialysis access complications were significantly lower in the prepare for responsive management group (adjusted incident rate ratio 0·41 [95% CI 0·19 to 0·88]), based on 74 events in 36 participants across both groups. There were 667 serious adverse events in the prepare for responsive management group (157 [69%] of 228 participants died, with 510 hospital admissions) and 578 in the prepare for renal dialysis group (136 [63%] of 217 participants died, with 442 hospital admissions). None of these serious adverse events met the criteria for expedited reporting.",
-          "labelZh": "發現",
-          "textZh": "從 2017 年 7 月 1 日至 2024 年 8 月 31 日，英國 31 家腎臟中心共篩選了 6,120 名患者，其中 445 名（7%）符合條件並同意被隨機分配。在 445 名參與者中，228 名（51%）被隨機分配至準備接受應對性治療的組別，217 名（49%）被隨機分配至準備接受腎臟透析的組別。中位數年齡為 82 歲（四分位距 80 至 86 歲），445 名參與者中有 137 名（31%）為女性。在平均 4.5 年的追蹤期（標準差 2.1）後，準備接受應對性治療組的平均 QALY 為 1.354（95% 信賴區間 1.201 至 1.508），準備接受腎臟透析組的平均 QALY 為 1.472（1.288 至 1.655）（調整後的平均差值為 -0.147 [95% 信賴區間 -0.350 至 0.056]，p=0.16）。並未預先指定具體的傷害結果，但兩個組別的住院率相似，且根據兩個組別共 36 名參與者的 74 起事件，準備接受應對性治療組的透析通路併發症顯著較低（調整後的發生率比為 0.41 [95% CI 0.19 至 0.88]）。準備接受應對性治療組發生 667 起嚴重不良事件（228 名參與者中有 157 名 [69%] 死亡，510 人住院），準備接受腎臟透析組發生 578 起嚴重不良事件（217 名參與者中有 136 名 [63%] 死亡，442 人住院）。這些嚴重不良事件均不符合快速通報的標準。"
-        },
-        {
-          "label": "INTERPRETATION",
-          "text": "Among older people living with kidney failure and frailty or multimorbidity, we found no evidence that either preparing for responsive management or preparing for renal dialysis was superior in terms of QALYs over a mean follow-up duration of 4·5 years. This trial provides novel comparative information for clinical decision making.",
-          "labelZh": "詮釋",
-          "textZh": "在患有腎衰竭且存在衰弱或多重病症的老年人中，我們沒有發現任何證據表明，在平均 4.5 年的追蹤期內，無論是準備應對性管理還是準備腎臟透析，在 QALY 方面都更為優越。本試驗為臨床決策提供了新穎的比較資訊。"
-        },
-        {
-          "label": "FUNDING",
-          "text": "National Institute for Health Research Health Technology Assessment programme.",
-          "labelZh": "經費來源",
-          "textZh": "國家衛生研究院衛生技術評估計畫。"
-        }
-      ],
-      "doi": "10.1016/S0140-6736(26)01818-0",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42982076/",
-      "titleZh": "在英國患有腎衰竭與衰弱或多重疾病的老年人中，比較應對式管理與腎臟透析的準備工作（準備腎臟照護）：一項雙組、優效性、平行組、開放標籤、實用性、第 3 期、個別隨機對照試驗"
-    },
-    {
-      "pmid": "42759527",
-      "title": "Precision prevention and early detection: framework for a new clinical cancer control pathway",
-      "journal": "Lancet",
-      "category": "四大綜合",
-      "date": "2026 Dec 12",
-      "sortDate": "2026-12-12",
-      "authors": "Rebbeck TR",
-      "abstract": [
-        {
-          "text": "Stage at diagnosis remains the strongest determinant of cancer survival, yet only 13% of cancers are detected through guideline-based screening, and 20-50% first present in an emergency department. Precision prevention and early detection (PPED) tailors cancer control by asking who is at elevated risk of developing cancer, what preventive intervention is appropriate, when should intervention be applied and at what intensity, and how and where preventive services should be delivered. De-escalation of preventive interventions in low-risk individuals is as important as preventive care escalation in high-risk individuals. The hereditary cancer syndromes demonstrate that this logic works when cancer risk is sufficiently enriched. Although the science must continue to mature, the health-system infrastructure and workforce required to sustain longitudinal prevention planning are a defining cancer control challenge in the next decade.",
+          "text": "Polyendocrine metabolic ovarian syndrome (PMOS), formerly known as polycystic ovary syndrome (PCOS), is an endocrine and metabolic-driven disorder with heterogeneous clinical features spanning reproductive, cardiometabolic, psychological, and dermatologic manifestations. It affects 10 to 15% of women worldwide. International guideline-based diagnostic criteria rely on endocrine measures and manifestations including hyperandrogenism, ovulatory dysfunction, and follicular arrest or anti-Müllerian hormone levels. When the condition is diagnosed, further screening for metabolic risk factors, sleep apnea, depression, anxiety, and eating disorders is recommended. Treatment includes information provision, healthy lifestyle measures, and common therapies targeted to key presenting reproductive, metabolic, psychological, and dermatologic features aligned to primary patient concerns. Substantive gaps remain, with no dedicated PMOS therapies developed and approved to date and sparse evidence for many generic therapies in persons with the disorder.",
           "labelZh": null,
-          "textZh": "診斷時的癌症分期仍然是癌症存活率的最強決定因素，但只有 13% 的癌症是透過依循指南的篩檢發現的，而 20-50% 的癌症是首次在急診室發現的。精準預防與早期檢測 (PPED) 透過以下問題來量身制定癌症控制策略：誰罹患癌症的風險較高、哪種預防性干預措施合適、應在何時以何種強度實施干預措施，以及應如何、在何處提供預防性服務。對低風險族群降低預防性介入的強度，與對高風險族群加強預防性照護同樣重要。遺傳性癌症症候群表明，當癌症風險充分累積時，這種邏輯是有效的。儘管科學必須持續發展，但維持長期預防規劃所需的衛生系統基礎設施和人力，將是未來十年癌症防治的關鍵挑戰。"
+          "textZh": "多內分泌代謝性卵巢症候群（PMOS），舊稱多囊性卵巢症候群（PCOS），是一種由內分泌和代謝驅動的疾病，具有多樣的臨床特徵，包括生殖、心臟代謝、心理和皮膚方面的表現。此疾病影響全球 10% 至 15% 的女性。基於國際指南的診斷標準依賴內分泌指標與表現，包括高雄激素血症、排卵功能障礙、濾泡發育停滯或抗苗勒氏管激素水平。診斷出此疾病後，建議進一步篩查代謝風險因子、睡眠呼吸中止、憂鬱症、焦慮症和飲食失調。治療包括提供資訊、健康生活方式措施，以及針對主要表現的生殖、代謝、心理和皮膚特徵，並與患者的主要顧慮相一致的常見治療方法。目前仍存在實質性的差距，迄今尚未開發並核准專門針對 PMOS 的治療方法，且針對患有此疾病的患者，許多通用治療方法的證據也寥寥無幾。"
         }
       ],
-      "doi": "10.1016/S0140-6736(26)01669-7",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42759527/",
-      "titleZh": "精準預防與早期檢測：全新臨床癌症控制途徑的框架"
+      "doi": "10.1056/NEJMcp2609888",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198043/",
+      "titleZh": "多內分泌代謝性卵巢症候群"
     },
     {
-      "pmid": "43172233",
-      "title": "Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial",
-      "journal": "Lancet",
+      "pmid": "43198042",
+      "title": "Sevabertinib and Acquired Resistance in HER2-Mutant Non-Small-Cell Lung Cancer",
+      "journal": "NEJM",
       "category": "四大綜合",
-      "date": "2026 Dec 11",
-      "sortDate": "2026-12-11",
-      "authors": "Kumar S, Manteca MVM, Costa LJ, Midha S, Pianko MJ, Dimopoulos MA, Bryant A, Chen W, et al.",
+      "date": "2026 Dec 17",
+      "sortDate": "2026-12-17",
+      "authors": "Le X, Wu L, Daniele G, Yang TY, Lu S, Loong H, Shinno Y, Li L, et al.",
       "abstract": [
         {
           "label": "BACKGROUND",
-          "text": "This study addresses the growing need for effective, tolerable, and accessible treatment options for patients with multiple myeloma, as front-line anti-CD38-based quadruplets make triple-class exposure or refractoriness common as early as first relapse. We aimed to evaluate etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma.",
+          "text": "Human epidermal growth factor receptor 2 (HER2) mutation has been established as an oncogenic driver in non-small-cell lung cancer (NSCLC). Sevabertinib is an oral, reversible tyrosine kinase inhibitor for the treatment of advanced NSCLC with HER2 mutations.",
           "labelZh": "背景",
-          "textZh": "本研究旨在滿足多發性骨髓瘤患者對有效、可耐受且易於獲得的治療方案日益增長的需求，因為基於抗 CD38 的一線四藥聯合治療方案導致三藥聯合治療或難治性在首次復發時就變得普遍。我們的目標是評估 etentamig 與標準可用治療藥物在復發性或難治性多發性骨髓瘤患者中的效果。"
+          "textZh": "人類表皮生長因子受體 2 (HER2) 突變已被證實是非小細胞肺癌 (NSCLC) 的致癌驅動因子。Sevabertinib 是一種口服、可逆的酪氨酸激酶抑制劑，用於治療帶有 HER2 突變的晚期 NSCLC。"
         },
         {
           "label": "METHODS",
-          "text": "CERVINO was a multicentre, open-label, randomised, phase 3 trial that enrolled patients from 124 hospitals in 23 countries. Eligible patients aged 18 years or older with triple-class (proteasome inhibitor, immunomodulatory drug, and anti-CD38 monoclonal antibody) exposed relapsed or refractory multiple myeloma and two or more previous lines of therapy were randomly assigned (1:1) to etentamig 60 mg (intravenous) every 4 weeks or standard available therapy (carfilzomib plus dexamethasone; selinexor plus bortezomib and dexamethasone; or elotuzumab plus pomalidomide and dexamethasone) according to approved administration schedules and local practices. Randomisation was stratified by number of previous lines of therapy (two vs three or more); International Staging System stage at study entry (stage I or II vs stage III) as assessed by the investigator; and geographical region (North America vs Europe vs other). Within each of the 12 strata, patients were randomly assigned 1:1 using permuted blocks of size four. The dual primary endpoints were overall response and progression-free survival per independent review committee, assessed in all randomly assigned patients. Safety was assessed in all randomly assigned participants who received at least one dose of study drug. This study is registered with ClinicalTrials.gov, NCT06158841, and is ongoing.",
+          "text": "We conducted an open-label, multicohort, phase 1-2 study to evaluate sevabertinib at a dose of 20 mg twice daily in patients with advanced or metastatic HER2-mutant NSCLC. Previously untreated patients were enrolled in cohort F, and previously treated patients with active brain metastases in cohort G. The primary end point was an objective response, as assessed by blinded independent central review. Secondary end points included duration of response and progression-free survival. Circulating tumor DNA (ctDNA) was analyzed before treatment and at progression to detect putative resistance mechanisms.",
           "labelZh": "方法",
-          "textZh": "CERVINO 是一項多中心、開放標籤、隨機、第 3 期試驗，招募了來自 23 個國家 124 家醫院的患者。符合條件的患者年滿 18 歲，患有曾接受三種藥物（蛋白酶體抑制劑、免疫調節藥物和抗 CD38 單株抗體）治療的復發性或難治性多發性骨髓瘤，且既往接受過兩線或以上治療，根據核准的給藥計畫和當地慣例，以 1:1 的比例隨機分配至每 4 週接受 60 毫克 etentamig（靜脈注射）或標準可用治療（卡非佐米加地塞米松；selinexor 加硼替佐米和地塞米松；或 elotuzumab 加泊馬利多胺和地塞米松）。隨機分組依據先前治療線數（兩線與三線或以上）、研究人員在研究開始時評估的國際分期系統分期（I 期或 II 期與 III 期）以及地理區域（北美與歐洲與其他地區）進行分層。在 12 個分層中，患者以 1:1 的比例，使用大小為四的隨機區塊隨機分組。根據獨立審查委員會的評估，雙重主要療效指標為整體緩解率和無惡化存活期，並對所有隨機分組的患者進行評估。對所有接受至少一劑研究藥物的隨機分配參與者進行安全性評估。本研究已在 ClinicalTrials.gov 上註冊，編號為 NCT06158841，目前仍在進行中。"
+          "textZh": "我們進行了一項開放標籤、多群組、第 1-2 期研究，以評估每日兩次 20 毫克劑量的 sevabertinib 對於患有晚期或轉移性 HER2 突變 NSCLC 患者的療效。先前未接受過治療的患者被納入 F 組，而先前接受過治療且有活動性腦轉移的患者被納入 G 組。主要終點是客觀緩解，由盲態獨立中心審查評估。次要評估指標包括緩解持續時間和無惡化存活期。在治療前和疾病惡化時分析循環腫瘤 DNA (ctDNA)，以檢測推測的抗藥性機制。"
         },
         {
-          "label": "FINDINGS",
-          "text": "Between June 2, 2024, and March 5, 2026, 498 patients were screened for eligibility, 393 of whom were randomly assigned to etentamig (n=196) or standard available therapy (n=197). 207 (53%) of 393 patients were male and 186 (47%) were female; 254 (65%) patients were White, 107 (27%) were Asian, 24 (6%) were Black or African American, and eight (2%) were other races. At 11·4 months (IQR 7·7-15·2) median follow-up, both primary endpoints were met. Overall response assessed by independent review committee was observed in 145 of 196 patients (74% [95% CI 67·25-79·97]) in the etentamig group versus 90 of 197 patients (46% [38·59-52·91]) in the standard available therapy group (rate difference 28·3 percentage points [95% CI 18·48-37·46]; p<0·0001). Median progression-free survival was not reached (95% CI 14·55 months to not estimable) with etentamig versus 6·2 months (95% CI 4·63 to 7·26) with standard available therapy (hazard ratio 0·40 [95% CI 0·29-0·54]; p<0·0001). Among treated patients, grade 3 or 4 adverse events occurred in 138 (71%) of 195 patients with etentamig and 115 (60%) of 193 patients with standard available therapy; the most haematological common grade 3 or 4 events were neutropenia (75 [38%] vs 29 [15%]) and anaemia (28 [14%] vs 35 [18%]), respectively. Grade 3 or 4 infections occurred in 54 (28%) of 195 patients in the etentamig group and 37 (19%) of 193 patients in the standard available therapy group. Serious treatment-emergent adverse events occurred in 101 (52%) of 195 patients with etentamig and 78 (40%) of 193 patients with standard available therapy; the most frequent serious adverse events were cytokine release syndrome (31 [16%] vs zero) and pneumonia (24 [12%] vs 17 [9%]), respectively. Five (3%) of 195 patients in the etentamig group and 11 (6%) of 193 in the standard available therapy group died from treatment-emergent adverse events. Among 113 patients who received a single etentamig step-up dose, 32 (28%) had cytokine release syndrome, without any grade 3 or worse events.",
-          "labelZh": "發現",
-          "textZh": "在 2024 年 6 月 2 日至 2026 年 3 月 5 日期間，有 498 名患者接受了資格篩選，其中 393 名患者被隨機分配至 etentamig 組（n=196）或標準可用治療組（n=197）。393 名患者中有 207 名（53%）為男性，186 名（47%）為女性；254 名（65%）患者為白人，107 名（27%）為亞裔，24 名（6%）為黑人或非裔美國人，8 名（2%）為其他種族。在 11.4 個月（四分位距 7.7-15.2）的中位數追蹤期內，兩個主要療效指標均已達成。經獨立審查委員會評估的整體反應，在 etentamig 組的 196 名患者中，有 145 名 (74% [95% CI 67·25-79·97]) 觀察到反應，而在標準可用治療組的 197 名患者中，有 90 名 (46% [38·59-52·91]) 觀察到反應（反應率差異為 28·3 個百分點 [95% CI 18·48-37·46]；p<0·0001）。使用 etentamig 的中位無惡化存活期未達到（95% CI 14·55 個月至無法估計），而使用標準可用治療的中位無惡化存活期為 6·2 個月（95% CI 4·63 至 7·26）（風險比 0·40 [95% CI 0·29-0·54]；p<0·0001）。在接受治療的患者中，195 名接受 etentamig 治療的患者中有 138 名 (71%) 出現 3 或 4 級不良事件，193 名接受標準可用治療的患者中有 115 名 (60%) 出現 3 或 4 級不良事件；最常見的 3 或 4 級血液學事件分別是嗜中性白血球減少症 (75 [38%] 對 29 [15%]) 和貧血 (28 [14%] 對 35 [18%])。在 etentamig 組的 195 名患者中，有 54 名 (28%) 出現 3 或 4 級感染；在標準可用治療組的 193 名患者中，有 37 名 (19%) 出現 3 或 4 級感染。治療期間發生的嚴重不良"
+          "label": "RESULTS",
+          "text": "Cohort F included 73 patients with a median follow-up of 17.4 months. As of the data-cutoff date (March 16, 2026), 75% of the patients (95% confidence interval [CI], 64 to 85) had a response; the median duration of response was 15.1 months (95% CI, 9.1 to could not be estimated), and the median progression-free survival was 13.5 months (95% CI, 10.0 to could not be estimated). Among 69 patients in cohort F with a HER2 tyrosine kinase domain mutation and nonsquamous-cell histologic features, the median progression-free survival was 16.4 months (95% CI, 10.0 to could not be estimated). The most common adverse event was diarrhea (of grade 1 in 48% of the patients, grade 2 in 34%, and grade 3 in 5%). Cohort G included 31 patients, 94% of whom had received systemic anticancer therapy previously, with a median follow-up of 13.2 months. In cohort G, 26% of the patients (95% CI, 12 to 45) had an intracranial response; the median duration of response was 6.9 months (95% CI, 2.9 to 10.4), and the median progression-free survival was 4.0 months (95% CI, 2.7 to 5.6). Among 92 patients with paired ctDNA samples, 29% had acquired resistance, including HER2 T862A (in 16%) and RAS-MAPK and PI3K-PTEN bypass alterations (in 17%).",
+          "labelZh": "結果",
+          "textZh": "F 組包括 73 名患者，中位數追蹤時間為 17.4 個月。截至資料截止日期（2026 年 3 月 16 日），75% 的患者（95% 信賴區間 [CI]：64 至 85）有反應；反應持續時間的中位數為 15.1 個月（95% CI：9.1 至無法估計），無惡化存活期中位數為 13.5 個月（95% CI：10.0 至無法估計）。在 F 組 69 名具有 HER2 酪氨酸激酶結構域突變和非鱗狀細胞組織學特徵的患者中，中位無惡化存活期為 16.4 個月（95% CI，10.0 至無法估計）。最常見的不良事件是腹瀉（48% 的患者為第 1 級，34% 為第 2 級，5% 為第 3 級）。G 族群包括 31 名患者，其中 94% 的患者先前曾接受全身性抗癌治療，中位數追蹤時間為 13.2 個月。在 G 族群中，26% 的患者（95% CI，12 至 45）有顱內反應；反應持續時間的中位數為 6.9 個月（95% CI，2.9 至 10.4），無惡化存活期的中位數為 4.0 個月（95% CI，2.7 至 5.6）。在 92 名具有配對 ctDNA 檢體的患者中，29% 的患者出現了後天性抗藥性，包括 HER2 T862A（16%）以及 RAS-MAPK 和 PI3K-PTEN 旁路變異（17%）。"
         },
         {
-          "label": "INTERPRETATION",
-          "text": "In this interim analysis, etentamig significantly improved overall response and progression-free survival versus standard available therapy. Robust efficacy was accompanied by clinically important toxic effects that were manageable with appropriate monitoring and supportive care. Data support etentamig as a potential treatment option in the relapsed or refractory multiple myeloma setting.",
-          "labelZh": "詮釋",
-          "textZh": "在此次期分析中，與現有標準治療相比，etentamig 明顯改善了整體緩解率和無惡化存活期。強大的療效伴隨著臨床上重要的毒性反應，這些毒性反應在適當的監測和支持性治療下是可以控制的。資料支持 etentamig 可作為復發性或難治性多發性骨髓瘤的潛在治療選項。"
-        },
-        {
-          "label": "FUNDING",
-          "text": "AbbVie.",
-          "labelZh": "經費來源",
-          "textZh": "艾伯維。"
+          "label": "CONCLUSIONS",
+          "text": "Sevabertinib was associated with antitumor activity in previously untreated patients with advanced HER2-mutant NSCLC. Diarrhea was the most common adverse event. Acquired HER2 T862A was the most common resistance mechanism identified. (Funded by Bayer; SOHO-01 ClinicalTrials.gov number, NCT05099172.).",
+          "labelZh": "結論",
+          "textZh": "在先前未接受過治療的晚期 HER2 突變 NSCLC 患者中，Sevabertinib 與抗腫瘤活性有關。腹瀉是最常見的不良事件。後天性 HER2 T862A 是最常見的抗藥性機制。（由拜耳公司資助；SOHO-01 ClinicalTrials.gov 編號：NCT05099172）。"
         }
       ],
-      "doi": "10.1016/S0140-6736(26)02365-2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43172233/",
-      "titleZh": "在復發性或難治性多發性骨髓瘤患者中，Etentamig 與現有標準治療的比較（CERVINO）：一項開放標籤、隨機、第 3 期試驗的中期分析結果"
+      "doi": "10.1056/NEJMoa2612603",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198042/",
+      "titleZh": "塞瓦替尼 (Sevabertinib) 與 HER2 突變非小細胞肺癌的後天抗藥性"
     },
     {
-      "pmid": "43170720",
-      "title": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial",
-      "journal": "JAMA",
+      "pmid": "43013837",
+      "title": "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma",
+      "journal": "NEJM",
       "category": "四大綜合",
-      "date": "2026 Dec 11",
-      "sortDate": "2026-12-11",
-      "authors": "Huang ZX, Zhang X, Nogueira RG, Xu G, Hong Q, Huang X, Chen P, Li W, et al.",
+      "date": "2026 Dec 17",
+      "sortDate": "2026-12-17",
+      "authors": "Long GV, Khattak MA, Gogas HJ, Schadendorf D, Arance A, Carlino MS, Rutkowski P, Rivalland G, et al.",
       "abstract": [
         {
-          "label": "IMPORTANCE",
-          "text": "Endovascular thrombectomy (EVT) is standard treatment for eligible patients with large vessel occlusion stroke, but nearly half remain functionally dependent, and no adjunctive neuroprotective therapy is proven. Selective intra-arterial cooling may confer focal neuroprotection without systemic hypothermia.",
-          "labelZh": "重要性",
-          "textZh": "血管內取栓術 (EVT) 是適用於大血管阻塞性中風之合適患者的標準治療，但近半數患者仍存在功能依賴性，且尚無經證實的輔助性神經保護治療。選擇性動脈內冷卻可能在不引起全身性低溫的情況下提供局部神經保護。"
+          "label": "BACKGROUND",
+          "text": "Intismeran autogene (intismeran) is an individualized neoantigen therapy that is designed to induce new T-cell responses and expand preexisting T-cell responses against patient-specific tumor neoantigens, which may potentially improve the efficacy of adjuvant therapy in patients with melanoma.",
+          "labelZh": "背景",
+          "textZh": "Intismeran 基因疫苗 (intismeran) 是一種個人化新抗原療法，旨在誘導新的 T 細胞反應，並擴大針對患者特異性腫瘤新抗原的既有 T 細胞反應，這可能會改善黑色素瘤患者的輔助治療療效。"
+        },
+        {
+          "label": "METHODS",
+          "text": "In this phase 3, double-blind trial, we randomly assigned patients with completely resected stage IIB to IV cutaneous melanoma in a 2:1 ratio to receive intramuscular intismeran (at a dose of 1 mg) or placebo every 3 weeks for nine doses; all the patients received intravenous pembrolizumab (at a dose of 400 mg) every 6 weeks for nine cycles. The primary end point was investigator-determined recurrence-free survival, assessed in a time-to-event analysis. Key secondary end points included investigator-determined distant-metastasis-free survival (assessed in a time-to-event analysis) and safety.",
+          "labelZh": "方法",
+          "textZh": "在這項第 3 期雙盲試驗中，我們以 2:1 的比例將完全切除的 IIB 至 IV 期皮膚黑色素瘤患者隨機分配，每 3 週接受肌肉注射 intismeran（劑量為 1 mg）或安慰劑，共 9 劑；所有患者每 6 週接受靜脈注射 pembrolizumab（劑量為 400 mg），共 9 個週期。主要終點是由試驗主持人確定的無復發生存期，透過事件發生時間分析進行評估。主要次要終點包括研究主持人確定的無遠端轉移存活期（在事件發生時間分析中評估）和安全性。"
+        },
+        {
+          "label": "RESULTS",
+          "text": "A total of 1137 patients underwent randomization: 757 to the intismeran-pembrolizumab group and 380 to the placebo-pembrolizumab group. The median follow-up was 24.6 months. Recurrence-free survival at 24 months was 82.2% in the intismeran-pembrolizumab group and 70.0% in the placebo-pembrolizumab group (two-sided P<0.001); the piecewise hazard ratio was 0.99 (95% confidence interval [CI], 0.66 to 1.49) before 6 months and 0.42 (95% CI, 0.30 to 0.58) after 6 months. Distant-metastasis-free survival at 24 months was 88.5% with intismeran-pembrolizumab and 80.2% with placebo-pembrolizumab (two-sided P = 0.002); the piecewise hazard ratio was 1.01 (95% CI, 0.58 to 1.79) before 6 months and 0.50 (95% CI, 0.34 to 0.73) after 6 months. Adverse events of grade 3 or higher occurred in 23.6% of the patients in the intismeran-pembrolizumab group and 20.3% of the patients in the placebo-pembrolizumab group. Eight patients (1.1%) in the intismeran-pembrolizumab group died from an adverse event; five of the deaths occurred before intismeran was administered.",
+          "labelZh": "結果",
+          "textZh": "共有 1137 名患者接受隨機分組：757 名患者分至 intismeran-pembrolizumab 組，380 名患者分至安慰劑-pembrolizumab 組。中位數追蹤時間為 24.6 個月。在 24 個月時，intismeran-pembrolizumab 組的無復發生存率為 82.2%，安慰劑-pembrolizumab 組為 70.0%（雙側 P<0.001）；分段風險比在 6 個月前為 0.99（95% 信賴區間 [CI]，0.66 至 1.49），在 6 個月後為 0.42（95% CI，0.30 至 0.58）。在 24 個月時，intismeran-pembrolizumab 組的無遠端轉移存活率為 88.5%，安慰劑-pembrolizumab 組為 80.2%（雙側 P = 0.002）；分段風險比在 6 個月前為 1.01（95% CI，0.58 至 1.79），在 6 個月後為 0.50（95% CI，0.34 至 0.73）。intismeran-pembrolizumab 組中有 23.6% 的患者發生 3 級或以上的不良事件，安慰劑-pembrolizumab 組中有 20.3% 的患者發生 3 級或以上的不良事件。intismeran-pembrolizumab 組有 8 名患者 (1.1%) 因不良事件死亡；其中 5 名患者在施用 intismeran 之前死亡。"
+        },
+        {
+          "label": "CONCLUSIONS",
+          "text": "Adjuvant therapy with intismeran plus pembrolizumab significantly prolonged recurrence-free survival and distant-metastasis-free survival as compared with pembrolizumab alone in patients with completely resected, high-risk cutaneous melanoma. (Funded by Merck Sharp and Dohme and Moderna; ClinicalTrials.gov number, NCT05933577.).",
+          "labelZh": "結論",
+          "textZh": "對於完全切除的高風險皮膚黑色素瘤患者，與單用 pembrolizumab 相比，intismeran 聯合 pembrolizumab 的輔助治療顯著延長了無復發生存期和無遠端轉移生存期。（由默沙東與莫德納提供經費；ClinicalTrials.gov 編號：NCT05933577）。"
+        }
+      ],
+      "doi": "10.1056/NEJMoa2609762",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43013837/",
+      "titleZh": "Intismeran Autogene 加上 Pembrolizumab 治療已切除的 IIB 至 IV 期黑色素瘤"
+    },
+    {
+      "pmid": "42911181",
+      "title": "Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis",
+      "journal": "NEJM",
+      "category": "四大綜合",
+      "date": "2026 Dec 17",
+      "sortDate": "2026-12-17",
+      "authors": "Barratt J, Brenner RM, Barbour SJ, Campbell KN, Doan T, Eren N, Floege J, Fordyce MW, et al.",
+      "abstract": [
+        {
+          "label": "BACKGROUND",
+          "text": "Atacicept resulted in a significantly greater reduction in the urinary protein-to-creatinine ratio than placebo in a previously published analysis of this trial, ORIGIN 3. Final prespecified efficacy results are reported here.",
+          "labelZh": "背景",
+          "textZh": "在先前發布的本試驗分析 ORIGIN 3 中，與安慰劑相比，atacicept 使尿蛋白與肌酸酐比率顯著降低。本文報告了最終預先指定的療效結果。"
+        },
+        {
+          "label": "METHODS",
+          "text": "We randomly assigned adults with biopsy-confirmed IgA nephropathy to receive weekly subcutaneous atacicept at a dose of 150 mg or placebo. We carried out final analyses of two secondary end points: the change in the estimated glomerular filtration rate (eGFR) at week 52 and the annualized eGFR slope through week 104; additional hierarchically tested end points and safety were assessed.",
+          "labelZh": "方法",
+          "textZh": "我們將經活組織檢查證實患有 IgA 腎病的成年患者隨機分配至每週皮下注射 150 毫克 atacicept 或安慰劑的治療組。我們對兩個次要療效指標進行了最終分析：第 52 週時估計腎小球濾過率 (eGFR) 的變化，以及截至第 104 週的年化 eGFR 斜率；並評估了其他按層級測試的療效指標和安全性。"
+        },
+        {
+          "label": "RESULTS",
+          "text": "Of 431 patients who underwent randomization, 428 received atacicept or placebo (214 per group). At week 52, the mean change in the eGFR was -0.11 ml per minute per 1.73 m2 of body-surface area (95% confidence interval [CI], -1.44 to 1.22) with atacicept and -5.69 ml per minute per 1.73 m2 (95% CI, -7.04 to -4.35) with placebo (mean difference, 5.58 ml per minute per 1.73 m2; 95% CI, 3.68 to 7.48; P<0.001). Through week 104, the mean annualized eGFR slope was -0.60 ml per minute per 1.73 m2 (95% CI, -1.62 to 0.41) with atacicept and -5.60 ml per minute per 1.73 m2 (95% CI, -6.64 to -4.57) with placebo (difference, 5.00 ml per minute per 1.73 m2 per year; 95% CI, 3.55 to 6.45; P<0.001). Composite kidney-disease progression occurred in 11 patients (5.1%) in the atacicept group and in 38 patients (17.8%) in the placebo group (hazard ratio, 0.24; 95% CI, 0.12 to 0.48; P<0.001); no patients in the atacicept group had progression to dialysis, transplantation, or death, as compared with 7 patients in the placebo group. Adverse events occurred in 160 of 214 patients (74.8%) in the atacicept group and in 167 of 214 patients (78.0%) in the placebo group; serious adverse events occurred in 7.0% and 15.4%, respectively. One patient (in the placebo group) died.",
+          "labelZh": "結果",
+          "textZh": "在 431 名接受隨機分組的患者中，428 名患者接受了 atacicept 或安慰劑治療（每組 214 名）。在第 52 週時，使用 atacicept 的 eGFR 平均變化為每分鐘每 1.73 平方公尺體表面積 -0.11 毫升（95% 信賴區間 [CI]：-1.44 至 1.22），使用安慰劑的 eGFR 平均變化為每分鐘每 1.73 平方公尺體表面積 -5.69 毫升（95% CI：-7.04 至 -4.35）（平均差異：每分鐘每 1.73 平方公尺體表面積 5.58 毫升；95% CI：3.68 至 7.48；P<0.001）。截至第 104 週，atacicept 組的平均年化 eGFR 斜率為每分鐘每 1.73 m2 -0.60 ml（95% CI，-1.62 至 0.41），安慰劑組為每分鐘每 1.73 m2 -5.60 ml（95% CI，-6.64 至 -4.57）（差異為每年每分鐘每 1.73 m2 5.00 ml；95% CI，3.55 至 6.45；P<0.001）。Atacicept 組有 11 名患者 (5.1%) 出現複合性腎臟疾病惡化，安慰劑組有 38 名患者 (17.8%) 出現複合性腎臟疾病惡化（風險比為 0.24；95% CI 為 0.12 至 0.48；P<0.001）；與安慰劑組的 7 名患者相比，Atacicept 組沒有患者惡化至需要洗腎、移植或死亡。Atacicept 組的 214 名患者中有 160 名 (74.8%) 出現不良事件，安慰劑組的 214 名患者中有 167 名 (78.0%) 出現不良事件；分別有 7.0% 和 15.4% 的患者出現嚴重不良事件。一名患者（安慰劑組）死亡。"
+        },
+        {
+          "label": "CONCLUSIONS",
+          "text": "Atacicept slowed and stabilized the decline in the eGFR as compared with placebo. (Funded by Vera Therapeutics; ORIGIN 3 ClinicalTrials.gov number, NCT04716231.).",
+          "labelZh": "結論",
+          "textZh": "與安慰劑相比，Atacicept 減緩並穩定 eGFR 的下降。（由 Vera Therapeutics 贊助；ORIGIN 3 ClinicalTrials.gov 編號：NCT04716231）。"
+        }
+      ],
+      "doi": "10.1056/NEJMoa2610103",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42911181/",
+      "titleZh": "Atacicept 在 IgA 腎病變中的應用——第 3 期試驗最終療效分析"
+    },
+    {
+      "pmid": "42663312",
+      "title": "Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy",
+      "journal": "NEJM",
+      "category": "四大綜合",
+      "date": "2026 Dec 17",
+      "sortDate": "2026-12-17",
+      "authors": "Masri A, Maron MS, Bhatia A, Peña-Peña ML, Sherrid MV, Figueiredo EL, Arad M, Barriales-Villa R, et al.",
+      "abstract": [
+        {
+          "label": "BACKGROUND",
+          "text": "Nonobstructive hypertrophic cardiomyopathy (HCM) is a common condition that is associated with substantial morbidity and no proven medical therapy. Whether treatment with aficamten, a cardiac myosin inhibitor, can benefit patients with this condition is unknown.",
+          "labelZh": "背景",
+          "textZh": "非阻塞性肥厚型心肌病 (HCM) 是一種常見疾病，與顯著的發病率有關，且尚無經過證實的醫療療法。目前尚不清楚使用心肌肌球蛋白抑制劑 aficamten 進行治療是否能使患有此疾病的患者受益。"
+        },
+        {
+          "label": "METHODS",
+          "text": "In this phase 3, multinational, double-blind trial, we randomly assigned adults with symptomatic nonobstructive HCM in a 1:1 ratio to receive aficamten (starting dose, 5 mg; maximum dose, 20 mg) or placebo for up to 72 weeks. The dual primary end points were the change from baseline to week 36 in peak oxygen uptake and in the Kansas City Cardiomyopathy Questionnaire clinical summary score (KCCQ-CSS; range, 0 to 100, with higher scores indicating better health status).",
+          "labelZh": "方法",
+          "textZh": "在這項第 3 期、多國、雙盲試驗中，我們以 1:1 的比例將有症狀的非阻塞性 HCM 成人隨機分配接受 aficamten（起始劑量 5 毫克；最大劑量 20 毫克）或安慰劑，最長 72 週。雙重主要終點是從基線到第 36 週的峰值攝氧量和堪薩斯城心肌病問卷臨床摘要分數 (KCCQ-CSS；範圍為 0 至 100，分數越高表示健康狀況越好) 的變化。"
+        },
+        {
+          "label": "RESULTS",
+          "text": "A total of 258 patients were assigned to receive aficamten and 259 to receive placebo. The mean age of the patients was 55.1 years, and 53.6% were women. At 36 weeks, the change in the KCCQ-CSS was 11.4 points (95% confidence interval [CI], 9.6 to 13.2) in the aficamten group and 8.4 points (95% CI, 6.6 to 10.2) in the placebo group (least-squares mean difference, 3.0 points; 95% CI, 0.5 to 5.5; P = 0.02). The mean change in the peak oxygen uptake at week 36 was 0.64 ml per kilogram of body weight per minute (95% CI, 0.32 to 0.95) in the aficamten group and -0.03 ml per kilogram per minute (95% CI, -0.35 to 0.28) in the placebo group (least-squares mean difference, 0.67 ml per kilogram per minute; 95% CI, 0.22 to 1.11; P = 0.003). Reversible reductions in left ventricular ejection fraction to less than 50% occurred in 27 patients (10.5%) receiving aficamten and in 2 patients (0.8%) receiving placebo. Serious adverse events occurred in 52 patients (20.2%) and 38 patients (14.7%), respectively.",
+          "labelZh": "結果",
+          "textZh": "共有 258 名患者被分配接受 Aficamten，259 名患者被分配接受安慰劑。患者的平均年齡為 55.1 歲，其中 53.6% 為女性。在第 36 週時，aficamten 組的 KCCQ-CSS 變化為 11.4 分（95% 信賴區間 [CI]：9.6 至 13.2），安慰劑組的變化為 8.4 分（95% CI：6.6 至 10.2）（最小平方法平均差：3.0 分；95% CI：0.5 至 5.5；P = 0.02）。在第 36 週時，Aficamten 組的峰值攝氧量平均變化為每公斤體重每分鐘 0.64 毫升（95% CI，0.32 至 0.95），安慰劑組為每公斤每分鐘 -0.03 毫升（95% CI，-0.35 至 0.28）（最小平方法平均差值，每公斤每分鐘 0.67 毫升；95% CI，0.22 至 1.11；P = 0.003）。在接受 Aficamten 的 27 名患者 (10.5%) 和接受安慰劑的 2 名患者 (0.8%) 中，左心室射出分率出現可逆性下降至低於 50%。分別有 52 名患者 (20.2%) 和 38 名患者 (14.7%) 發生嚴重不良事件。"
+        },
+        {
+          "label": "CONCLUSIONS",
+          "text": "Among patients with symptomatic nonobstructive HCM, treatment with aficamten resulted in a significantly greater change in exercise capacity and patient-reported health status than placebo at 36 weeks. (Funded by Cytokinetics; ACACIA-HCM ClinicalTrials.gov number, NCT06081894.).",
+          "labelZh": "結論",
+          "textZh": "在有症狀的非阻塞性 HCM 患者中，與安慰劑相比，使用 Aficamten 治療在第 36 週時使運動能力和患者自述健康狀況的變化顯著更大。（由 Cytokinetics 贊助；ACACIA-HCM ClinicalTrials.gov 編號：NCT06081894）。"
+        }
+      ],
+      "doi": "10.1056/NEJMoa2603021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42663312/",
+      "titleZh": "用於治療有症狀的非阻塞性肥厚性心肌病的 Aficamten"
+    },
+    {
+      "pmid": "43190641",
+      "title": "Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria",
+      "journal": "NEJM",
+      "category": "四大綜合",
+      "date": "2026 Dec 15",
+      "sortDate": "2026-12-15",
+      "authors": "Yeung AK, Langendonk J, Aguilera P, Amster M, Anderson KE, Balwani M, Barbieri L, Bonkovsky HL, et al.",
+      "abstract": [
+        {
+          "label": "BACKGROUND",
+          "text": "Erythropoietic protoporphyria and X-linked protoporphyria are rare genetic disorders of heme biosynthesis characterized by protoporphyrin IX accumulation, painful phototoxic reactions, and potential hepatobiliary disease; therapies that target the pathophysiologic mechanism of these disorders are needed.",
+          "labelZh": "背景",
+          "textZh": "紅血球生成性原卟啉症和 X 染色體連結原卟啉症是罕見的血紅素生物合成遺傳性疾病，其特徵是原卟啉 IX 累積、疼痛性光毒性反應和潛在的肝膽疾病；需要針對這些疾病的病理生理機制進行治療。"
+        },
+        {
+          "label": "METHODS",
+          "text": "In an international, multicenter, phase 3, double-blind, randomized, placebo-controlled trial, we assigned participants 12 years of age and older with erythropoietic protoporphyria or X-linked protoporphyria to receive 60 mg of bitopertin, a glycine transporter type 1 inhibitor, or placebo once daily for 24 weeks. The two primary efficacy end points were the total time in sunlight between 10 a.m. and 6 p.m. on days without pain from a phototoxic reaction during the last month of the 24-week treatment period and the percent change from baseline in the whole-blood metal-free protoporphyrin IX level at week 24.",
+          "labelZh": "方法",
+          "textZh": "在一項國際性、多中心、第 3 期、雙盲、隨機、安慰劑對照試驗中，我們將患有紅血球生成性原卟啉症或 X 染色體連結原卟啉症的 12 歲及以上參與者分配至每日一次接受 60 毫克甘胺酸轉運蛋白 1 型抑制劑 bitopertin 或安慰劑，為期 24 週。兩項主要療效終點是：在 24 週治療期的最後一個月內，在上午 10 點至下午 6 點之間，沒有因光毒性反應而感到疼痛的日子的總日照時間，以及在第 24 週時，全血中無金屬原卟啉 IX 水平相較於基線的變化百分比。"
+        },
+        {
+          "label": "RESULTS",
+          "text": "A total of 183 participants underwent randomization; 91 were assigned to receive bitopertin and 92 to receive placebo. The total time in sunlight on days without pain from a phototoxic reaction during the last month of the treatment period was significantly higher in the bitopertin group than in the placebo group (41.1 hours vs. 28.9 hours), which corresponds to a between-group difference of 12.2 hours (95% confidence interval [CI], 5.0 to 19.5; P = 0.001). Bitopertin led to a significantly greater reduction in the protoporphyrin IX level from baseline to week 24 than placebo (between-group difference, -41.4 percentage points; 95% CI, -49.5 to -33.3; P<0.001). The most common adverse event with bitopertin was dizziness, with 78% of the events being mild and 22% moderate in severity.",
+          "labelZh": "結果",
+          "textZh": "共有 183 名參與者接受隨機分組；其中 91 人被分配至 bitopertin 組，92 人被分配至安慰劑組。在治療期最後一個月內，bitopertin 組在沒有光毒性反應疼痛的日子中暴露於陽光下的總時間顯著高於安慰劑組（41.1 小時 vs. 28.9 小時），這相當於兩組之間相差 12.2 小時（95% 信賴區間 [CI]：5.0 至 19.5；P = 0.001）。從基線到第 24 週，與安慰劑相比，bitopertin 使原卟啉 IX 水平顯著下降（組間差異為 -41.4 個百分點；95% CI，-49.5 至 -33.3；P<0.001）。bitopertin 最常見的不良事件是頭暈，其中 78% 的事件為輕度，22% 為中度。"
+        },
+        {
+          "label": "CONCLUSIONS",
+          "text": "Among adolescents and adults with erythropoietic protoporphyria or X-linked protoporphyria, treatment with bitopertin increased light tolerance and led to a significantly greater reduction in the whole-blood metal-free protoporphyrin IX level than placebo, with mainly low-grade adverse events. (Funded by Disc Medicine; APOLLO ClinicalTrials.gov number, NCT06910358.).",
+          "labelZh": "結論",
+          "textZh": "在患有紅血球生成性原卟啉症或 X 染色體連結原卟啉症的青少年和成人中，使用 bitopertin 治療可提高耐光性，並導致全血中無金屬原卟啉 IX 水平的降低幅度顯著大於安慰劑，且主要為輕度不良事件。（由 Disc Medicine 贊助；APOLLO ClinicalTrials.gov 編號：NCT06910358）。"
+        }
+      ],
+      "doi": "10.1056/NEJMoa2613896",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190641/",
+      "titleZh": "用於紅血球生成性原卟啉症和 X 染色體連結原卟啉症的 Bitopertin"
+    },
+    {
+      "pmid": "43190629",
+      "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy",
+      "journal": "NEJM",
+      "category": "四大綜合",
+      "date": "2026 Dec 15",
+      "sortDate": "2026-12-15",
+      "authors": "Landgren O, Mateos MV, Perrot A, Touzeau C, Dimopoulos MA, Quach H, Zamagni E, Schjesvold F, et al.",
+      "abstract": [
+        {
+          "label": "BACKGROUND",
+          "text": "Patients with relapsed or refractory multiple myeloma after anti-CD38 therapy need effective and convenient treatment options.",
+          "labelZh": "背景",
+          "textZh": "在接受抗 CD38 治療後復發或難治的多發性骨髓瘤患者需要有效且方便的治療選擇。"
+        },
+        {
+          "label": "METHODS",
+          "text": "We conducted a phase 3 trial to evaluate elranatamab, a BCMA-CD3 bispecific antibody, in patients with relapsed or refractory multiple myeloma who had received one to four previous lines of therapy, including anti-CD38 therapy and lenalidomide. Patients were randomly assigned to receive elranatamab or the investigator's choice of combination therapy: elotuzumab-pomalidomide-dexamethasone, pomalidomide-bortezomib-dexamethasone, or carfilzomib-dexamethasone. Elranatamab dose intensity was reduced from a once-weekly dose in cycle 1 to once every 2 weeks in cycles 2 and 3 and then once every 4 weeks, regardless of disease response. The primary end point was progression-free survival, assessed by independent review. The key secondary end point was overall survival. Additional secondary end points included a complete response or better and minimal residual disease (MRD) negativity. Here, we report the results from the prespecified second interim analysis.",
+          "labelZh": "方法",
+          "textZh": "我們進行了一項第 3 期試驗，以評估 BCMA-CD3 雙特異性抗體 elranatamab 對於曾接受過一至四線治療（包括抗 CD38 治療和來那米多）的復發性或難治性多發性骨髓瘤患者的療效。患者被隨機分配接受 elranatamab 或試驗主持人選擇的合併治療：elotuzumab-pomalidomide-dexamethasone、pomalidomide-bortezomib-dexamethasone 或 carfilzomib-dexamethasone。無論疾病反應如何，elranatamab 的劑量強度從第 1 週期每週一次的劑量降低至第 2 和第 3 週期每 2 週一次，然後再降低至每 4 週一次。主要終點是無惡化存活期，由獨立審查評估。關鍵次要終點是整體存活期。其他次要終點包括完全緩解或更好以及微小殘留病灶 (MRD) 陰性。在此，我們報告預先指定的第二次期中分析結果。"
+        },
+        {
+          "label": "RESULTS",
+          "text": "Overall, 263 patients were assigned to elranatamab and 260 to combination therapy. At a median follow-up of 9.6 months, treatment with elranatamab significantly prolonged progression-free survival as compared with combination therapy (P<0.001); 12-month progression-free survival was 74.1% with elranatamab and 48.3% with combination therapy. The results appeared to favor elranatamab across most clinically relevant subgroups. Data on overall survival remain immature. A complete response or better occurred in 42.6% of patients with elranatamab and in 7.7% with combination therapy; MRD negativity was reported in 26.6% and 1.2%, respectively. Grade 3 or 4 adverse events occurred in 72.9% and 66.9%, and fatal adverse events in 2.7% and 3.6%. Among elranatamab-treated patients, cytokine release syndrome occurred in 69.8% and immune effector cell-associated neurotoxicity syndrome in 3.9%. Grade 3 or 4 infections occurred in 26.7% of patients with elranatamab and in 18.1% with combination therapy.",
+          "labelZh": "結果",
+          "textZh": "整體而言，263 名患者被分配至 elranatamab 組，260 名患者被分配至合併治療組。在中位數追蹤時間為 9.6 個月時，與合併療法相比，elranatamab 治療顯著延長了無惡化存活期 (P<0.001)；12 個月無惡化存活率在 elranatamab 組為 74.1%，在合併療法組為 48.3%。結果顯示，在大多數臨床相關的次組中，elranatamab 似乎更為有利。整體存活期的資料仍不成熟。42.6% 的 elranatamab 患者和 7.7% 的合併治療患者出現完全緩解或更好的反應；分別有 26.6% 和 1.2% 的患者報告 MRD 陰性。第 3 或 4 級不良事件分別發生在 72.9% 和 66.9% 的患者中，致命性不良事件分別發生在 2.7% 和 3.6% 的患者中。在接受 elranatamab 治療的患者中，69.8% 的患者發生細胞激素釋放症候群，3.9% 的患者發生免疫效應細胞相關神經毒性症候群。使用 elranatamab 的患者中有 26.7% 出現 3 或 4 級感染，使用合併治療的患者中有 18.1% 出現 3 或 4 級感染。"
+        },
+        {
+          "label": "CONCLUSIONS",
+          "text": "In patients with multiple myeloma previously treated with anti-CD38 therapy and lenalidomide, treatment with elranatamab led to significantly longer progression-free survival than the investigator's choice of combination therapy; however, the risk of infection associated with elranatamab warrants monitoring and proactive management. (Funded by Pfizer; MagnetisMM-32 ClinicalTrials.gov number, NCT06152575.).",
+          "labelZh": "結論",
+          "textZh": "在先前接受過抗 CD38 療法和 lenalidomide 治療的多發性骨髓瘤患者中，使用 elranatamab 治療的無惡化存活期顯著長於試驗主持人選擇的合併療法；然而，與 elranatamab 相關的感染風險需要進行監測和主動管理。（由 Pfizer 贊助；MagnetisMM-32 ClinicalTrials.gov 編號：NCT06152575）。"
+        }
+      ],
+      "doi": "10.1056/NEJMoa2613294",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190629/",
+      "titleZh": "用於抗 CD38 治療後復發或難治性多發性骨髓瘤的 Elranatamab"
+    },
+    {
+      "pmid": "43186245",
+      "title": "Quality Indicators and Core Performance Measures for Cancer Screening: A Critical Appraisal by the American College of Physicians",
+      "journal": "Ann Intern Med",
+      "category": "四大綜合",
+      "date": "2026 Dec 15",
+      "sortDate": "2026-12-15",
+      "authors": "Qaseem A, Miller NL, Ganz-Lord FA, Orozco K, Tierney S, Pardo-Hernandez H, Basch P, Performance Measurement Committee of the American College of Physicians, et al.",
+      "abstract": [
+        {
+          "text": "Cancer screening is a vital component of early detection, diagnosis, and timely management that can significantly lower morbidity and mortality rates for some types of cancer. Numerous performance measures are currently used to assess cancer screening. The American College of Physicians (ACP) supports the utilization of performance measures to enhance patient care. ACP believes performance measures should be considered for inclusion in reporting, accountability, or payment programs only if they are methodologically sound and supported by rigorous statistical analyses at the relevant level of attribution. ACP also believes that core performance measures should arise from the subset of supported performance measures and further be aligned with clinical topics most impactful to internal medicine practice. This article reviews the 4 existing performance measures among the topics of breast, cervical, colorectal, lung, and prostate cancer screenings and identifies ACP core performance measures. ACP did not support any of the performance measures for cancer screening and, as such, no performance measure was identified as a core performance measure.",
+          "labelZh": null,
+          "textZh": "癌症篩檢是早期發現、診斷和及時治療的重要組成部分，可以顯著降低某些類型癌症的發病率和死亡率。目前使用多項績效指標來評估癌症篩檢。美國內科醫學會 (ACP) 支持使用績效指標來改善患者照護。ACP 認為，只有在績效指標的方法論上合理，且在相關歸因層級上得到嚴謹統計分析支持的情況下，才應考慮將其納入報告、問責或支付計畫。ACP 還認為，核心績效指標應來自受支持的績效指標子集，並進一步與對內科實務影響最大的臨床主題保持一致。本文回顧了乳癌、子宮頸癌、大腸直腸癌、肺癌和攝護腺癌篩檢主題中的 4 項現有績效指標，並確定了 ACP 的核心績效指標。ACP 並未支持任何癌症篩檢的績效指標，因此，沒有任何績效指標被認定為核心績效指標。"
+        }
+      ],
+      "doi": "10.7326/ANNALS-26-02302",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186245/",
+      "titleZh": "癌症篩查的品質指標與核心績效指標：美國內科醫師學會的關鍵評估"
+    },
+    {
+      "pmid": "43186244",
+      "title": "Efficacy of Arch Contouring Foot Orthoses for Midfoot Osteoarthritis : A Randomized Controlled Trial",
+      "journal": "Ann Intern Med",
+      "category": "四大綜合",
+      "date": "2026 Dec 15",
+      "sortDate": "2026-12-15",
+      "authors": "Lim PQX, Menz HB, Landorf KB, Kaminski MR, Buldt AK, Vinicombe A, Bourke J, Lithgow MJ, et al.",
+      "abstract": [
+        {
+          "label": "BACKGROUND",
+          "text": "Midfoot osteoarthritis is a common and disabling condition. Arch contouring foot orthoses are frequently used, but their efficacy is unknown.",
+          "labelZh": "背景",
+          "textZh": "中足骨關節炎是一種常見且導致失能的疾病。足弓塑形鞋墊經常被使用，但其療效尚不清楚。"
         },
         {
           "label": "OBJECTIVE",
-          "text": "To determine whether intra-arterial cooled saline during EVT improves 90-day functional outcomes in anterior circulation large vessel occlusion stroke.",
+          "text": "To evaluate the efficacy of arch contouring foot orthoses for reducing pain in people with midfoot osteoarthritis.",
           "labelZh": "目的",
-          "textZh": "確定在 EVT 期間，動脈內冷卻生理食鹽水是否能改善前循環大血管阻塞性中風的 90 天功能性預後。"
+          "textZh": "評估足弓矯正鞋墊在減輕中足骨關節炎患者疼痛方面的療效。"
         },
         {
-          "label": "DESIGN, SETTING, AND PARTICIPANTS",
-          "text": "Multicenter, randomized, open-label trial with blinded outcome assessment at 26 stroke centers in China. Adults aged 18 to 85 years with internal carotid artery or M1 middle cerebral artery occlusion within 24 hours of onset and a National Institutes of Health Stroke Scale score of 6 or higher were eligible. Of 310 patients screened, 262 were randomized between January 23 and June 11, 2025, with follow-up through September 9, 2025.",
-          "labelZh": "DESIGN, SETTING, AND PARTICIPANTS",
-          "textZh": "在中國 26 家中風中心進行的多中心、隨機、開放標籤試驗，並採用盲法進行結果評估。符合資格的受試者為年齡介於 18 至 85 歲之間，且在發病後 24 小時內發生內頸動脈或 M1 中大腦動脈阻塞，且美國國家衛生研究院中風量表 (NIHSS) 分數達 6 分或以上的成人。在 310 名經過篩選的患者中，有 262 名於 2025 年 1 月 23 日至 6 月 11 日期間被隨機分配，並持續追蹤至 2025 年 9 月 9 日。"
+          "label": "DESIGN",
+          "text": "Parallel-group randomized controlled superiority trial. (Australian New Zealand Clinical Trials Registry: ACTRN12623000953639).",
+          "labelZh": "設計",
+          "textZh": "平行組隨機對照優效性試驗。（澳大利亞紐西蘭臨床試驗註冊：ACTRN12623000953639）。"
         },
         {
-          "label": "INTERVENTIONS",
-          "text": "Intra-arterial 4 °C saline (350 mL; 50 mL before and 300 mL after EVT; n = 129) vs room-temperature (22 °C-25 °C; n = 133) saline administered identically.",
-          "labelZh": "介入",
-          "textZh": "動脈內注射 4°C 生理食鹽水（350 mL；EVT 前 50 mL，EVT 後 300 mL；n = 129）與室溫（22°C-25°C；n = 133）生理食鹽水以相同方式給藥。"
+          "label": "SETTING",
+          "text": "Community.",
+          "labelZh": "場域",
+          "textZh": "社群"
         },
         {
-          "label": "MAIN OUTCOMES AND MEASURES",
-          "text": "Primary outcome was 90-day functional independence (modified Rankin Scale score 0-2) in the intention-to-treat population. Safety outcomes included symptomatic intracranial hemorrhage at 72 hours, pneumonia, cerebral herniation, and all-cause mortality at 90 days.",
-          "labelZh": "主要結果與測量",
-          "textZh": "主要療效指標是意圖治療族群在 90 天內的功能獨立性（改良式 Rankin 量表評分為 0-2 分）。安全性結果包括 72 小時時的症狀性顱內出血、肺炎、腦疝及 90 天時的全因死亡率。"
-        },
-        {
-          "label": "RESULTS",
-          "text": "Among 262 patients (median age, 70 years; 112 [42.7%] female; mean National Institutes of Health Stroke Scale score, 15), 261 (99.6%) completed the trial. Functional independence occurred in 70 of 128 patients (54.7%) in the cooled saline group vs 53 of 133 patients (39.8%) in the room-temperature saline group (difference, 14.8 percentage points [95% CI, 2.7-26.4]; adjusted risk ratio, 1.36 [95% CI, 1.05-1.76]). An excellent functional outcome (modified Rankin Scale score 0-1) occurred in 49 of 128 patients (38.3%) in the cooled saline group and 35 of 133 patients (26.3%) in the room-temperature saline group. Symptomatic intracranial hemorrhage occurred in 9 (7.0%) vs 12 (9.0%), pneumonia in 55 (42.6%) vs 50 (37.6%), cerebral herniation in 16 (12.4%) vs 17 (12.8%), and death in 17 (13.3%) vs 24 (18.0%) patients in the cooled and room-temperature saline groups, respectively.",
-          "labelZh": "結果",
-          "textZh": "在 262 名患者中（中位數年齡為 70 歲；112 名 [42.7%] 為女性；美國國家衛生研究院中風量表平均分數為 15 分），有 261 名 (99.6%) 完成了試驗。冷卻食鹽水組中有 128 名患者中的 70 名（54.7%）實現功能性獨立，而室溫食鹽水組中有 133 名患者中的 53 名（39.8%）實現功能性獨立（差異為 14.8 個百分點 [95% CI, 2.7-26.4]；調整後的風險比為 1.36 [95% CI, 1.05-1.76]）。冷卻食鹽水組的 128 名患者中有 49 名（38.3%）和室溫食鹽水組的 133 名患者中有 35 名（26.3%）獲得了極佳的功能性結果（改良式氏量表評分為 0-1）。在冷卻食鹽水組與室溫食鹽水組中，分別有 9 名 (7.0%) 與 12 名 (9.0%) 患者發生症狀性顱內出血，55 名 (42.6%) 與 50 名 (37.6%) 患者發生肺炎，16 名 (12.4%) 與 17 名 (12.8%) 患者發生腦疝，17 名 (13.3%) 與 24 名 (18.0%) 患者死亡。"
-        },
-        {
-          "label": "CONCLUSIONS AND RELEVANCE",
-          "text": "In anterior circulation large vessel occlusion stroke, adjunctive intra-arterial cooled saline during EVT was associated with a higher rate of 90-day functional independence than room-temperature saline. Independent confirmation is required before clinical adoption.",
-          "labelZh": "結論與意義",
-          "textZh": "在前循環大血管阻塞性中風中，在 EVT 期間輔助使用冷卻的動脈內生理食鹽水，與使用室溫生理食鹽水相比，90 天功能獨立率更高。在臨床採用之前，需要進行獨立確認。"
-        },
-        {
-          "label": "TRIAL REGISTRATION",
-          "text": "ClinicalTrials.gov Identifier: NCT06758609.",
-          "labelZh": "試驗註冊",
-          "textZh": "ClinicalTrials.gov 識別碼：NCT06758609。"
-        }
-      ],
-      "doi": "10.1001/jama.2026.23982",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43170720/",
-      "titleZh": "急性缺血性中風進行血管內取栓術期間的動脈內冷卻生理食鹽水：一項隨機臨床試驗"
-    },
-    {
-      "pmid": "43170719",
-      "title": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: The FOCUS Randomized Clinical Trial",
-      "journal": "JAMA",
-      "category": "四大綜合",
-      "date": "2026 Dec 11",
-      "sortDate": "2026-12-11",
-      "authors": "Che R, Shi H, Nogueira RG, Li D, Li Z, Feng Y, Jia J, Su F, et al.",
-      "abstract": [
-        {
-          "label": "IMPORTANCE",
-          "text": "Achieving functional independence after successful endovascular thrombectomy for acute ischemic stroke remains challenging for many patients, necessitating the testing of novel adjunctive strategies.",
-          "labelZh": "重要性",
-          "textZh": "對於許多患者來說，在急性缺血性中風的血管內取栓術成功後實現功能獨立性仍然是一項挑戰，因此有必要測試新的輔助策略。"
-        },
-        {
-          "label": "OBJECTIVE",
-          "text": "To determine the efficacy of adjunctive selective intra-arterial cold saline infusion (cooling therapy) during thrombectomy for anterior-circulation large vessel occlusion stroke.",
-          "labelZh": "目的",
-          "textZh": "確定在治療前循環大血管阻塞性中風的取栓術期間，輔助性選擇性動脈內冷生理食鹽水輸注（冷卻療法）的療效。"
-        },
-        {
-          "label": "DESIGN, SETTING, AND PARTICIPANTS",
-          "text": "A multicenter, randomized, controlled, assessor-blinded trial enrolled 258 patients across 12 comprehensive stroke centers in China (July 3, 2024, through November 7, 2025; 90-day follow-up ended February 8, 2026). Eligible participants were aged 18 to 80 years with occlusion of the intracranial internal carotid artery or M1 segment of the middle cerebral artery, baseline National Institutes of Health Stroke Scale (NIHSS) score 6 to 25 (range, 0-42; higher scores indicate greater neurologic impairment), and thrombectomy initiated within 24 hours of last known well.",
-          "labelZh": "DESIGN, SETTING, AND PARTICIPANTS",
-          "textZh": "一項多中心、隨機、對照、評估者盲性試驗在中國 12 家綜合性中風中心招募了 258 名患者（2024 年 7 月 3 日至 2025 年 11 月 7 日；90 天追蹤期於 2026 年 2 月 8 日結束）。符合條件的參與者年齡為 18 至 80 歲，患有顱內內頸動脈或大腦中動脈 M1 段阻塞，基線美國國家衛生研究院中風量表 (NIHSS) 分數為 6 至 25 分（範圍為 0-42 分；分數越高表示神經功能障礙越嚴重），且在最後一次已知健康狀態後的 24 小時內開始進行取栓術。"
+          "label": "PARTICIPANTS",
+          "text": "146 adults with symptomatic, radiographically confirmed midfoot osteoarthritis.",
+          "labelZh": "受試者",
+          "textZh": "146 名有症狀且經 X 光證實患有中足骨關節炎的成人。"
         },
         {
           "label": "INTERVENTION",
-          "text": "Patients were randomized to receive intra-arterial cooling therapy (490 mL saline at 4 °C in 3 phases during thrombectomy [n = 130]) or thrombectomy alone (n = 128); both received usual medical management.",
+          "text": "Prefabricated molded inserts (n = 73) or flat sham inserts (n = 73). All participants received an educational package derived from osteoarthritis clinical guidelines.",
           "labelZh": "介入",
-          "textZh": "患者被隨機分配接受動脈內冷卻治療（在取栓術期間分 3 階段注射 490 mL 4°C 的生理食鹽水 [n = 130]）或單純取栓術（n = 128）；兩組均接受常規醫療處置。"
+          "textZh": "預製成型鞋墊 (n = 73) 或平坦的模擬鞋墊 (n = 73)。所有參與者均收到一份根據骨關節炎臨床指南編製的宣導資料。"
         },
         {
-          "label": "MAIN OUTCOMES AND MEASURES",
-          "text": "The primary outcome was 90-day modified Rankin Scale (mRS) score distribution (range, 0 [no symptoms] to 6 [death]; higher scores indicate greater disability). Safety outcomes included symptomatic intracranial hemorrhage (intracranial hemorrhage associated with an NIHSS score increase ≥4 or death), any intracranial hemorrhage, and procedure-related complications.",
-          "labelZh": "主要結果與測量",
-          "textZh": "主要療效指標為 90 天改良式氏量表 (mRS) 分數分佈（範圍為 0 [無症狀] 至 6 [死亡]；分數越高表示失能程度越嚴重）。安全性結果包括有症狀的顱內出血（與 NIHSS 分數增加 ≥4 或死亡相關的顱內出血）、任何顱內出血以及與手術相關的併發症。"
+          "label": "MEASUREMENTS",
+          "text": "The primary end point was average midfoot pain while walking for the past 7 days, measured on an 11-point numerical rating scale at 12 weeks. Secondary outcomes included participants' function, perception of overall treatment effect, physical activity, health-related quality of life, use of co-interventions, and adverse events.",
+          "labelZh": "測量",
+          "textZh": "主要療效指標是過去 7 天內行走時的平均中足疼痛程度，在第 12 週時以 11 分制數值評分量表進行評估。次要結果包括參與者的功能、對整體治療效果的認知、身體活動、健康相關生活品質、合併介入的使用以及不良事件。"
         },
         {
           "label": "RESULTS",
-          "text": "All 258 patients (median age, 65 years [IQR, 58-72]; 34.1% female) completed the trial. Median 90-day mRS scores were 2 (IQR, 1-4) in the cooling group vs 3 (IQR, 1-4) in the control group (adjusted common odds ratio, 1.16 [95% CI, 0.75-1.79]; P = .51). Symptomatic intracranial hemorrhage occurred in 4 of 130 patients (3.1%) in the cooling group vs 8 of 128 (6.2%) in the thrombectomy-alone control group. Any intracranial hemorrhage occurred in 35 (26.9%) vs 58 (45.3%) patients, respectively. Procedure-related complications occurred in 11 (8.5%) vs 6 (4.7%) patients, respectively.",
+          "text": "146 participants (mean age, 66.3 years [SD, 8.2]; 120 [82%] women) were randomly assigned between September 2023 and September 2024, with 144 (99%) completing the trial. At 12 weeks, the prefabricated molded inserts provided no greater pain relief than flat sham inserts (mean difference, -0.4 [95% CI, -1.0 to 0.3]). More nonserious adverse events occurred with the prefabricated molded inserts (relative risk, 2.8 [CI, 1.5 to 5.2]). No differences were observed between groups for other secondary outcomes.",
           "labelZh": "結果",
-          "textZh": "所有 258 名患者（中位數年齡 65 歲 [四分位距，58-72]；34.1% 為女性）均完成了試驗。降溫組的 90 天 mRS 分數中位數為 2（四分位距，1-4），對照組為 3（四分位距，1-4）（調整後的共同勝算比，1.16 [95% 信賴區間，0.75-1.79]；P = 0.51）。在降溫組中，130 名患者中有 4 名 (3.1%) 出現症狀性顱內出血，而在單獨進行取栓術的對照組中，128 名患者中有 8 名 (6.2%) 出現症狀性顱內出血。分別有 35 名 (26.9%) 和 58 名 (45.3%) 患者發生任何顱內出血。分別有 11 名 (8.5%) 和 6 名 (4.7%) 患者發生與手術相關的併發症。"
+          "textZh": "146 名參與者（平均年齡 66.3 歲 [標準差 8.2]；120 名 [82%] 女性）在 2023 年 9 月至 2024 年 9 月期間被隨機分配，其中 144 名（99%）完成了試驗。在第 12 週時，預製成型的鞋墊與平坦的模擬鞋墊相比，並未提供更佳的止痛效果（平均差異為 -0.4 [95% 信賴區間：-1.0 至 0.3]）。使用預製成型鞋墊時，發生了更多非嚴重不良事件（相對風險為 2.8 [CI, 1.5 至 5.2]）。在其他次要療效指標方面，兩組之間未觀察到差異。"
         },
         {
-          "label": "CONCLUSIONS AND RELEVANCE",
-          "text": "In patients with large vessel occlusion stroke, adjunctive selective intra-arterial cold saline infusion during thrombectomy did not significantly improve functional outcome compared with thrombectomy alone.",
-          "labelZh": "結論與意義",
-          "textZh": "對於大血管阻塞性中風的患者，在取栓術期間輔助性選擇性動脈內冷生理食鹽水輸注與單獨取栓術相比，並未顯著改善功能性預後。"
+          "label": "LIMITATION",
+          "text": "Research personnel delivering the interventions were not blinded.",
+          "labelZh": "LIMITATION",
+          "textZh": "實施介入措施的研究人員並未被設為盲性。"
         },
         {
-          "label": "TRIAL REGISTRATION",
-          "text": "ClinicalTrials.gov Identifier: NCT06485427.",
-          "labelZh": "試驗註冊",
-          "textZh": "ClinicalTrials.gov 識別碼：NCT06485427。"
+          "label": "CONCLUSION",
+          "text": "Prefabricated molded inserts did not provide additional pain reduction over flat sham inserts and were associated with a higher risk for nonserious adverse events. This trial does not support the use of this type of insert for midfoot osteoarthritis.",
+          "labelZh": "結論",
+          "textZh": "與平坦的假鞋墊相比，預製成型的鞋墊並未進一步減輕疼痛，且與發生非嚴重不良事件的風險較高有關。本試驗不支持將此類鞋墊用於治療中足骨關節炎。"
+        },
+        {
+          "label": "PRIMARY FUNDING SOURCE",
+          "text": "Australian Podiatry Education and Research Foundation.",
+          "labelZh": "PRIMARY FUNDING SOURCE",
+          "textZh": "澳大利亞足科醫學教育與研究基金會。"
         }
       ],
-      "doi": "10.1001/jama.2026.23967",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43170719/",
-      "titleZh": "合併血管內取栓術的選擇性動脈內降溫治療急性缺血性中風：FOCUS 隨機臨床試驗"
+      "doi": "10.7326/ANNALS-26-01085",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186244/",
+      "titleZh": "足弓塑形足部矯正器對中足骨關節炎的療效：一項隨機對照試驗"
+    },
+    {
+      "pmid": "43193107",
+      "title": "Defining and describing a cohort of people experiencing homelessness using electronic healthcare records: a population-based observational study in England",
+      "journal": "BJGP",
+      "category": "家醫科",
+      "date": "2026 Dec 15",
+      "sortDate": "2026-12-15",
+      "authors": "Taxiarchi VP, Trevor M, Timmins KA, Kontopantelis E, Adams EA, Moss C, Fernandez-Garcia C, Ihsan Kausar S, et al.",
+      "abstract": [
+        {
+          "label": "BACKGROUND",
+          "text": "In 2025, at least 382 000 people experienced homelessness in England, most with long-term health conditions and at risk of early death. Large-scale healthcare research is limited in this vulnerable population.",
+          "labelZh": "背景",
+          "textZh": "2025 年，英格蘭至少有 38.2 萬人經歷過無家可歸的處境，其中大多數人患有長期健康問題，並面臨早逝的風險。針對此弱勢族群的大規模醫療保健研究有限。"
+        },
+        {
+          "label": "AIM",
+          "text": "To define and describe a cohort of people experiencing homelessness using routinely collected electronic healthcare records.",
+          "labelZh": "目的",
+          "textZh": "使用常規收集的電子醫療保健紀錄來界定和描述一群經歷無家可歸的人。"
+        },
+        {
+          "label": "DESIGN AND SETTING",
+          "text": "Linked primary care data (Clinical Practice Research Datalink Aurum) and hospital inpatient and outpatient data (Hospital Episode Statistics) including adults (≥16 years) with homelessness-related records in England, 2001-2024.",
+          "labelZh": "DESIGN AND SETTING",
+          "textZh": "連結的初級保健資料（臨床實踐研究資料庫 Aurum）以及醫院住院和門診資料（醫院診療事件統計資料），包括 2001 年至 2024 年在英國有與無家可歸相關紀錄的成年人（≥16 歲）。"
+        },
+        {
+          "label": "METHOD",
+          "text": "This was a descriptive analysis of demographics, trends of homelessness incidence and prevalence and, among primary care records, the coding usage, and duration of follow-up.",
+          "labelZh": "方法",
+          "textZh": "這是一項描述性分析，內容涵蓋人口統計資料、無家可歸現象的發生率與盛行率趨勢，以及在初級保健紀錄中，代碼的使用情況和追蹤期長度。"
+        },
+        {
+          "label": "RESULTS",
+          "text": "A total of 206 898 individuals were recorded as experiencing homelessness between 2001 and 2024: 49.2% (n = 101 838) in primary care only, 46.5% (n = 96 125) in hospitals only; 4.3% (n = 8935) in both. Primarily they were males (n = 142 289; 68.8%), based in southern England, aged on average 38.8 years old (standard deviation 13.6). Incidence and prevalence rates consistently increased from 7.3 to 39.5 per 100 000 person-years, and from 6.9 to 49.4 per 100 000 people, respectively. The study found that 70.7% of all primary care codes were generic (n = 157 155/N = 222 094; for example, 'homeless') and 29.3% were specific (n = 64 939/N = 222 094; for example, 'sleeping rough'); 74.2% (n = 42 852/57 744) had a single record of homelessness during the most recent practice registration. The median follow-up was 3.7 years (interquartile range [IQR] 1.1 -11.1) for people experiencing homelessness versus 6.2 years (IQR 2.1-17.2) for the total population; absolute difference 2.25 years (95% confidence interval = 2.15 to 2.34 years).",
+          "labelZh": "結果",
+          "textZh": "2001 年至 2024 年間，共有 206,898 人被記錄為經歷過無家可歸：49.2% (n = 101,838) 僅在基層醫療機構就診，46.5% (n = 96,125) 僅在醫院就診；4.3% (n = 8,935) 在兩者均有就診。他們主要為男性（n = 142,289；68.8%），居住在英格蘭南部，平均年齡為 38.8 歲（標準差 13.6）。發生率和盛行率分別從每 10 萬人年中 7.3 例增加至 39.5 例，以及從每 10 萬人中 6.9 例增加至 49.4 例。研究發現，在所有初級照護代碼中，70.7% 為通用代碼（n = 157,155/N = 222,094；例如「無家可歸」），29.3% 為具體代碼（n = 64,939/N = 222,094；例如「露宿街頭」）；74.2%（n = 42,852/57,744）在最近一次診所登記期間僅有一筆無家可歸的紀錄。無家可歸者的中位數追蹤時間為 3.7 年（四分位距 [IQR] 1.1 -11.1），而總人口的中位數追蹤時間為 6.2 年（IQR 2.1-17.2）；絕對差異為 2.25 年（95% 信賴區間 = 2.15 至 2.34 年）。"
+        },
+        {
+          "label": "CONCLUSION",
+          "text": "Inconsistent recording of accommodation status limits the identification of this population. Improvements in recording and data linkage would strengthen future research and support the development of more targeted interventions for people experiencing homelessness.",
+          "labelZh": "結論",
+          "textZh": "住宿狀況的記錄不一致，限制了對此群體的識別。改善記錄和資料連結將有助於強化未來的研究，並支持為無家可歸者制定更有針對性的干預措施。"
+        }
+      ],
+      "doi": "10.3399/BJGP.2026.0432",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193107/",
+      "titleZh": "使用電子醫療保健紀錄界定與描述無家可歸者群體：英國的一項以人口為基礎的觀察性研究"
+    },
+    {
+      "pmid": "42971712",
+      "title": "Molecular bacterial detection in nasopharyngeal swabs does not predict the clinical course of lower respiratory tract infections in primary care: an ancillary study of a randomised controlled trial",
+      "journal": "BJGP",
+      "category": "家醫科",
+      "date": "2026 Dec 15",
+      "sortDate": "2026-12-15",
+      "authors": "Knüsli J, Lhopitallier L, Kronenberg A, Perrenoud MA, Page MA, Mamin A, D'Acremont V, Senn N, et al.",
+      "abstract": [
+        {
+          "label": "BACKGROUND",
+          "text": "Point-of-care molecular tests on easily collected samples could support antimicrobial stewardship in primary care.",
+          "labelZh": "背景",
+          "textZh": "針對易於採集的檢體進行的即時分子檢測，有助於在初級照護中落實抗菌藥物管理。"
+        },
+        {
+          "label": "AIM",
+          "text": "To determine whether molecular bacterial detection in nasopharyngeal swabs is associated with a worse disease course in patients with lower respiratory tract infections (LRTIs).",
+          "labelZh": "目的",
+          "textZh": "確定鼻咽拭子中分子細菌檢測是否與下呼吸道感染 (LRTI) 患者的疾病進程惡化有關。"
+        },
+        {
+          "label": "DESIGN AND SETTING",
+          "text": "Secondary analysis of a randomised controlled trial including 469 consecutive patients with LRTI from 60 primary care practices in Switzerland.",
+          "labelZh": "DESIGN AND SETTING",
+          "textZh": "對一項隨機對照試驗進行的次要分析，該試驗涵蓋來自瑞士 60 家初級保健診所的 469 名連續性下呼吸道感染 (LRTI) 患者。"
+        },
+        {
+          "label": "METHOD",
+          "text": "Polymerase chain reaction assays for respiratory viruses and bacteria were retrospectively performed on nasopharyngeal swabs. Kaplan-Meier analyses and a multivariate Cox regression were used to evaluate time to recovery according to bacterial detection.",
+          "labelZh": "方法",
+          "textZh": "對鼻咽拭子進行了呼吸道病毒和細菌的聚合酶鏈反應檢測回溯分析。根據細菌檢測結果，使用 Kaplan-Meier 分析和多變數 Cox 回歸分析來評估恢復時間。"
+        },
+        {
+          "label": "RESULTS",
+          "text": "A total of 345 patients were included, of whom 142 (41%) had bacteria detected. The detection of bacteria did not influence median time to recovery (7 days in both groups, 95% confidence interval [CI] = 6 to 8 days, P = 0.29). Bacterial detection was not associated with time to recovery (adjusted hazard ratio [aHR] 1.13, 95% CI = 0.84 to 1.50, P = 0.42), nor was the interaction term between bacterial detection and antibiotic prescription (aHR 1.10, 95% CI = 0.64 to 1.90, P = 0.74), indicating independence from antibiotic treatment. The detection of bacteria was not associated with a different median duration of cough, sputum, or dyspnoea. The median duration of cough of any severity was 16 days (95% CI = 15 to 18 days).",
+          "labelZh": "結果",
+          "textZh": "共有 345 名患者納入研究，其中 142 名（41%）檢測出細菌。檢測到細菌並未影響恢復的中位數時間（兩組均為 7 天，95% 信賴區間 [CI] = 6 至 8 天，P = 0.29）。細菌檢測與恢復時間無關（調整後的風險比 [aHR] 為 1.13，95% CI = 0.84 至 1.50，P = 0.42），細菌檢測與抗生素處方之間的交互項也無關（aHR 為 1.10，95% CI = 0.64 至 1.90，P = 0.74），這表明與抗生素治療無關。檢測到細菌與咳嗽、痰液或呼吸困難的中位數持續時間無關。任何嚴重程度的咳嗽中位數持續時間為 16 天（95% CI = 15 至 18 天）。"
+        },
+        {
+          "label": "CONCLUSION",
+          "text": "Among patients with LRTI in primary care, molecular detection of bacteria in nasopharyngeal swabs did not predict a worse disease course. These findings cast doubts about the utility of syndromic molecular testing for managing LRTIs in this setting.",
+          "labelZh": "結論",
+          "textZh": "在初級照護的下呼吸道感染 (LRTI) 患者中，鼻咽拭子中細菌的分子檢測並未預測出更嚴重的疾病發展。這些發現使人們對在此情況下使用綜合症候分子檢測來管理下呼吸道感染的實用性產生了懷疑。"
+        }
+      ],
+      "doi": "10.3399/BJGP.2026.0056",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42971712/",
+      "titleZh": "鼻咽拭子中分子細菌檢測無法預測初級照護中下呼吸道感染的臨床病程：一項隨機對照試驗的輔助研究"
+    },
+    {
+      "pmid": "42772806",
+      "title": "Factors influencing the implementation of decarbonisation actions in general practice: longitudinal multi-centre case-study",
+      "journal": "BJGP",
+      "category": "家醫科",
+      "date": "2026 Dec 15",
+      "sortDate": "2026-12-15",
+      "authors": "Twohig H, Geddes O, Dale J, Dahlmann F, Earle J, Eccles A, Gregg M, Nunes AR, et al.",
+      "abstract": [
+        {
+          "label": "BACKGROUND",
+          "text": "The NHS aims to reach net zero by 2040. Although general practice is recognised as having a key role, little is known about how decarbonisation initiatives are implemented in this setting and how progress can be supported.",
+          "labelZh": "背景",
+          "textZh": "英國國民保健署 (NHS) 的目標是到 2040 年實現淨零排放。雖然一般醫學被認為扮演著關鍵角色，但對於在此環境中如何實施脫碳計畫以及如何支持進展，人們所知甚少。"
+        },
+        {
+          "label": "AIM",
+          "text": "To explore the institutional, organisational, and professional factors that influence the implementation of decarbonisation actions in general practice over time.",
+          "labelZh": "目的",
+          "textZh": "探討隨著時間的推移，影響一般診所實施脫碳行動的制度、組織和專業因素。"
+        },
+        {
+          "label": "DESIGN & SETTING",
+          "text": "A longitudinal qualitative case study involving 12 general practices in England.",
+          "labelZh": "DESIGN & SETTING",
+          "textZh": "一項涉及英國 12 家全科診所的縱向定性個案研究。"
+        },
+        {
+          "label": "METHOD",
+          "text": "Practices developed a green action plan (GAP) comprising three to five measurable actions to be implemented over 12 months. Qualitative data were collected through baseline workshops, 3-monthly follow-up 'check-in' discussions, and final focus groups. Topic guides were iteratively developed - informed by Normalization Process Theory and the Theoretical Domains Framework - and framework analysis was conducted.",
+          "labelZh": "方法",
+          "textZh": "各診所制定了綠色行動計畫 (GAP)，其中包含三至五項可衡量的行動，將在 12 個月內實施。透過基準研討會、每 3 個月的後續「進度確認」討論以及最終的焦點小組會議收集定性資料。主題指南是根據正常化過程理論和理論領域框架反覆制定的，並進行了框架分析。"
+        },
+        {
+          "label": "RESULTS",
+          "text": "The factors influencing decarbonisation are presented as five themes: systemic barriers; culture and communication; capacity and competing demands; making it work; and behaviour, attitudes, and feelings. Actions aligned with wider NHS priorities or offering time/financial efficiency were easier to embed, whereas those that required individual behaviour change or were reliant on external systems were more challenging. Lack of coordinated policy support, as well as limited control over estates and infrastructure, constrained progress.",
+          "labelZh": "結果",
+          "textZh": "影響脫碳的因素分為五大主題：系統性障礙；文化與溝通；能力與競爭性需求；使之奏效；以及行為、態度與感受。與更廣泛的國民保健署 (NHS) 優先事項一致或能提高時間／財務效率的行動更容易落實，而那些需要改變個人行為或依賴外部系統的行動則更具挑戰性。缺乏協調一致的政策支持，以及對房地產和基礎設施的控制有限，都限制了進展。"
+        },
+        {
+          "label": "CONCLUSION",
+          "text": "At practice level, actions that integrated into routine work and provided efficiency gains were most feasible in enacting change. To support sustained change, directive national policies, and coordinated system-level support were required. Individual behaviour change was challenging in an already pressured system, but a supportive culture and team collaboration could facilitate progress.",
+          "labelZh": "結論",
+          "textZh": "在實務層面上，能夠融入日常工作並提高效率的行動最有可能實現變革。為了支持持續的變革，需要有指導性的國家政策和協調的系統層級支援。在一個已經承受壓力的系統中，改變個人行為具有挑戰性，但支持性的文化和團隊合作可以促進進展。"
+        }
+      ],
+      "doi": "10.3399/BJGP.2026.0143",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42772806/",
+      "titleZh": "影響一般診所實施脫碳行動的因素：多中心縱向個案研究"
+    },
+    {
+      "pmid": "42722398",
+      "title": "Ruling out acute coronary syndrome in primary care: a diagnostic trial (POB-HELP)",
+      "journal": "BJGP",
+      "category": "家醫科",
+      "date": "2026 Dec 15",
+      "sortDate": "2026-12-15",
+      "authors": "van den Bulk S, Petrus AH, Willemsen RT, Numans ME, Boogers MJ, Hermans MP, Meeder JG, Rahel BM, et al.",
+      "abstract": [
+        {
+          "label": "BACKGROUND",
+          "text": "Accurate risk stratification of patients with chest pain in primary care may improve patient safety while reducing unnecessary hospital referrals.",
+          "labelZh": "背景",
+          "textZh": "在初級照護中對胸痛患者進行準確的風險分層，可以提高患者的安全性，同時減少不必要的轉診。"
+        },
+        {
+          "label": "AIM",
+          "text": "To evaluate the diagnostic performance of a clinical decision rule (CDR) combining high-sensitivity troponin I (hs-cTnI) and the Marburg Heart Score (MHS) to rule out acute coronary syndrome (ACS), and specifically myocardial infarction (MI), in patients with chest pain in primary care, and to compare referral rates with usual care.",
+          "labelZh": "目的",
+          "textZh": "評估結合高敏感度肌鈣蛋白 I (hs-cTnI) 和馬爾堡心臟評分 (MHS) 的臨床決策規則 (CDR) 在排除初級照護中胸痛患者的急性冠狀動脈症候群 (ACS)，特別是心肌梗塞 (MI) 方面的診斷效能，並將轉診率與常規照護進行比較。"
+        },
+        {
+          "label": "DESIGN AND SETTING",
+          "text": "A cluster-randomised diagnostic trial (POB-HELP) (2:1 intervention:control) conducted in Dutch primary care practices.",
+          "labelZh": "DESIGN AND SETTING",
+          "textZh": "在荷蘭初級照護診所進行的一項叢集隨機化診斷試驗（POB-HELP）（2:1 干預組：對照組）。"
+        },
+        {
+          "label": "METHOD",
+          "text": "Patients presenting with acute chest pain were assessed using a CDR applied by GPs, combining the MHS with a hs-cTnI point-of-care test. GPs in the control group provided usual care. Diagnostic performance was evaluated using sensitivity, specificity, negative predictive value (NPV), and positive predictive value (PPV). Secondary endpoints included evaluation of a modified HEART score and single hs-cTnI rule-out strategy.",
+          "labelZh": "方法",
+          "textZh": "對於出現急性胸痛的患者，使用由全科醫師採用的 CDR 進行評估，該評估結合了 MHS 與 hs-cTnI 即時檢測。對照組的家庭醫師提供常規照護。使用敏感度、特異性、陰性預測值 (NPV) 和陽性預測值 (PPV) 評估診斷效能。次要評估指標包括改良式 HEART 分數的評估，以及單次 hs-cTnI 排除策略。"
+        },
+        {
+          "label": "RESULTS",
+          "text": "In total, 827 participants were included: 740 intervention and 87 controls. The CDR missed one ACS, yielding a sensitivity of 98.3% (95% confidence interval [CI] = 90.8% to 100%) and NPV of 99.7% (95% CI = 98.0% to 100%). Specificity was 49.1% (95% CI = 45.3% to 52.9%) and PPV was 14.1% (95% CI = 13.2% to 15.1%). For MI, sensitivity and NPV were both 100% (95% CI = 92.6% to 100% and 95% CI = 98.9% to 100%, respectively). Specificity was 48.6% (95% CI = 44.8% to 52.4%), and PPV was 11.9% (95% CI = 11.1% to 12.7%). Referral rates did not differ significantly between groups (54.6% versus 47.1%; P = 0.39).",
+          "labelZh": "結果",
+          "textZh": "總共有 827 名參與者納入研究：740 名為介入組，87 名為對照組。CDR 漏掉了一個 ACS，靈敏度為 98.3%（95% 信賴區間 [CI] = 90.8% 至 100%），NPV 為 99.7%（95% CI = 98.0% 至 100%）。特異性為 49.1%（95% CI = 45.3% 至 52.9%），PPV 為 14.1%（95% CI = 13.2% 至 15.1%）。對於 MI，敏感度和 NPV 均為 100%（95% CI = 92.6% 至 100% 和 95% CI = 98.9% 至 100%）。特異性為 48.6%（95% CI = 44.8% 至 52.4%），PPV 為 11.9%（95% CI = 11.1% 至 12.7%）。兩組之間的轉診率並無顯著差異（54.6% 對 47.1%；P = 0.39）。"
+        },
+        {
+          "label": "CONCLUSION",
+          "text": "A CDR combining the MHS with a hs-cTnI point-of-care test safely ruled out ACS and MI in patients with acute chest pain in primary care. No reduction in referrals was observed, but the small control group limits conclusions on this finding.",
+          "labelZh": "結論",
+          "textZh": "在基層醫療中，針對有急性胸痛的患者，結合 MHS 與 hs-cTnI 現場檢測的 CDR 可安全排除 ACS 與 MI。未觀察到轉診數量的減少，但由於對照組人數較少，因此對此發現的結論受到限制。"
+        }
+      ],
+      "doi": "10.3399/BJGP.2026.0167",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42722398/",
+      "titleZh": "在初級照護中排除急性冠心症：一項診斷試驗 (POB-HELP)"
     },
     {
       "pmid": "43172900",
@@ -766,42 +992,42 @@
           "label": "BACKGROUND",
           "text": "Prior studies have demonstrated the potential effectiveness of pharmacists assisting with chronic disease management for certain conditions, yet existing evidence is limited.",
           "labelZh": "背景",
-          "textZh": ""
+          "textZh": "先前的研究已證明，在某些疾病方面，藥師協助慢性病管理具有潛在的成效，但現有證據有限。"
         },
         {
           "label": "AIM",
           "text": "Evaluate the effectiveness and cost-effectiveness of a community pharmacist-led intervention to improve disease control for asthma and COPD patients.",
           "labelZh": "目的",
-          "textZh": ""
+          "textZh": "評估由社區藥師主導的介入措施在改善氣喘和慢性阻塞性肺病 (COPD) 患者疾病控制方面的成效與成本效益。"
         },
         {
           "label": "DESIGN AND SETTING",
           "text": "A pragmatic, two-arm, parallel randomised controlled trial (ISRCTN 38734433) across 100 community pharmacies in Sicily, Italy.",
           "labelZh": "DESIGN AND SETTING",
-          "textZh": ""
+          "textZh": "一項在義大利西西里島 100 家社區藥局進行的實用性、兩組、平行隨機對照試驗（ISRCTN 38734433）。"
         },
         {
           "label": "METHOD",
           "text": "Adult patients with asthma or COPD taking prescribed medications were randomised (2:1) to receive either pharmacist-led medicines use review consultations at baseline and six months (intervention) or usual care (control). Disease control was assessed at three-month intervals for a year using the Asthma Control Test (ACT≥20) or the Clinical COPD Questionnaire (CCQ<2). Health utility was estimated using the EQ-5D-5L. Missing non-baseline data were multiply imputed.",
           "labelZh": "方法",
-          "textZh": ""
+          "textZh": "正在服用處方藥的氣喘或慢性阻塞性肺病 (COPD) 成人患者被隨機分配（2:1）至以下兩組：一組在基線期和六個月時接受藥師主導的藥物使用評估諮詢（介入組），另一組接受常規照護（對照組）。使用氣喘控制測試 (ACT≥20) 或臨床慢性阻塞性肺病問卷 (CCQ<2)，每三個月評估一次疾病控制情況，為期一年。使用 EQ-5D-5L 評估健康效用。對缺少的非基線資料進行多重填補。"
         },
         {
           "label": "RESULTS",
           "text": "835 patients provided baseline data. Disease control increased by 6.3 percentage points in the intervention group compared with a 1.4 percentage-point decrease in the control group. The adjusted odds ratio for disease control at 12 months was 1.41 (95% CI 1.01 to 1.98; p=0.044). The intervention had an incremental cost of -€117 (95% CI -€1,367 to €1,133) and an incremental effect of 0.014 QALYs (95% CI -0.011 to 0.038) per patient over one year, with an 81.6% probability of being cost-effective at a willingness-to-pay threshold of €29,000 per QALY.",
           "labelZh": "結果",
-          "textZh": ""
+          "textZh": "835 名患者提供了基線資料。與對照組的疾病控制率下降 1.4 個百分點相比，介入組的疾病控制率增加了 6.3 個百分點。12 個月時疾病控制的調整後勝算比為 1.41（95% CI 1.01 至 1.98；p=0.044）。該介入措施的增量成本為 -117 歐元（95% CI -1,367 歐元至 1,133 歐元），每名患者在一年內的增量效果為 0.014 QALY（95% CI -0.011 至 0.038），在每 QALY 29,000 歐元的支付意願閾值下，具有成本效益的機率為 81.6%。"
         },
         {
           "label": "CONCLUSION",
           "text": "The pharmacist-led intervention improved disease control and was found likely to be cost-effective, supporting expanded utilisation of community pharmacists in chronic respiratory condition management.",
           "labelZh": "結論",
-          "textZh": ""
+          "textZh": "由藥師主導的介入措施改善了疾病控制，並被認為可能具有成本效益，這為在慢性呼吸道疾病管理中擴大利用社區藥師提供了支持。"
         }
       ],
       "doi": "10.3399/BJGP.2025.0521",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43172896/",
-      "titleZh": ""
+      "titleZh": "由社區藥師主導的氣喘與慢性阻塞性肺病 (COPD) 藥物使用評估：一項針對療效與成本效益的隨機對照試驗"
     },
     {
       "pmid": "43119426",
@@ -815,125 +1041,12 @@
         {
           "text": "Oesophago-gastric cancer diagnosis in primary care is complicated by its often-vague symptomatic nature. National UK guidelines generally do not consider symptomatically-similar diseases to oesophago-gastric cancer, nor do they stratify by sex or smoking status. Calculate oesophago-gastric cancer risk for pairs of symptoms, symptomatically-similar diseases and lifestyle factors stratified by age and sex. Retrospective cohort study. Risk of oesophago-gastric cancer diagnosis within 12 months of presentation with dyspepsia, dysphagia, upper abdominal pain, vomiting, Barrett's oesophagus, diaphragmatic hernia, gastritis/duodenitis, gastro-oesophageal reflux disease or oesophageal ulcer was examined for adults aged 30-100 in English primary care between 2007-2018. Covariates included age, sex, smoking status, BMI, alcohol status, Elixhauser comorbidity score, index presenting feature, and seven non-specific cancer symptoms within six months prior to diagnosis. Baseline risk was highest for dysphagia, Barrett's oesophagus and oesophageal ulcer. Previous history features with the largest odds ratios include dysphagia (2.84), dyspepsia (2.11), ever smoker status (2.06). Non-specific symptoms reduced the oesophago-gastric cancer risk (OR: cough - 0.73, fatigue - 0.65). Risk exceeded 3% referral thresholds in several groups e.g., dyspepsia with weight loss for men aged 85: 3.5%. Risk patterns by age varied between cohorts. Previous history feature effects varied depending on the primary feature e.g., dysphagia prior to vomiting vs. Gastritis/duodenitis (OR:10.1 vs. 6.45). The findings support current urgent referral recommendations for oesophageal and gastric cancer, whilst identifying that symptomatically-similar diseases, smoking status and more granular age bands can raise risk above referral thresholds, potentially supporting future revisions to NICE urgent referral guidelines.",
           "labelZh": null,
-          "textZh": ""
+          "textZh": "由於食道胃癌的症狀往往不明確，因此在初級保健中診斷該疾病較為複雜。英國國家指南通常不會考慮與食道胃癌症狀相似的疾病，也不會按性別或吸菸狀況進行分層。針對成對症狀、症狀相似的疾病以及按年齡和性別分層的生活方式因素，計算食道胃癌的風險。回顧性世代研究。針對 2007 年至 2018 年間在英國初級照護機構就診的 30 至 100 歲成人，研究了在出現消化不良、吞嚥困難、上腹痛、嘔吐、巴瑞特食道、橫膈疝氣、胃炎／十二指腸炎、胃食道逆流疾病或食道潰瘍等症狀後 12 個月內被診斷出食道胃癌的風險。共變數包括年齡、性別、吸菸狀況、身體質量指數 (BMI)、飲酒狀況、Elixhauser 共病分數、指標性症狀以及診斷前六個月內的七種非特異性癌症症狀。吞嚥困難、巴瑞特食道症和食道潰瘍的基線風險最高。過去病史中勝算比最高的主要特徵包括吞嚥困難（2.84）、消化不良（2.11）和曾經吸菸的狀態（2.06）。非特異性症狀降低了食道胃癌的風險（勝算比：咳嗽 - 0.73，疲勞 - 0.65）。在幾個群組中，風險超過了 3% 的轉介閾值，例如，85 歲男性伴有體重減輕的消化不良：3.5%。不同年齡組的風險模式因群組而異。既往病史特徵的影響因以下因素而異："
         }
       ],
       "doi": "10.3399/BJGP.2026.0405",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43119426/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43159651",
-      "title": "Coronary-Artery Bypass Grafting",
-      "journal": "NEJM",
-      "category": "四大綜合",
-      "date": "2026 Dec 10",
-      "sortDate": "2026-12-10",
-      "authors": "Gaudino M, Sandner S",
-      "abstract": [
-        {
-          "text": "Coronary-artery bypass grafting is the most common cardiac operation worldwide. Evolving from early indirect procedures and enabled by coronary angiography in the late 1950s, contemporary coronary surgery includes median sternotomy, cardiopulmonary bypass, and grafting of the left internal thoracic artery to the left anterior descending artery and of the saphenous vein to the remaining coronary targets. Despite an increasingly older population with an increasing incidence of coexisting conditions, operative mortality remains low, with outcomes largely driven by the risk profile of patients. Major complications include myocardial infarction, stroke, delirium, acute kidney injury, postoperative atrial fibrillation, surgical-wound complications, and early readmissions, but most patients have a marked and durable reduction of symptoms and improvement in quality of life. Technical variations such as the use of multiple arterial grafts, no-touch harvesting of the saphenous vein, and off-pump and minimally invasive approaches have not consistently translated into improved clinical outcomes. There is an urgent need for improved results of coronary surgery in women and non-White patients and for more data from low-income countries.",
-          "labelZh": null,
-          "textZh": ""
-        }
-      ],
-      "doi": "10.1056/NEJMra2516382",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43159651/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43111415",
-      "title": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer",
-      "journal": "NEJM",
-      "category": "四大綜合",
-      "date": "2026 Dec 10",
-      "sortDate": "2026-12-10",
-      "authors": "Geyer CE, Bardia A, Hurvitz SA, Martín M, Jung KH, Rimawi MF, Saji S, Werutsky G, et al.",
-      "abstract": [
-        {
-          "label": "BACKGROUND",
-          "text": "Adjuvant endocrine therapy remains the cornerstone of treatment for patients with estrogen receptor (ER)-positive early breast cancer. However, recurrence develops in up to one quarter of patients within 5 years after diagnosis, and a continuous risk persists for decades.",
-          "labelZh": "背景",
-          "textZh": ""
-        },
-        {
-          "label": "METHODS",
-          "text": "In this phase 3, multinational, open-label, randomized trial, we enrolled patients with ER-positive, human epidermal growth factor receptor 2 (HER2)-negative, stage I, II, or III, intermediate- or high-risk early breast cancer after surgery and chemotherapy (if administered). The patients were randomly assigned in a 1:1 ratio to receive giredestrant (a new oral selective ER degrader and full ER antagonist) or standard endocrine therapy. The primary end point was invasive disease-free survival. We report results from the prespecified interim analysis of efficacy.",
-          "labelZh": "方法",
-          "textZh": ""
-        },
-        {
-          "label": "RESULTS",
-          "text": "A total of 2084 patients were randomly assigned to receive giredestrant and 2086 to receive standard endocrine therapy. The analysis was conducted when 336 events (invasive-disease recurrence or death) had occurred (median follow-up, 32.3 months). Invasive-disease recurrence or death was reported in 140 patients (6.7%) in the giredestrant group and in 196 (9.4%) in the standard endocrine therapy group (stratified hazard ratio, 0.70; 95% confidence interval [CI], 0.57 to 0.87; P = 0.001). In the first interim analysis of overall survival, 57 patients (2.7%) had died in the giredestrant group and 71 (3.4%) had died in the standard endocrine therapy group (stratified hazard ratio, 0.79; 95% CI, 0.56 to 1.12). Adverse events of any grade occurred in 94.9% of the patients receiving giredestrant and in 94.4% of those receiving standard endocrine therapy. Arthralgia occurred in 48.0% of patients receiving giredestrant, 50.1% of those receiving aromatase inhibitors, and 31.0% of those receiving tamoxifen. Bradycardia occurred in 11.3% of the patients in the giredestrant group and 3.2% of those in the standard endocrine therapy group. Adverse events leading to discontinuation of trial treatment occurred in 5.3% and 8.2%, respectively.",
-          "labelZh": "結果",
-          "textZh": ""
-        },
-        {
-          "label": "CONCLUSIONS",
-          "text": "In this trial, giredestrant resulted in significantly better invasive disease-free survival outcomes than standard endocrine therapy. The incidence of adverse events was similar in the two groups. (Funded by F. Hoffmann-La Roche; lidERA Breast Cancer ClinicalTrials.gov number, NCT04961996.).",
-          "labelZh": "結論",
-          "textZh": ""
-        }
-      ],
-      "doi": "10.1056/NEJMoa2608669",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43111415/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43159101",
-      "title": "Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study",
-      "journal": "JAMA",
-      "category": "四大綜合",
-      "date": "2026 Dec 09",
-      "sortDate": "2026-12-09",
-      "authors": "Petrie JR, Young R, Wilson R, Packard CJ, Macfarlane PW, Ford I",
-      "abstract": [
-        {
-          "label": "IMPORTANCE",
-          "text": "Uncertainty regarding long-term efficacy and safety of statins may contribute to suboptimal uptake for primary prevention of cardiovascular disease.",
-          "labelZh": "重要性",
-          "textZh": ""
-        },
-        {
-          "label": "OBJECTIVE",
-          "text": "To report long-term outcomes for men randomized to low-density lipoprotein cholesterol (LDL-C) lowering with pravastatin in the West of Scotland Coronary Prevention Study.",
-          "labelZh": "目的",
-          "textZh": ""
-        },
-        {
-          "label": "DESIGN, SETTING, AND PARTICIPANTS",
-          "text": "Remote follow-up at up to 29.8 years (November 1, 2018) of 6595 men aged 45 to 64 years with high LDL-C levels (≥155 mg/dL [4.0 mmol/L] on 2 separate occasions) and no history of myocardial infarction who were randomized in 120 primary care screening clinics in Scotland (February 1, 1989, through September 30, 1991). Incident events and long-term posttrial statin use were ascertained via linkage to routine electronic health records (achieved for n = 6567 [99.6%]).",
-          "labelZh": "DESIGN, SETTING, AND PARTICIPANTS",
-          "textZh": ""
-        },
-        {
-          "label": "INTERVENTION",
-          "text": "Pravastatin (40 mg once daily) vs identical matching placebo for a mean of 4.9 years.",
-          "labelZh": "介入",
-          "textZh": ""
-        },
-        {
-          "label": "MAIN OUTCOMES AND MEASURES",
-          "text": "Cardiovascular mortality and cumulative cardiovascular morbidity up to 30 years after randomization.",
-          "labelZh": "主要結果與測量",
-          "textZh": ""
-        },
-        {
-          "label": "RESULTS",
-          "text": "Mean age at randomization was 55 (SD, 5.5) years; mean body mass index, 26 (SD, 3.2); and mean LDL-C level, 192 (SD, 17) mg/dL (4.9 [SD, 0.45] mmol/L). Within 20 years, 77% of surviving participants in each group were taking statin treatment. At follow-up (median 25.9 years after randomization), recurrent hospitalization event rates remained lower in those originally allocated to pravastatin vs placebo for multiple cardiovascular outcomes, eg, myocardial infarction by 20% (n = 421 [rate per 1000 patient-years, 5.74] vs 520 [rate per 1000 patient-years, 7.26]; rate ratio, 0.80 [95% CI, 0.70-0.93]). Overall cardiovascular mortality was lower by 16% (n = 579 [17.6%] vs 671 [20.5%]; rate ratio, 0.84 [95% CI, 0.75-0.94]). All-cause mortality was not lower in the pravastatin group (n = 1818 [55.2%] vs 1864 [56.9%]; hazard ratio, 0.95 [95% CI, 0.89-1.01]) but restricted mean survival time was higher (23.0 vs 22.6 years; difference, 0.41 years [95% CI, 0.01-0.80]).",
-          "labelZh": "結果",
-          "textZh": ""
-        },
-        {
-          "label": "CONCLUSIONS AND RELEVANCE",
-          "text": "In the longest post statin trial follow-up to date, an mean of 5 years of pravastatin therapy in high-risk men provided a legacy cardiovascular benefit at 30 years without evidence of higher risk of noncardiovascular hospitalization or death, supporting efforts to increase adherence to recommendations for statin use for primary prevention of cardiovascular disease.",
-          "labelZh": "結論與意義",
-          "textZh": ""
-        }
-      ],
-      "doi": "10.1001/jama.2026.22665",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43159101/",
-      "titleZh": ""
+      "titleZh": "具有症狀或症狀類似疾病診斷的初級照護患者的食道胃癌風險"
     },
     {
       "pmid": "43148163",
@@ -1084,25 +1197,6 @@
       "titleZh": ""
     },
     {
-      "pmid": "43148158",
-      "title": "How Would You Treat This Patient With Chronic Constipation? Grand Rounds Discussion From Beth Israel Deaconess Medical Center",
-      "journal": "Ann Intern Med",
-      "category": "四大綜合",
-      "date": "2026 Dec 08",
-      "sortDate": "2026-12-08",
-      "authors": "Burns RB, Lubinski BL, Pasricha TS, Skorupa T",
-      "abstract": [
-        {
-          "text": "Constipation is defined by difficult or infrequent passage of stool, hardness of stool, or a feeling of incomplete evacuation that may occur in isolation or due to another underlying disorder. Chronic idiopathic constipation (CIC) is a common disorder occurring in approximately 26% of men and 34% of women older than 65 years. In 2023, the American Gastroenterological Association and the American College of Gastroenterology issued a joint evidence-based clinical practice guideline on the pharmacologic management of CIC in adults. Nonpharmacologic therapies include dietary (increased fluid and fiber intake) and behavioral (increased exercise) changes. Pharmacologic options include over-the-counter (OTC) and prescription medications, such as polyethylene glycol, secretagogues, and prokinetic agents. In these rounds, 2 experts (a geriatrician and a gastroenterologist) discuss what they would recommend for our patient, Mr. J, an 81-year-old man with constipation. In addition, they answer the following questions: What lifestyle changes, supplements, and OTC medications do you recommend for an older adult with CIC, and how effective are these methods? For an older adult with CIC in whom first-line interventions fail, what classes of prescription medications are available, what factors affect medication selection, and how well do these medications work? For an older adult with CIC who is not responding to lifestyle changes and medications, when should further testing and/or referral to a gastroenterologist be considered?",
-          "labelZh": null,
-          "textZh": ""
-        }
-      ],
-      "doi": "10.7326/ANNALS-26-03158",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43148158/",
-      "titleZh": ""
-    },
-    {
       "pmid": "43112597",
       "title": "Clinical Performance of Mobile Applications for Detecting Skin Cancer : A Cross-Sectional Study",
       "journal": "Ann Intern Med",
@@ -1177,208 +1271,80 @@
       "titleZh": ""
     },
     {
-      "pmid": "43112592",
-      "title": "Continuous Glucose Monitoring Versus Blood Glucose Monitoring in Primary Care Management of Insulin-Requiring Type 2 Diabetes : A Cluster Randomized Trial",
+      "pmid": "43148158",
+      "title": "How Would You Treat This Patient With Chronic Constipation? Grand Rounds Discussion From Beth Israel Deaconess Medical Center",
       "journal": "Ann Intern Med",
       "category": "四大綜合",
-      "date": "2026 Dec 01",
-      "sortDate": "2026-12-01",
-      "authors": "Martens TW, Asche SE, JaKa MM, Johnson ML, Dunnigan S, Haven AL, Morris C, Barnaby D, et al.",
+      "date": "2026 Dec",
+      "sortDate": "2026-12-00",
+      "authors": "Burns RB, Lubinski BL, Pasricha TS, Skorupa T",
       "abstract": [
         {
-          "label": "BACKGROUND",
-          "text": "The effectiveness of continuous glucose monitoring (CGM) versus fingerstick blood glucose monitoring (BGM) when used pragmatically in primary care is unclear.",
-          "labelZh": "背景",
-          "textZh": ""
-        },
-        {
-          "label": "OBJECTIVE",
-          "text": "To evaluate the effectiveness of CGM in managing adults with type 2 diabetes (T2D) receiving insulin in a real-world primary care setting.",
-          "labelZh": "目的",
-          "textZh": ""
-        },
-        {
-          "label": "DESIGN",
-          "text": "2-group, clinic-randomized trial. (ClinicalTrials.gov: NCT05222815).",
-          "labelZh": "設計",
-          "textZh": ""
-        },
-        {
-          "label": "SETTING",
-          "text": "50 primary care clinics in Minnesota and Wisconsin.",
-          "labelZh": "場域",
-          "textZh": ""
-        },
-        {
-          "label": "PARTICIPANTS",
-          "text": "Adults with T2D who use insulin, are aged 18 to 75 years, and have a baseline hemoglobin A1c (HbA1c) of 7.5% to 12%.",
-          "labelZh": "受試者",
-          "textZh": ""
-        },
-        {
-          "label": "INTERVENTION",
-          "text": "Self-monitoring with BGM (25 clinics) or CGM (25 clinics) based on the randomization assignment of their clinic, with pragmatic primary care management over 12 months.",
-          "labelZh": "介入",
-          "textZh": ""
-        },
-        {
-          "label": "MEASUREMENTS",
-          "text": "Change in HbA1c (primary outcome), Diabetes Distress Scale (DDS-17) score (secondary outcome), and blinded CGM-derived measures from 0 to 12 months.",
-          "labelZh": "測量",
-          "textZh": ""
-        },
-        {
-          "label": "RESULTS",
-          "text": "Between September 2022 and June 2024, of 360 enrolled participants, 192 were assigned to the CGM group and 168 to the BGM group. The mean age was 60.5 years (SD, 10.3), 44.4% of participants were female, 20.6% were people of color, the mean diabetes duration was 14.3 years (SD, 8.2), and the mean baseline HbA1c was 8.8% (SD, 1.1%). The mean change in HbA1c from baseline to 12 months was -0.80 percentage point (95% CI, -0.98 to -0.61 percentage point) in the CGM group and -0.47 percentage point (CI, -0.66 to -0.27 percentage point) in the BGM group; the adjusted mean differential change was -0.33 percentage point (CI, -0.59 to -0.07 percentage point) favoring CGM. The groups did not meaningfully differ in DDS-17 score.",
-          "labelZh": "結果",
-          "textZh": ""
-        },
-        {
-          "label": "LIMITATION",
-          "text": "Changing care environment, pandemic impacts, and high between-group crossover.",
-          "labelZh": "LIMITATION",
-          "textZh": ""
-        },
-        {
-          "label": "CONCLUSION",
-          "text": "Compared with BGM, CGM modestly improved HbA1c but not DDS-17 score in adults with T2D who were using insulin and were managed by primary care over 12 months. These findings support the use of CGM as a component of management in primary care.",
-          "labelZh": "結論",
-          "textZh": ""
-        },
-        {
-          "label": "PRIMARY FUNDING SOURCE",
-          "text": "Patient-Centered Outcomes Research Institute (PCORI).",
-          "labelZh": "PRIMARY FUNDING SOURCE",
+          "text": "Constipation is defined by difficult or infrequent passage of stool, hardness of stool, or a feeling of incomplete evacuation that may occur in isolation or due to another underlying disorder. Chronic idiopathic constipation (CIC) is a common disorder occurring in approximately 26% of men and 34% of women older than 65 years. In 2023, the American Gastroenterological Association and the American College of Gastroenterology issued a joint evidence-based clinical practice guideline on the pharmacologic management of CIC in adults. Nonpharmacologic therapies include dietary (increased fluid and fiber intake) and behavioral (increased exercise) changes. Pharmacologic options include over-the-counter (OTC) and prescription medications, such as polyethylene glycol, secretagogues, and prokinetic agents. In these rounds, 2 experts (a geriatrician and a gastroenterologist) discuss what they would recommend for our patient, Mr. J, an 81-year-old man with constipation. In addition, they answer the following questions: What lifestyle changes, supplements, and OTC medications do you recommend for an older adult with CIC, and how effective are these methods? For an older adult with CIC in whom first-line interventions fail, what classes of prescription medications are available, what factors affect medication selection, and how well do these medications work? For an older adult with CIC who is not responding to lifestyle changes and medications, when should further testing and/or referral to a gastroenterologist be considered?",
+          "labelZh": null,
           "textZh": ""
         }
       ],
-      "doi": "10.7326/ANNALS-26-00150",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43112592/",
+      "doi": "10.7326/ANNALS-26-03158",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148158/",
       "titleZh": ""
     },
     {
-      "pmid": "43112585",
-      "title": "Long-Term Alcohol Consumption and Mortality : A 28-Year Prospective Cohort Study",
-      "journal": "Ann Intern Med",
-      "category": "四大綜合",
-      "date": "2026 Dec 01",
-      "sortDate": "2026-12-01",
-      "authors": "Larsson SC, Höijer J, Brooke HL, Byberg L, Wolk A, Michaëlsson K",
-      "abstract": [
-        {
-          "label": "BACKGROUND",
-          "text": "The association between moderate alcohol consumption and mortality remains uncertain.",
-          "labelZh": "背景",
-          "textZh": ""
-        },
-        {
-          "label": "OBJECTIVE",
-          "text": "To examine long-term and sustained alcohol consumption in relation to all-cause and cause-specific mortality.",
-          "labelZh": "目的",
-          "textZh": ""
-        },
-        {
-          "label": "DESIGN",
-          "text": "Cohort study with repeated assessments of alcohol intake over 28 years.",
-          "labelZh": "設計",
-          "textZh": ""
-        },
-        {
-          "label": "SETTING",
-          "text": "Two Swedish population-based cohorts.",
-          "labelZh": "場域",
-          "textZh": ""
-        },
-        {
-          "label": "PARTICIPANTS",
-          "text": "81 598 women and men.",
-          "labelZh": "受試者",
-          "textZh": ""
-        },
-        {
-          "label": "MEASUREMENTS",
-          "text": "Alcohol intake was assessed in 1997, 2009, and 2019 using validated questionnaires. Long-term intake was evaluated from repeated assessments. Sustained intake was evaluated among participants in the same intake category in 1997 and 2009. Deaths were identified through the Swedish Cause of Death Register.",
-          "labelZh": "測量",
-          "textZh": ""
-        },
-        {
-          "label": "RESULTS",
-          "text": "Over 1 727 826 person-years of follow-up, 47 101 deaths occurred, including 18 259 cardiovascular, 11 972 cancer, and 317 liver disease deaths. Compared with current drinkers consuming 1 to less than 25 g per week, participants consuming 25 to less than 100 g per week (hazard ratio [HR], 0.79 [95% CI, 0.76 to 0.82]) and 100 to less than 200 g per week (HR, 0.78 [CI, 0.75 to 0.81]) had lower all-cause mortality. Similar associations were seen for cardiovascular mortality. Compared with current drinkers consuming 1 to less than 25 g per week, never drinkers had lower all-cause (HR, 0.90 [CI, 0.87 to 0.93]), cardiovascular, and cancer mortality, whereas 200 g or more per week was associated with increased liver disease mortality (HR, 2.95 [CI, 2.02 to 4.30]). In sustained intake analyses, 25 to less than 100 g per week was associated with 21 fewer deaths per 1000 persons over 16 years, whereas 200 g or more per week was associated with 58 excess deaths per 1000 persons versus 1 to less than 25 g per week.",
-          "labelZh": "結果",
-          "textZh": ""
-        },
-        {
-          "label": "LIMITATION",
-          "text": "Self-reported alcohol intake and participants of predominantly Scandinavian ancestry.",
-          "labelZh": "LIMITATION",
-          "textZh": ""
-        },
-        {
-          "label": "CONCLUSION",
-          "text": "Compared with low alcohol consumption, moderate alcohol consumption was associated with lower all-cause and cardiovascular mortality, whereas never drinking was associated with lower all-cause, cardiovascular, and cancer mortality. Consumption of 200 g or more per week was associated with higher liver disease mortality.",
-          "labelZh": "結論",
-          "textZh": ""
-        },
-        {
-          "label": "PRIMARY FUNDING SOURCE",
-          "text": "Swedish Heart Lung Foundation.",
-          "labelZh": "PRIMARY FUNDING SOURCE",
-          "textZh": ""
-        }
-      ],
-      "doi": "10.7326/ANNALS-26-01509",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43112585/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43014823",
-      "title": "'Who will I find behind the door?' Perspectives of patients with chronic illness after the loss of their regular GP: a qualitative study in southern Spain",
-      "journal": "BJGP",
+      "pmid": "43206167",
+      "title": "Survey of Time Spent on Historically Unreimbursed Visit and Nonvisit Work in Primary Care",
+      "journal": "JABFM",
       "category": "家醫科",
-      "date": "2026 Dec 01",
-      "sortDate": "2026-12-01",
-      "authors": "Herrero-Rubí J, Hortal-Carmona J, García-Caballos M, García-Rincón L, García-Ors G, Roch-García M, Fansa-Fernández F, Salvatore-Benito A, et al.",
+      "date": "2026 Dec",
+      "sortDate": "2026-12-00",
+      "authors": "Thakore NL, Etz RS, Britton E, Moore D, Bitton A, Stange KC, Ganguli I",
       "abstract": [
         {
-          "label": "BACKGROUND",
-          "text": "Relational continuity is a key element of quality primary health care (PHC). In the current global PHC crisis, this dimension is hampered by professional instability.",
-          "labelZh": "背景",
-          "textZh": "關係的連續性是優質初級保健 (PHC) 的關鍵要素。在當前的全球初級保健 (PHC) 危機中，這個層面受到專業人員不穩定的阻礙。"
+          "label": "INTRODUCTION",
+          "text": "Efforts to improve primary care payment require understanding the scope of activities needed to deliver high-quality primary care. We quantified clinician time spent on a range of primary care activities and how this differed by clinician and practice characteristics.",
+          "labelZh": "INTRODUCTION",
+          "textZh": ""
         },
         {
-          "label": "AIM",
-          "text": "To explore the consequences of professional instability for patients with chronic health conditions but without a regular GP in southern Spain, and its relationship with PHC functioning and quality.",
-          "labelZh": "目的",
-          "textZh": "探討專業人員不穩定性對西班牙南部患有慢性疾病但沒有固定家庭醫師的患者的影響，以及其與初級保健 (PHC) 的運作和品質的關係。"
-        },
-        {
-          "label": "DESIGN AND SETTING",
-          "text": "Qualitative study conducted in PHC settings in the province of Granada, Spain, throughout 2024.",
-          "labelZh": "DESIGN AND SETTING",
-          "textZh": "2024 年全年於西班牙格拉納達省的初級保健 (PHC) 機構進行的質性研究。"
-        },
-        {
-          "label": "METHOD",
-          "text": "Twenty-six semi-structured interviews were conducted with patients with chronic health conditions but without a regular GP. The interviews were analysed using a grounded theory approach to capture the subjective experiences and meanings attributed to PHC.",
+          "label": "METHODS",
+          "text": "We conducted a nationally administered survey of primary care clinicians (January 10-18, 2025) on self-reported minutes per day spent on nonvisit activities (ie, historically unreimbursed activities outside of face-to-face patient visits) at patient and practice levels. We compared nonvisit time by patient and practice characteristics using multivariable linear models. We examined additional time needed to address common topics that arise during a typical follow-up visit for an adult with a well-controlled chronic condition.",
           "labelZh": "方法",
-          "textZh": "對患有慢性疾病但沒有固定家庭醫生的患者進行了 26 次半結構式訪談。訪談採用紮根理論方法進行分析，以捕捉與初級保健相關的主觀經驗和意義。"
+          "textZh": ""
         },
         {
           "label": "RESULTS",
-          "text": "Faced with frequent professional turnover, patients reported distrust, frustration, and feelings of abandonment. Being seen by a different doctor each time and repeatedly discussing their health problems with different professionals was perceived as undermining their healthcare experience. Patients recalled the value of having a regular GP, describing higher-quality and more efficient care, with fewer access barriers, as well as psychological and emotional support that they could no longer find.",
+          "text": "The survey response rate was 64.1% (417/651). The 401 clinicians in the final sample spent mean (SD) 159.8 (100.1) minutes per day on nonvisit activities, including 124.3 (73.3) minutes on patient-level activities (eg, answering patient messages/questions) and 35.5 (42.5) minutes on practice-level activities (eg, team development). Female clinicians, Hispanic clinicians, and those participating in accountable care organizations reported more nonvisit time than their respective counterparts. Clinicians needed between 6.1 (4.4) and 14.5 (8.1) additional minutes beyond the 25 minutes allotted for a follow-up visit to address any 1 of 12 common topics.",
           "labelZh": "結果",
-          "textZh": "面對醫護人員的頻繁更替，患者表示感到不信任、挫折和被拋棄的感覺。每次都由不同的醫生看診，並反覆地與不同的專業人員討論他們的健康問題，被認為有損他們的醫療保健體驗。患者回憶起擁有固定家庭醫生的好處，描述了更高品質、更有效率的照護，更少的就醫障礙，以及他們再也無法獲得的心理和情感支持。"
+          "textZh": ""
         },
         {
-          "label": "CONCLUSION",
-          "text": "Limited continuity may hinder the development of doctor-patient bonds, which participants associated with greater support, increased trust, and a more responsive PHC experience. In this context, professional instability may contribute to frustration, dissatisfaction, and reduced trust in care. These findings suggest that professional stability is important for sustaining accessible, supportive, and clinically reliable primary care for patients with chronic conditions.",
+          "label": "CONCLUSIONS",
+          "text": "In this survey, primary care clinicians reported nearly 3 hours daily on historically unreimbursed nonvisit work, of which nearly one-quarter was at the practice-level, and up to 15 additional minutes per added topic during office visits. These estimates can inform efforts to better support these activities through payment reforms.",
           "labelZh": "結論",
-          "textZh": "有限的連續性可能會阻礙醫患關係的發展，參與者認為這與更多的支持、更高的信任以及更靈活的初級保健體驗有關。在此背景下，專業人員的不穩定性可能會導致挫折感、不滿情緒以及對醫療照護的信任度下降。這些發現表明，專業人員的穩定性對於為慢性病患者持續提供可及、有支援且臨床上可靠的初級照護至關重要。"
+          "textZh": ""
         }
       ],
-      "doi": "10.3399/BJGP.2026.0018",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43014823/",
-      "titleZh": "「我會在門後找到誰？「慢性病患者在失去固定家庭醫師後的觀點：西班牙南部的一項質性研究」"
+      "doi": "10.3122/jabfm.2026.260024R1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206167/",
+      "titleZh": ""
+    },
+    {
+      "pmid": "43206166",
+      "title": "Practice-Based Research Network Recruitment Strategies Supporting a Decentralized Randomized Trial",
+      "journal": "JABFM",
+      "category": "家醫科",
+      "date": "2026 Dec",
+      "sortDate": "2026-12-00",
+      "authors": "Henningfield MF, Michaels L, McHugh K, Howard J, Halliwell C, Martinez-Ziegenfuss X, Nease D, Warman M, et al.",
+      "abstract": [
+        {
+          "text": "The Community-based Assessment of Skin Care, Allergies and Eczema (CASCADE) Study was a randomized, multisite, single-blind pragmatic trial designed to test whether daily application of an emollient from birth through 24 months of age could prevent or delay onset of atopic dermatitis. Four practice-based research networks (PBRNs) provided effective solutions to conduct recruitment and study implementation in complex primary care settings, including during the COVID-19 pandemic. CASCADE used a decentralized, data-coordinating center and clinical coordinating center (CCC) supporting PBRNs. PBRNs recruited primary care or pediatric clinics in Oregon (10 clinics), Colorado (5 clinics), North Carolina (5 clinics), and Wisconsin (5 clinics). The goal was to recruit 50 parent-child dyads per clinic. Participants completed screening and enrollment procedures online. PBRNs delivered monthly practice facilitation to clinics to support patient identification and recruitment. A total of 1873 participants initiated screening from July 2018 to February 2021, and 1260 participants were enrolled (67% randomization rate). Recruitment challenges included competing clinic demands, clinic staff turnover/shortages, changes in electronic health record systems, and unreliable internet access. Participant follow-up achieved retention rates of 89% in year 1 and 88% in year 2. Recruited dyads met population demographic targets. Limiting involvement of primary care clinics to identify patients and allowing patients to self-enroll minimized the impact on clinic workflows. The PBRN and CCC infrastructure encouraged enrollment reaching diverse populations. Working with clinics to identify barriers to recruitment and tailoring solutions were instrumental for successful enrollment.",
+          "labelZh": null,
+          "textZh": ""
+        }
+      ],
+      "doi": "10.3122/jabfm.2025.250416R2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206166/",
+      "titleZh": ""
     },
     {
       "pmid": "43173087",
