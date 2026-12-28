@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-28",
   "windowDays": 30,
   "journals": [
     {
@@ -35,7 +35,7 @@
       "name": "BJGP"
     }
   ],
-  "count": 52,
+  "count": 41,
   "articles": [
     {
       "pmid": "43112881",
@@ -80,6 +80,266 @@
       "doi": "10.1016/S0140-6736(26)01499-6",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43112881/",
       "titleZh": "非耗竭性抗 OX40 配體抗體 amlitelimab 作為單一療法治療中重度異位性皮膚炎的療效與安全性：COAST-1 和 COAST-2 隨機化第 3 期試驗的結果"
+    },
+    {
+      "pmid": "43071397",
+      "title": "Hypertrophic Cardiomyopathy: A Review",
+      "journal": "JAMA",
+      "category": "四大綜合",
+      "date": "2026 Dec 22",
+      "sortDate": "2026-12-22",
+      "authors": "Ommen SR",
+      "abstract": [
+        {
+          "label": "IMPORTANCE",
+          "text": "Hypertrophic cardiomyopathy is defined as left ventricular hypertrophy of greater than 15 mm in any part of the left ventricular wall in the absence of valvular disease, uncontrolled hypertension, or other chronic conditions causing severe left ventricular hypertrophy such as uncontrolled hypertension or cardiac amyloidosis. Most people with hypertrophic cardiomyopathy have a normal lifespan; however, hypertrophic cardiomyopathy is associated with a 0.8% annual incidence of sudden cardiac death.",
+          "labelZh": "重要性",
+          "textZh": "肥厚性心肌病定義為在沒有瓣膜疾病、未受控制的高血壓或其他導致嚴重左心室肥大的慢性疾病（如未受控制的高血壓或心臟澱粉樣變性）的情況下，左心室壁的任何部位出現超過 15 毫米的左心室肥大。大多數肥厚性心肌病患者的壽命正常；然而，肥厚性心肌病與每年 0.8% 的猝死發生率有關。"
+        },
+        {
+          "label": "OBSERVATIONS",
+          "text": "Hypertrophic cardiomyopathy affects an estimated 0.2% of people worldwide (including more than 600 000 people in the US) and is typically diagnosed with echocardiography. Approximately 35% to 40% of patients report effort-related dyspnea, chest pain or pressure, or lightheadedness. Approximately 30% to 40% of people with hypertrophic cardiomyopathy have a pathogenic gene variant that encodes for cardiac sarcomere proteins (predominantly myosin binding protein C, myosin heavy chain, and troponin). Other patients with hypertrophic cardiomyopathy may have a polygenic predisposition and/or nongenetic risk factors. The sarcomeric gene variants cause hypercontractility and delayed relaxation of the cardiac sarcomere, which characterizes the underlying pathophysiologic problem in people with hypertrophic cardiomyopathy. Approximately 60% to 70% of patients have obstructive hypertrophic cardiomyopathy, characterized by dynamic left ventricular outflow tract obstruction due to basal septal hypertrophy. The remainder do not have outflow tract obstruction and, therefore, have nonobstructive hypertrophic cardiomyopathy. Patients with hypertrophic cardiomyopathy should participate in regular low- to moderate-intensity physical activity (such as brisk walking, jogging) as part of a healthy lifestyle. Medical therapies such as β-blockers (eg, metoprolol, bisoprolol, nadolol) and nondihydropyridine-class calcium channel blockers (eg, verapamil or diltiazem) are first-line medical therapy for patients with symptoms due to hypertrophic cardiomyopathy. If first-line therapies do not relieve symptoms, alternative treatments include disopyramide, which improves symptoms in approximately 60% of patients, cardiac myosin inhibitors (mavacamten or aficamten), which improve symptoms in approximately 70% to 80% of patients, or procedures to thin the septal wall of the left ventricle, including percutaneous alcohol septal ablation, which improves symptoms in approximately 75% to 80% of patients, or surgical septal myectomy, which improves symptoms in approximately 90% to 95% of patients. Guidelines recommend that first-degree relatives of patients with hypertrophic cardiomyopathy undergo screening for hypertrophic cardiomyopathy with genetic testing or echocardiography.",
+          "labelZh": "OBSERVATIONS",
+          "textZh": "肥厚性心肌病影響全球約 0.2% 的人口（包括美國的 60 萬多人），通常透過心臟超音波檢查進行診斷。大約 35% 至 40% 的患者報告有與用力相關的呼吸困難、胸痛或胸悶，或頭暈。大約 30% 至 40% 的肥厚性心肌病患者具有編碼心肌肌節蛋白（主要是肌球蛋白結合蛋白 C、肌球蛋白重鏈和肌鈣蛋白）的致病性基因變異。其他肥厚性心肌病患者可能具有多基因易感性及／或非基因風險因子。肌節基因變異會導致心肌肌節過度收縮和舒張延遲，這是肥厚型心肌病患者潛在病理生理問題的特徵。大約 60% 至 70% 的患者患有阻塞性肥厚性心肌病，其特徵是因基底部室中膈肥厚而導致的動態左心室流出道阻塞。其餘患者沒有流出道阻塞，因此患有非阻塞性肥厚性心肌病。肥厚性心肌病患者應定期進行低至中等強度的身體活動（如快走、慢跑），作為健康生活方式的一部分。β 阻斷劑（例如美托洛爾、比索洛爾、納多洛爾）和非二氫吡啶類鈣離子通道阻斷劑（例如維拉帕米或地爾地平）等藥物治療是第一線藥物治療。"
+        },
+        {
+          "label": "CONCLUSIONS",
+          "text": "Hypertrophic cardiomyopathy is caused by a monogenetic pathogenic variant in approximately 30% to 40% of patients and can cause effort-related dyspnea, chest pain or pressure, or lightheadedness. Hypertrophic cardiomyopathy is associated with an incidence of sudden cardiac death of 0.8% per year. First-line therapies for symptomatic hypertrophic cardiomyopathy are β-blockers (eg, metoprolol, bisoprolol, nadolol) or nondihydropyridine calcium channel blockers (eg, verapamil, diltiazem).",
+          "labelZh": "結論",
+          "textZh": "肥厚性心肌病在大約 30% 至 40% 的患者中是由單基因致病變異所引起，並可能導致與用力相關的呼吸困難、胸痛或胸悶，或頭暈。肥厚性心肌病與每年 0.8% 的猝死發生率有關。有症狀肥厚性心肌病的治療首選是 β 阻斷劑（例如美托洛爾、比索洛爾、納多洛爾）或非二氫吡啶鈣離子通道阻斷劑（例如維拉帕米、地爾硫卓）。"
+        }
+      ],
+      "doi": "10.1001/jama.2026.21415",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43071397/",
+      "titleZh": "肥厚性心肌病：回顧"
+    },
+    {
+      "pmid": "43222715",
+      "title": "Evaluating the Effectiveness and Safety of Statin Therapy in a Young Population Aged 18 to 39 Years at High Cardiovascular Risk : A Sequential Target Trial Emulation Study",
+      "journal": "Ann Intern Med",
+      "category": "四大綜合",
+      "date": "2026 Dec 22",
+      "sortDate": "2026-12-22",
+      "authors": "Mak IL, Wong ZCT, Wang JJ, Tse ETY, Yiu KH, Wong ICK, Lam CLK, Wan EYF",
+      "abstract": [
+        {
+          "label": "BACKGROUND",
+          "text": "Evidence is limited on the effectiveness and safety of statins for primary atherosclerotic cardiovascular disease (ASCVD) prevention in young adults relative to older adult populations.",
+          "labelZh": "背景",
+          "textZh": "關於與老年人相比，他汀類藥物在年輕成人中預防原發性動脈粥樣硬化性心血管疾病 (ASCVD) 的有效性和安全性，相關證據有限。"
+        },
+        {
+          "label": "OBJECTIVE",
+          "text": "To evaluate the effects of statin therapy on all-cause mortality and ASCVD in high-risk adults aged 18 to 39 years.",
+          "labelZh": "目的",
+          "textZh": "評估他汀類藥物治療對 18 至 39 歲高風險成年人全因死亡率和動脈粥狀硬化性心血管疾病 (ASCVD) 的影響。"
+        },
+        {
+          "label": "DESIGN",
+          "text": "Sequential target trial emulation with a per protocol approach.",
+          "labelZh": "設計",
+          "textZh": "採用依循計畫的循序目標試驗模擬。"
+        },
+        {
+          "label": "SETTING",
+          "text": "Electronic medical records in Hong Kong.",
+          "labelZh": "場域",
+          "textZh": "香港的電子病歷。"
+        },
+        {
+          "label": "PARTICIPANTS",
+          "text": "Adults aged 18 to 39 years with high ASCVD risk.",
+          "labelZh": "受試者",
+          "textZh": "18 至 39 歲且具有高 ASCVD 風險的成人。"
+        },
+        {
+          "label": "INTERVENTION",
+          "text": "Sustained statin use.",
+          "labelZh": "介入",
+          "textZh": "持續使用史塔丁類藥物。"
+        },
+        {
+          "label": "MEASUREMENTS",
+          "text": "All-cause mortality, ASCVD (stroke, myocardial infarction, or heart failure), and adverse events (myopathy or liver dysfunction).",
+          "labelZh": "測量",
+          "textZh": "所有原因導致的死亡、動脈粥狀硬化性心血管疾病 (ASCVD)（中風、心肌梗塞或心臟衰竭）和不良事件（肌病或肝功能異常）。"
+        },
+        {
+          "label": "RESULTS",
+          "text": "Among 351 994 eligible person-trials, 7383 statin initiators and 344 611 noninitiators were identified. Under the per protocol approach, the 5-year absolute risk reduction for ASCVD was 0.52 percentage point (95% CI, 0.05 to 1.00 percentage point) among continuous statin users compared with continuous nonusers (risk ratio [RR], 0.74 [CI, 0.51 to 0.97]). The estimated 5-year risk difference for all-cause mortality was -0.48 percentage point (CI, -0.98 to 0.21 percentage point) (RR, 0.75 [CI, 0.49 to 1.11]). For myopathy, the estimated risk difference was 0.44 percentage point (CI, -0.13 to 1.46 percentage point) among continuous statin users compared with continuous nonusers (RR, 1.34 [CI, 0.90 to 2.14]).",
+          "labelZh": "結果",
+          "textZh": "在 351,994 名符合條件的受試者中，確定了 7,383 名開始使用史塔丁類藥物的受試者和 344,611 名未開始使用史塔丁類藥物的受試者。根據依計畫書分析法，與持續非使用者相比，持續使用史他汀類藥物的受試者在 5 年內動脈粥狀硬化性心血管疾病 (ASCVD) 的絕對風險降低了 0.52 個百分點（95% 信賴區間 [CI]：0.05 至 1.00 個百分點）（風險比 [RR]：0.74 [CI：0.51 至 0.97]）。所有原因死亡率的估計 5 年風險差異為 -0.48 個百分點（CI，-0.98 至 0.21 個百分點）（RR，0.75 [CI，0.49 至 1.11]）。關於肌病，與持續非使用者相比，持續使用他汀類藥物的患者中，估計的風險差異為 0.44 個百分點（CI：-0.13 至 1.46 個百分點）（RR：1.34 [CI：0.90 至 2.14]）。"
+        },
+        {
+          "label": "LIMITATION",
+          "text": "Potential residual confounding.",
+          "labelZh": "LIMITATION",
+          "textZh": "潛在的殘餘干擾因素。"
+        },
+        {
+          "label": "CONCLUSION",
+          "text": "Among young adults with high cardiovascular risk, sustained statin use was associated with lower estimated 5-year risk for ASCVD despite a modest increase in risk for myopathy, emphasizing the value of continuous adherence for primary ASCVD prevention.",
+          "labelZh": "結論",
+          "textZh": "在高心血管風險的年輕成人中，儘管肌病風險略有增加，但持續使用史塔丁類藥物與預計 5 年內發生動脈粥狀硬化性心血管疾病 (ASCVD) 的風險降低有關，這強調了持續依從性對於 ASCVD 一級預防的重要性。"
+        },
+        {
+          "label": "PRIMARY FUNDING SOURCE",
+          "text": "National Natural Science Foundation of China; Health Bureau of the Government of the Hong Kong Special Administrative Region.",
+          "labelZh": "PRIMARY FUNDING SOURCE",
+          "textZh": "中國國家自然科學基金會；香港特別行政區政府衛生署。"
+        }
+      ],
+      "doi": "10.7326/ANNALS-26-00190",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222715/",
+      "titleZh": "評估他汀類藥物治療在 18 至 39 歲高心血管風險年輕族群中的療效與安全性：一項循序目標試驗模擬研究"
+    },
+    {
+      "pmid": "43222713",
+      "title": "Cardiovascular Risk Prediction in Patients With Breast Cancer: Performance of the PREVENT Equations",
+      "journal": "Ann Intern Med",
+      "category": "四大綜合",
+      "date": "2026 Dec 22",
+      "sortDate": "2026-12-22",
+      "authors": "Zhu F, Hashemian M, Joo J, Pfeiffer RM, Veiga LHS, Russo RG, Ryerson AB, White LL, et al.",
+      "abstract": [
+        {
+          "label": "BACKGROUND",
+          "text": "Breast cancer survivors have elevated cardiovascular disease (CVD) risk, and prediction of this risk is understudied.",
+          "labelZh": "背景",
+          "textZh": "乳癌倖存者罹患心血管疾病 (CVD) 的風險較高，而對此風險的預測研究尚不充分。"
+        },
+        {
+          "label": "OBJECTIVE",
+          "text": "To evaluate whether the Predicting Risk of Cardiovascular Disease EVENTs (PREVENT) equations, which predict CVD risk for the general population, accurately predict CVD risk for breast cancer survivors.",
+          "labelZh": "目的",
+          "textZh": "評估用於預測一般人群心血管疾病 (CVD) 風險的「預測心血管疾病事件風險 (PREVENT)」方程式是否能準確預測乳癌倖存者的 CVD 風險。"
+        },
+        {
+          "label": "DESIGN",
+          "text": "Application of the PREVENT equations and modifications of the PREVENT equations to breast cancer survivors.",
+          "labelZh": "設計",
+          "textZh": "PREVENT 公式及其修正版在乳癌倖存者身上的應用。"
+        },
+        {
+          "label": "SETTING",
+          "text": "National Cancer Institute (NCI)-Kaiser Permanente Breast Cancer Survivors Cohort.",
+          "labelZh": "場域",
+          "textZh": "美國國家癌症研究所 (NCI)－凱撒醫療集團乳癌倖存者群組。"
+        },
+        {
+          "label": "PARTICIPANTS",
+          "text": "12 408 women with breast cancer diagnosed at age 30 to 79 years who survived at least 1 year without a second cancer or CVD.",
+          "labelZh": "受試者",
+          "textZh": "12,408 名在 30 至 79 歲時被診斷出乳癌的女性，她們存活至少 1 年，且未罹患第二種癌症或心血管疾病。"
+        },
+        {
+          "label": "MEASUREMENTS",
+          "text": "Total CVD, heart failure, coronary heart disease, and stroke.",
+          "labelZh": "測量",
+          "textZh": "總體心血管疾病、心臟衰竭、冠狀動脈心臟病和中風。"
+        },
+        {
+          "label": "RESULTS",
+          "text": "During a median follow-up of 4.3 years, 1237 women developed CVD. PREVENT underestimated risk for 1-year survivors with estimated/observed risk of 0.50 (95% CI, 0.47 to 0.54) for total CVD, 0.71 (CI, 0.65 to 0.79) for heart failure, 0.33 (CI, 0.30 to 0.36) for coronary heart disease, and 0.34 (CI, 0.31 to 0.38) for stroke. A modified PREVENT model that included recalibration and added age at breast cancer diagnosis and treatment with anthracyclines and/or trastuzumab improved calibration (estimated/observed events for total CVD, 0.96 [CI, 0.92 to 1.01]) and net benefit across a range of risk thresholds. Results for 5-year survivors were similar.",
+          "labelZh": "結果",
+          "textZh": "在中位數 4.3 年的追蹤期間，有 1,237 名女性罹患心血管疾病。PREVENT 低估了 1 年存活者的風險，其總體心血管疾病的估計／觀察風險為 0.50（95% CI，0.47 至 0.54），心臟衰竭為 0.71（CI，0.65 至 0.79），冠狀動脈心臟病為 0.33（CI，0.30 至 0.36），中風為 0.34（CI，0.31 至 0.38）。一種經過修改的 PREVENT 模型，包括重新校準，並增加了乳癌診斷時的年齡以及使用蒽環類藥物和／或曲妥珠單抗進行治療，改善了校準（總心血管疾病的估計／觀察事件為 0.96 [CI, 0.92 至 1.01]）以及在多種風險閾值下的淨效益。5 年存活者的結果也類似。"
+        },
+        {
+          "label": "LIMITATION",
+          "text": "Generalization to other patients with breast cancer is limited by Kaiser Permanente membership and restriction to 1-year survivors.",
+          "labelZh": "LIMITATION",
+          "textZh": "由於僅限於凱薩醫療集團 (Kaiser Permanente) 的會員，且僅限於存活 1 年的患者，因此對其他乳癌患者的推論具有侷限性。"
+        },
+        {
+          "label": "CONCLUSION",
+          "text": "PREVENT equations underestimated CVD risk among breast cancer survivors, particularly for younger women and those treated with anthracyclines and/or trastuzumab. Recalibration and inclusion of age and the type of cancer treatment improved prediction. These results suggest that larger studies with independent replication across more diverse populations and clinical settings could lead to modified PREVENT equations for clinical use in women with breast cancer.",
+          "labelZh": "結論",
+          "textZh": "PREVENT 公式低估了乳癌倖存者的心血管疾病風險，特別是年輕女性以及接受蒽環類藥物和／或曲妥珠單抗治療的患者。重新校準並納入年齡與癌症治療類型後，預測準確度有所提升。這些結果表明，在更多元的人群和臨床環境中進行獨立複製的大型研究，可能會產生經過修改的 PREVENT 公式，用於乳癌患者的臨床應用。"
+        },
+        {
+          "label": "PRIMARY FUNDING SOURCE",
+          "text": "National Institutes of Health.",
+          "labelZh": "PRIMARY FUNDING SOURCE",
+          "textZh": "美國國家衛生研究院。"
+        }
+      ],
+      "doi": "10.7326/ANNALS-26-00297",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222713/",
+      "titleZh": "乳癌患者的心血管風險預測：PREVENT 公式的效果"
+    },
+    {
+      "pmid": "43222711",
+      "title": "Respiratory Syncytial Virus Vaccine Effectiveness Against Respiratory Syncytial Virus-Associated Emergency Department Encounters and Hospitalizations During Two Respiratory Syncytial Virus Seasons Among Adults Aged 60 Years and Older in the United States, October 2023 to March 2025 : A Test-Negative Design Analysis",
+      "journal": "Ann Intern Med",
+      "category": "四大綜合",
+      "date": "2026 Dec 22",
+      "sortDate": "2026-12-22",
+      "authors": "Najdowski M, Link-Gelles R, Mitchell PK, Watts JA, Ong TC, Ball SW, DeSilva MB, Dascomb K, et al.",
+      "abstract": [
+        {
+          "label": "BACKGROUND",
+          "text": "Respiratory syncytial virus (RSV) vaccines are available to adults aged 60 years and older in the United States. Although clinical efficacy and real-world effectiveness have been shown in the first season after receipt, duration of protection and the effect of updated vaccine recommendations before the 2024-2025 RSV season have not yet been established.",
+          "labelZh": "背景",
+          "textZh": "呼吸道融合病毒 (RSV) 疫苗適用於美國 60 歲及以上的成年人。雖然在接種後的首個季節已證實臨床療效與現實成效，但保護期以及在 2024-2025 年呼吸道融合病毒 (RSV) 季節前更新疫苗建議的影響尚未確定。"
+        },
+        {
+          "label": "OBJECTIVE",
+          "text": "To evaluate durability of RSV vaccine effectiveness (VE) against emergency department (ED) encounters, hospitalization, and critical illness during 2 consecutive seasons and effectiveness under updated recommendations.",
+          "labelZh": "目的",
+          "textZh": "評估呼吸道融合病毒 (RSV) 疫苗在連續兩個季節中對急診室 (ED) 就診、住院和重症的有效性 (VE) 持久性，以及在更新後的建議下的有效性。"
+        },
+        {
+          "label": "DESIGN",
+          "text": "Test-negative case-control study design.",
+          "labelZh": "設計",
+          "textZh": "檢測陰性病例對照研究設計。"
+        },
+        {
+          "label": "SETTING",
+          "text": "Electronic health record data from 6 Virtual SARS-CoV-2, Influenza, and Other respiratory viruses Network sites in 8 states across 4 U.S. Department of Health and Human Services regions.",
+          "labelZh": "場域",
+          "textZh": "來自美國衛生與公眾服務部 4 個地區、8 個州、6 個虛擬 SARS-CoV-2、流感及其他呼吸道病毒網路站點的電子健康紀錄資料。"
+        },
+        {
+          "label": "PATIENTS",
+          "text": "Patients with RSV-like illness (RLI).",
+          "labelZh": "病人",
+          "textZh": "患有呼吸道融合病毒樣疾病 (RLI) 的患者。"
+        },
+        {
+          "label": "MEASUREMENTS",
+          "text": "RSV VE against RSV-associated ED visits, hospitalization, and critical illness.",
+          "labelZh": "測量",
+          "textZh": "針對與 RSV 相關的急診就診、住院和重症的 RSV VE。"
+        },
+        {
+          "label": "RESULTS",
+          "text": "Among 101 671 ED encounters and 83 760 hospitalized encounters with RLI from October 2023 to March 2024 or October 2024 to March 2025, VE was 60% (95% CI, 55% to 64%; median time since vaccination, 300 days [IQR, 84 to 415 days]) against RSV-associated ED encounters, 61% (CI, 56% to 66%; 299 days [IQR, 88 to 416 days]) against RSV-associated hospitalization, and 70% (CI, 58% to 79%; 297 days [IQR, 87 to 415 days]) against RSV-associated critical illness. Estimates of VE seemed to decline with increasing time since vaccination. Vaccine effectiveness against RSV-associated ED encounters was 38% (CI, 28% to 46%; median time since vaccination, 433 days [IQR, 401 to 470 days], maximum 596 days) and 42% (CI, 31% to 52%; median time since vaccination, 437 days [IQR, 401 to 475 days], maximum 602 days) against RSV-associated hospitalization among patients vaccinated more than 365 days prior. During the 2024-2025 season, VE was 81% (CI, 69% to 88%; median time since vaccination, 84 days [IQR, 50 to 125 days]) against RSV-associated hospitalization.",
+          "labelZh": "結果",
+          "textZh": "在 2023 年 10 月至 2024 年 3 月或 2024 年 10 月至 2025 年 3 月期間，有 101,671 例因 RLI 而就診急診的個案，以及 83,760 例因 RLI 而住院的個案。針對與 RSV 相關的急診就診，疫苗有效性 (VE) 為 60%（95% CI：55% 至 64%；接種疫苗後的中位數時間為 300 天 [IQR：84 至 415 天]）；針對與 RSV 相關的住院，VE 為 61%（CI：56% 至 66%；299 天 [IQR：88 至 416 天]）；針對與 RSV 相關的重症，VE 為 70%（CI：58% 至 79%；297 天 [IQR：87 至 415 天]）。VE 的估計值似乎隨著接種疫苗後時間的增加而下降。對於接種疫苗超過 365 天的患者，疫苗對 RSV 相關急診就診的有效性為 38%（CI：28% 至 46%；接種疫苗後的中位數時間為 433 天 [IQR：401 至 470 天]，最長為 596 天），對 RSV 相關住院的有效性為 42%（CI：31% 至 52%；接種疫苗後的中位數時間為 437 天 [IQR：401 至 475 天]，最長為 602 天）。在 2024-2025 季節，針對 RSV 相關住院的 VE 為 81%（CI：69% 至 88%；接種疫苗後的中位數時間為 84 天 [IQR：50 至 125 天]）。"
+        },
+        {
+          "label": "LIMITATIONS",
+          "text": "Misclassification based on incomplete or missing data and residual confounding are possible. Analyses of a medical care-seeking population may limit generalizability.",
+          "labelZh": "LIMITATIONS",
+          "textZh": "由於資料不完整或遺漏，以及殘餘的干擾因素，可能會導致誤分類。對尋求醫療照護族群的分析可能會限制其普遍適用性。"
+        },
+        {
+          "label": "CONCLUSION",
+          "text": "Despite observed waning effectiveness with more time since vaccination, RSV vaccination continued to provide protection against RSV-associated ED encounters, hospitalization, and critical illness across 2 RSV seasons. Continued monitoring of VE is warranted to inform considerations around optimal RSV revaccination intervals.",
+          "labelZh": "結論",
+          "textZh": "儘管觀察到隨著接種疫苗後時間的推移，疫苗的有效性逐漸減弱，但在 2 個 RSV 流行季節中，RSV 疫苗仍持續提供對 RSV 相關的急診就診、住院和重症的保護。有必要持續監測疫苗有效性 (VE)，以便為確定最佳的 RSV 再接種間隔提供參考。"
+        },
+        {
+          "label": "PRIMARY FUNDING SOURCE",
+          "text": "Centers for Disease Control and Prevention.",
+          "labelZh": "PRIMARY FUNDING SOURCE",
+          "textZh": "疾病控制和預防中心 (CDC)"
+        }
+      ],
+      "doi": "10.7326/ANNALS-26-02683",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222711/",
+      "titleZh": "2023 年 10 月至 2025 年 3 月期間，在美國 60 歲及以上成年人中，呼吸道融合病毒疫苗在兩個呼吸道融合病毒流行季節對與呼吸道融合病毒相關的急診就診和住院的有效性：一項檢測陰性設計分析"
     },
     {
       "pmid": "41275879",
@@ -503,44 +763,6 @@
       "doi": "10.1056/NEJMoa2613896",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43190641/",
       "titleZh": "用於紅血球生成性原卟啉症和 X 染色體連結原卟啉症的 Bitopertin"
-    },
-    {
-      "pmid": "43190629",
-      "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy",
-      "journal": "NEJM",
-      "category": "四大綜合",
-      "date": "2026 Dec 15",
-      "sortDate": "2026-12-15",
-      "authors": "Landgren O, Mateos MV, Perrot A, Touzeau C, Dimopoulos MA, Quach H, Zamagni E, Schjesvold F, et al.",
-      "abstract": [
-        {
-          "label": "BACKGROUND",
-          "text": "Patients with relapsed or refractory multiple myeloma after anti-CD38 therapy need effective and convenient treatment options.",
-          "labelZh": "背景",
-          "textZh": "在接受抗 CD38 治療後復發或難治的多發性骨髓瘤患者需要有效且方便的治療選擇。"
-        },
-        {
-          "label": "METHODS",
-          "text": "We conducted a phase 3 trial to evaluate elranatamab, a BCMA-CD3 bispecific antibody, in patients with relapsed or refractory multiple myeloma who had received one to four previous lines of therapy, including anti-CD38 therapy and lenalidomide. Patients were randomly assigned to receive elranatamab or the investigator's choice of combination therapy: elotuzumab-pomalidomide-dexamethasone, pomalidomide-bortezomib-dexamethasone, or carfilzomib-dexamethasone. Elranatamab dose intensity was reduced from a once-weekly dose in cycle 1 to once every 2 weeks in cycles 2 and 3 and then once every 4 weeks, regardless of disease response. The primary end point was progression-free survival, assessed by independent review. The key secondary end point was overall survival. Additional secondary end points included a complete response or better and minimal residual disease (MRD) negativity. Here, we report the results from the prespecified second interim analysis.",
-          "labelZh": "方法",
-          "textZh": "我們進行了一項第 3 期試驗，以評估 BCMA-CD3 雙特異性抗體 elranatamab 對於曾接受過一至四線治療（包括抗 CD38 治療和來那米多）的復發性或難治性多發性骨髓瘤患者的療效。患者被隨機分配接受 elranatamab 或試驗主持人選擇的合併治療：elotuzumab-pomalidomide-dexamethasone、pomalidomide-bortezomib-dexamethasone 或 carfilzomib-dexamethasone。無論疾病反應如何，elranatamab 的劑量強度從第 1 週期每週一次的劑量降低至第 2 和第 3 週期每 2 週一次，然後再降低至每 4 週一次。主要終點是無惡化存活期，由獨立審查評估。關鍵次要終點是整體存活期。其他次要終點包括完全緩解或更好以及微小殘留病灶 (MRD) 陰性。在此，我們報告預先指定的第二次期中分析結果。"
-        },
-        {
-          "label": "RESULTS",
-          "text": "Overall, 263 patients were assigned to elranatamab and 260 to combination therapy. At a median follow-up of 9.6 months, treatment with elranatamab significantly prolonged progression-free survival as compared with combination therapy (P<0.001); 12-month progression-free survival was 74.1% with elranatamab and 48.3% with combination therapy. The results appeared to favor elranatamab across most clinically relevant subgroups. Data on overall survival remain immature. A complete response or better occurred in 42.6% of patients with elranatamab and in 7.7% with combination therapy; MRD negativity was reported in 26.6% and 1.2%, respectively. Grade 3 or 4 adverse events occurred in 72.9% and 66.9%, and fatal adverse events in 2.7% and 3.6%. Among elranatamab-treated patients, cytokine release syndrome occurred in 69.8% and immune effector cell-associated neurotoxicity syndrome in 3.9%. Grade 3 or 4 infections occurred in 26.7% of patients with elranatamab and in 18.1% with combination therapy.",
-          "labelZh": "結果",
-          "textZh": "整體而言，263 名患者被分配至 elranatamab 組，260 名患者被分配至合併治療組。在中位數追蹤時間為 9.6 個月時，與合併療法相比，elranatamab 治療顯著延長了無惡化存活期 (P<0.001)；12 個月無惡化存活率在 elranatamab 組為 74.1%，在合併療法組為 48.3%。結果顯示，在大多數臨床相關的次組中，elranatamab 似乎更為有利。整體存活期的資料仍不成熟。42.6% 的 elranatamab 患者和 7.7% 的合併治療患者出現完全緩解或更好的反應；分別有 26.6% 和 1.2% 的患者報告 MRD 陰性。第 3 或 4 級不良事件分別發生在 72.9% 和 66.9% 的患者中，致命性不良事件分別發生在 2.7% 和 3.6% 的患者中。在接受 elranatamab 治療的患者中，69.8% 的患者發生細胞激素釋放症候群，3.9% 的患者發生免疫效應細胞相關神經毒性症候群。使用 elranatamab 的患者中有 26.7% 出現 3 或 4 級感染，使用合併治療的患者中有 18.1% 出現 3 或 4 級感染。"
-        },
-        {
-          "label": "CONCLUSIONS",
-          "text": "In patients with multiple myeloma previously treated with anti-CD38 therapy and lenalidomide, treatment with elranatamab led to significantly longer progression-free survival than the investigator's choice of combination therapy; however, the risk of infection associated with elranatamab warrants monitoring and proactive management. (Funded by Pfizer; MagnetisMM-32 ClinicalTrials.gov number, NCT06152575.).",
-          "labelZh": "結論",
-          "textZh": "在先前接受過抗 CD38 療法和 lenalidomide 治療的多發性骨髓瘤患者中，使用 elranatamab 治療的無惡化存活期顯著長於試驗主持人選擇的合併療法；然而，與 elranatamab 相關的感染風險需要進行監測和主動管理。（由 Pfizer 贊助；MagnetisMM-32 ClinicalTrials.gov 編號：NCT06152575）。"
-        }
-      ],
-      "doi": "10.1056/NEJMoa2613294",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43190629/",
-      "titleZh": "用於抗 CD38 治療後復發或難治性多發性骨髓瘤的 Elranatamab"
     },
     {
       "pmid": "43186245",
@@ -1061,66 +1283,66 @@
           "label": "BACKGROUND",
           "text": "More frequent, intense heat and fires present a growing public health threat. Yet, mortality risk from compound heat and fire remains poorly understood.",
           "labelZh": "背景",
-          "textZh": ""
+          "textZh": "更頻繁、更強烈的酷熱和火災對公共衛生構成日益嚴重的威脅。然而，人們對複合型高溫與火災造成的死亡風險仍缺乏深入瞭解。"
         },
         {
           "label": "OBJECTIVE",
           "text": "To evaluate short-term mortality risk for fire-polluted days and compound heat-fire days.",
           "labelZh": "目的",
-          "textZh": ""
+          "textZh": "評估火災污染日與複合型高溫火災日的短期死亡風險。"
         },
         {
           "label": "DESIGN",
           "text": "Aggregated time series.",
           "labelZh": "設計",
-          "textZh": ""
+          "textZh": "彙整時間序列。"
         },
         {
           "label": "SETTING",
           "text": "3103 counties in the contiguous United States.",
           "labelZh": "場域",
-          "textZh": ""
+          "textZh": "美國本土的 3,103 個縣。"
         },
         {
           "label": "PATIENTS",
           "text": "34 649 028 deaths occurring in the study U.S. counties (2008 to 2020).",
           "labelZh": "病人",
-          "textZh": ""
+          "textZh": "在研究涵蓋的美國各縣中，共有 34,649,028 人死亡（2008 年至 2020 年）。"
         },
         {
           "label": "MEASUREMENTS",
           "text": "Heat days were defined by daily mean temperature greater than or equal to the 80th county-specific percentile, and fire-polluted days were defined by fire particulate matter 2.5 (PM2.5) or ozone (O3) greater than or equal to the 90th national percentile. County-specific quasi-Poisson regression was done, and meta-regression was then used to pool county-specific estimates.",
           "labelZh": "測量",
-          "textZh": ""
+          "textZh": "高溫日定義為每日平均溫度大於或等於該縣第 80 個百分位數，而火災污染日定義為火災顆粒物 2.5 (PM2.5) 或臭氧 (O3) 大於或等於全國第 90 個百分位數。進行了針對特定縣市的準泊松迴歸，然後使用統合迴歸來彙整針對特定縣市的估計值。"
         },
         {
           "label": "RESULTS",
           "text": "The relative risk (RR) of short-term mortality for each fire-polluted day was 1.04 (95% CI, 1.02 to 1.06) on PM2.5 fire days and 1.03 (CI, 1.01 to 1.04) on O3 fire days based on the same-day exposure. For fire pollution plus heat, short-term mortality risk was even higher than for PM2.5 fire-only days (interaction RR, 1.11 [CI, 1.08 to 1.14]) and for O3 fire-only days (interaction RR, 1.21 [CI, 1.17 to 1.26]). The average annual death rate per 100 000 persons was 2.69 for PM2.5 fire days and 2.05 for O3 fire days, but heat-fire interactions added 1.31 and 2.10 more deaths, respectively. From 2008 to 2020, it was estimated that 8600 deaths were due annually to PM2.5 fire days and 6560 deaths to O3-related fire days. The heat-fire interaction added 4200 deaths annually to the PM2.5 heat-fire days and 6700 deaths to the O3-related heat-fire days. Analyses of circulatory and respiratory deaths showed increased mortality in association with fire days and heat-fire interactions.",
           "labelZh": "結果",
-          "textZh": ""
+          "textZh": "根據當日暴露情況，每個火災污染日的短期死亡率相對風險 (RR) 在 PM2.5 火災日為 1.04（95% CI，1.02 至 1.06），在 O3 火災日為 1.03（CI，1.01 至 1.04）。對於火災污染加高溫的情況，短期死亡風險甚至高於僅有 PM2.5 火災的日子（交互作用 RR，1.11 [CI，1.08 至 1.14]）和僅有 O3 火災的日子（交互作用 RR，1.21 [CI，1.17 至 1.26]）。PM2.5 火災日的每 100,000 人平均年死亡率為 2.69，O3 火災日的平均年死亡率為 2.05，但高溫與火災的交互作用分別增加了 1.31 和 2.10 例死亡。據估計，從 2008 年至 2020 年，每年有 8600 人死於 PM2.5 火災日，6560 人死於臭氧相關火災日。高溫與火災的交互作用每年使 PM2.5 高溫與火災日死亡人數增加 4200 人，使臭氧相關的高溫與火災日死亡人數增加 6700 人。對循環系統和呼吸系統死亡的分析顯示，與火災日及高溫與火災的交互作用相關的死亡率有所增加。"
         },
         {
           "label": "LIMITATION",
           "text": "Population-level analyses cannot directly inform individual-level decision making.",
           "labelZh": "LIMITATION",
-          "textZh": ""
+          "textZh": "人口層級的分析無法直接為個人層級的決策提供資訊。"
         },
         {
           "label": "CONCLUSION",
           "text": "Heat and fire air pollution have synergistic effects on short-term mortality risk. Integrated multihazard public health strategies are needed to address compound climate exposures.",
           "labelZh": "結論",
-          "textZh": ""
+          "textZh": "高溫與火災造成的空氣污染對短期死亡風險具有加乘效應。需要採取綜合性的多重危害公共衛生策略，以應對複合型氣候暴露。"
         },
         {
           "label": "PRIMARY FUNDING SOURCE",
           "text": "None.",
           "labelZh": "PRIMARY FUNDING SOURCE",
-          "textZh": ""
+          "textZh": "無。"
         }
       ],
       "doi": "10.7326/ANNALS-26-02412",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43148163/",
-      "titleZh": ""
+      "titleZh": "美國本土地區複合型高溫與火災導致的空氣污染所帶來的死亡風險"
     },
     {
       "pmid": "43148161",
@@ -1135,159 +1357,66 @@
           "label": "BACKGROUND",
           "text": "To what extent systematic review updates add studies or improve certainty remains unclear.",
           "labelZh": "背景",
-          "textZh": ""
+          "textZh": "系統性文獻回顧更新在多大程度上增加了研究數量或提高了證據確定性仍不清楚。"
         },
         {
           "label": "OBJECTIVE",
           "text": "To quantify changes in amount and certainty of evidence across Cochrane review updates.",
           "labelZh": "目的",
-          "textZh": ""
+          "textZh": "量化考科藍回顧更新中證據數量與確定性的變化。"
         },
         {
           "label": "DESIGN",
           "text": "Meta-epidemiologic study.",
           "labelZh": "設計",
-          "textZh": ""
+          "textZh": "統合流行病學研究。"
         },
         {
           "label": "SETTING",
           "text": "Cochrane Database of Systematic Reviews. Intervention reviews with updated summary-of-findings (SoF) tables.",
           "labelZh": "場域",
-          "textZh": ""
+          "textZh": "Cochrane 系統性文獻回顧資料庫。附有更新版結果摘要 (SoF) 表格的介入措施文獻回顧。"
         },
         {
           "label": "PATIENTS",
           "text": "No patients or members of the public were involved in this research.",
           "labelZh": "病人",
-          "textZh": ""
+          "textZh": "本研究未涉及任何患者或公眾人士。"
         },
         {
           "label": "MEASUREMENTS",
           "text": "Data were extracted using web scraping and large language models (LLMs) with human verification of samples. For eligible PICOs (population, intervention, comparison, outcome), the number of included studies and GRADE (Grading of Recommendations Assessment, Development and Evaluation) certainty across consecutive review versions was compared.",
           "labelZh": "測量",
-          "textZh": ""
+          "textZh": "資料是透過網路爬蟲與大型語言模型 (LLM) 擷取，並由人工對樣本進行驗證。針對符合條件的 PICO（族群、介入、比較、結果），比較了連續多個文獻回顧版本中納入的研究數量，以及 GRADE（建議評估、制定與評估分級）的確定性。"
         },
         {
           "label": "RESULTS",
           "text": "Among 946 included reviews with 1144 updates, we identified 8380 updated PICOs with a median of 2 included studies (Q1 to Q3, 1 to 4). The median time between versions was 3.9 years (Q1 to Q3, 2.6 to 5.7 years). Overall, 60% (n = 682) of updated reviews had at least 1 PICO gaining studies. Among the 5194 PICOs assessed in these 682 reviews, 49% (n = 2546) gained new studies. Initially, 25% of PICOs had moderate and 8% high certainty. After updating, certainty of evidence remained unchanged for 74% of PICOs, improved for 12%, and decreased for 14%. At the review level, 39% had no certainty changes for any updated PICO, 39% had at least 1 upgrade, and 22% had downgrades without upgrade. We found no clear time threshold for updating.",
           "labelZh": "結果",
-          "textZh": ""
+          "textZh": "在 946 篇納入的文獻回顧中，共有 1144 次更新，我們識別出 8380 個更新的 PICO，其中納入的研究數中位數為 2 篇（Q1 至 Q3，1 至 4 篇）。版本之間的中位數間隔時間為 3.9 年（第一四分位數至第三四分位數，2.6 至 5.7 年）。整體而言，60%（n = 682）的更新版文獻回顧至少有 1 項 PICO 獲得研究。在這 682 篇文獻回顧中評估的 5194 個 PICO 中，49% (n = 2546) 獲得了新的研究。最初，25% 的 PICO 具有中等確定性，8% 具有高確定性。更新後，74% 的 PICO 證據確定性維持不變，12% 的 PICO 證據確定性有所提升，14% 的 PICO 證據確定性有所下降。在文獻回顧層級，39% 的文獻回顧在任何更新的 PICO 中都沒有證據確定性變化，39% 的文獻回顧至少有 1 次升級，22% 的文獻回顧有降級但沒有升級。我們並未發現明確的更新時間門檻。"
         },
         {
           "label": "LIMITATIONS",
           "text": "Findings may not generalize to older reviews without SoF tables. Certainty changes may reflect evolving assessment practices; data were extracted using LLM with human verification of samples.",
           "labelZh": "LIMITATIONS",
-          "textZh": ""
+          "textZh": "研究結果可能無法推廣至沒有 SoF 表格的舊版文獻回顧。確定性變更可能反映出評估做法的演變；資料是使用 LLM 擷取，並由人工對樣本進行驗證。"
         },
         {
           "label": "CONCLUSION",
           "text": "Updates often added studies, but gains were uneven across PICOs and did not necessarily increase certainty. Unchanged or lower certainty does not necessarily imply that an update added no useful information. Our findings do not establish an optimal updating interval.",
           "labelZh": "結論",
-          "textZh": ""
+          "textZh": "更新通常會增加研究數量，但不同 PICO 之間的獲益並不均衡，且不一定能提高證據的確定性。證據確定性不變或降低並不一定意味著更新沒有增加有用的資訊。我們的研究結果並未確立最佳的更新間隔。"
         },
         {
           "label": "PRIMARY FUNDING SOURCE",
           "text": "None.",
           "labelZh": "PRIMARY FUNDING SOURCE",
-          "textZh": ""
+          "textZh": "無。"
         }
       ],
       "doi": "10.7326/ANNALS-26-01602",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43148161/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43112597",
-      "title": "Clinical Performance of Mobile Applications for Detecting Skin Cancer : A Cross-Sectional Study",
-      "journal": "Ann Intern Med",
-      "category": "四大綜合",
-      "date": "2026 Dec 01",
-      "sortDate": "2026-12-01",
-      "authors": "Zhang E, Ahmed A, Marzouk S, Mills DE, Siddiqi MU, Fathizadeh S, Revels K, Goff GK, et al.",
-      "abstract": [
-        {
-          "label": "BACKGROUND",
-          "text": "Mobile applications using artificial intelligence to assess skin lesions are increasingly accessible to the public, yet their performance as skin cancer screening tools remains uncertain.",
-          "labelZh": "背景",
-          "textZh": ""
-        },
-        {
-          "label": "OBJECTIVE",
-          "text": "To evaluate mobile applications for identifying premalignant and malignant skin lesions, specifically melanoma, basal cell carcinoma, and squamous cell carcinoma.",
-          "labelZh": "目的",
-          "textZh": ""
-        },
-        {
-          "label": "DESIGN",
-          "text": "Cross-sectional diagnostic test accuracy study.",
-          "labelZh": "設計",
-          "textZh": ""
-        },
-        {
-          "label": "SETTING",
-          "text": "Dermatology clinics at Northwestern University and Memorial Sloan Kettering Cancer Center. Applications were identified from the Google Play Store and Apple App Store in November 2024.",
-          "labelZh": "場域",
-          "textZh": ""
-        },
-        {
-          "label": "PARTICIPANTS",
-          "text": "193 patients, each with 1 histopathologically confirmed skin lesion.",
-          "labelZh": "受試者",
-          "textZh": ""
-        },
-        {
-          "label": "MEASUREMENTS",
-          "text": "Ten applications available as of April 2026 were evaluated using 2 clinical images per patient, each inputted independently by 2 operators. Primary outcomes were patient-level sensitivity and specificity for premalignant and malignant versus benign lesions and melanoma versus nonmelanoma. A patient was positive if at least 1 of 4 assessments was positive.",
-          "labelZh": "測量",
-          "textZh": ""
-        },
-        {
-          "label": "RESULTS",
-          "text": "For premalignant and malignant lesions, sensitivity ranged from 42.2% to 96.4% and specificity ranged from 0.0% to 80.0%. Two of 10 applications achieved sensitivity of 90% or greater, 1 achieved specificity of 80% or greater, and none achieved both. For melanoma, sensitivity ranged from 0% to 100%. Two applications achieved 100% sensitivity but only 13.9% and 14.5% specificity; none achieved both thresholds.",
-          "labelZh": "結果",
-          "textZh": ""
-        },
-        {
-          "label": "LIMITATIONS",
-          "text": "Images were clinically acquired, and some applications evaluated photographs of printed clinical images. Darker skin types were underrepresented. Applications were identified in November 2024, and this study does not account for newer applications or updates.",
-          "labelZh": "LIMITATIONS",
-          "textZh": ""
-        },
-        {
-          "label": "CONCLUSION",
-          "text": "Artificial intelligence-based skin cancer applications available as of April 2026 did not demonstrate sensitivity and specificity adequate for reliable screening or triage. Negative application results may not rule out concerning lesions.",
-          "labelZh": "結論",
-          "textZh": ""
-        },
-        {
-          "label": "PRIMARY FUNDING SOURCE",
-          "text": "National Cancer Institute.",
-          "labelZh": "PRIMARY FUNDING SOURCE",
-          "textZh": ""
-        }
-      ],
-      "doi": "10.7326/ANNALS-25-05128",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43112597/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43148158",
-      "title": "How Would You Treat This Patient With Chronic Constipation? Grand Rounds Discussion From Beth Israel Deaconess Medical Center",
-      "journal": "Ann Intern Med",
-      "category": "四大綜合",
-      "date": "2026 Dec",
-      "sortDate": "2026-12-00",
-      "authors": "Burns RB, Lubinski BL, Pasricha TS, Skorupa T",
-      "abstract": [
-        {
-          "text": "Constipation is defined by difficult or infrequent passage of stool, hardness of stool, or a feeling of incomplete evacuation that may occur in isolation or due to another underlying disorder. Chronic idiopathic constipation (CIC) is a common disorder occurring in approximately 26% of men and 34% of women older than 65 years. In 2023, the American Gastroenterological Association and the American College of Gastroenterology issued a joint evidence-based clinical practice guideline on the pharmacologic management of CIC in adults. Nonpharmacologic therapies include dietary (increased fluid and fiber intake) and behavioral (increased exercise) changes. Pharmacologic options include over-the-counter (OTC) and prescription medications, such as polyethylene glycol, secretagogues, and prokinetic agents. In these rounds, 2 experts (a geriatrician and a gastroenterologist) discuss what they would recommend for our patient, Mr. J, an 81-year-old man with constipation. In addition, they answer the following questions: What lifestyle changes, supplements, and OTC medications do you recommend for an older adult with CIC, and how effective are these methods? For an older adult with CIC in whom first-line interventions fail, what classes of prescription medications are available, what factors affect medication selection, and how well do these medications work? For an older adult with CIC who is not responding to lifestyle changes and medications, when should further testing and/or referral to a gastroenterologist be considered?",
-          "labelZh": null,
-          "textZh": ""
-        }
-      ],
-      "doi": "10.7326/ANNALS-26-03158",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43148158/",
-      "titleZh": ""
+      "titleZh": "更新後，Cochrane 系統性文獻回顧中介入措施證據數量與確定性的演變：一項大規模的統合流行病學研究"
     },
     {
       "pmid": "43206167",
@@ -1302,30 +1431,30 @@
           "label": "INTRODUCTION",
           "text": "Efforts to improve primary care payment require understanding the scope of activities needed to deliver high-quality primary care. We quantified clinician time spent on a range of primary care activities and how this differed by clinician and practice characteristics.",
           "labelZh": "INTRODUCTION",
-          "textZh": ""
+          "textZh": "要改善初級照護的支付方式，就必須瞭解提供高品質初級照護所需的活動範圍。我們量化了臨床醫師花費在多項初級照護活動上的時間，以及這些時間如何因臨床醫師和執業特徵而異。"
         },
         {
           "label": "METHODS",
           "text": "We conducted a nationally administered survey of primary care clinicians (January 10-18, 2025) on self-reported minutes per day spent on nonvisit activities (ie, historically unreimbursed activities outside of face-to-face patient visits) at patient and practice levels. We compared nonvisit time by patient and practice characteristics using multivariable linear models. We examined additional time needed to address common topics that arise during a typical follow-up visit for an adult with a well-controlled chronic condition.",
           "labelZh": "方法",
-          "textZh": ""
+          "textZh": "我們在全國範圍內對基層醫療臨床醫師進行了一項調查（2025 年 1 月 10 日至 18 日），瞭解他們在患者和診所層面自述每天花在非看診活動（即過去不予報銷的、非面對面看診的活動）上的時間（以分鐘計）。我們使用多變量線性模型，依據患者與執業特徵比較非看診時間。我們探討了在對一位慢性病控制良好的成年患者進行常規回診時，處理常見問題所需的額外時間。"
         },
         {
           "label": "RESULTS",
           "text": "The survey response rate was 64.1% (417/651). The 401 clinicians in the final sample spent mean (SD) 159.8 (100.1) minutes per day on nonvisit activities, including 124.3 (73.3) minutes on patient-level activities (eg, answering patient messages/questions) and 35.5 (42.5) minutes on practice-level activities (eg, team development). Female clinicians, Hispanic clinicians, and those participating in accountable care organizations reported more nonvisit time than their respective counterparts. Clinicians needed between 6.1 (4.4) and 14.5 (8.1) additional minutes beyond the 25 minutes allotted for a follow-up visit to address any 1 of 12 common topics.",
           "labelZh": "結果",
-          "textZh": ""
+          "textZh": "問卷調查的回覆率為 64.1% (417/651)。最終樣本中的 401 名臨床醫師每天平均 (標準差) 花費 159.8 (100.1) 分鐘從事非看診活動，其中包括 124.3 (73.3) 分鐘從事患者層級的活動（例如回覆患者的訊息／問題）和 35.5 (42.5) 分鐘從事診所層級的活動（例如團隊發展）。女性臨床醫師、西班牙裔臨床醫師以及參與責任醫療組織的臨床醫師回報的非看診時間比各自的對照組多。除了為後續回診預留的 25 分鐘外，臨床醫師還需要額外 6.1 (4.4) 至 14.5 (8.1) 分鐘的時間來處理 12 個常見主題中的任何一個。"
         },
         {
           "label": "CONCLUSIONS",
           "text": "In this survey, primary care clinicians reported nearly 3 hours daily on historically unreimbursed nonvisit work, of which nearly one-quarter was at the practice-level, and up to 15 additional minutes per added topic during office visits. These estimates can inform efforts to better support these activities through payment reforms.",
           "labelZh": "結論",
-          "textZh": ""
+          "textZh": "在本次調查中，基層醫療臨床醫師回報每天有近 3 小時用於過去未獲得給付的非看診工作，其中近四分之一是在診所層級進行，且在診間看診期間，每增加一個議題最多會額外花費 15 分鐘。這些估計值可以為透過支付改革來更好地支持這些活動的工作提供參考。"
         }
       ],
       "doi": "10.3122/jabfm.2026.260024R1",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43206167/",
-      "titleZh": ""
+      "titleZh": "針對過去未獲得費用補償的診療與非診療工作所花費時間的調查（以基層醫療為對象）"
     },
     {
       "pmid": "43206166",
@@ -1339,12 +1468,12 @@
         {
           "text": "The Community-based Assessment of Skin Care, Allergies and Eczema (CASCADE) Study was a randomized, multisite, single-blind pragmatic trial designed to test whether daily application of an emollient from birth through 24 months of age could prevent or delay onset of atopic dermatitis. Four practice-based research networks (PBRNs) provided effective solutions to conduct recruitment and study implementation in complex primary care settings, including during the COVID-19 pandemic. CASCADE used a decentralized, data-coordinating center and clinical coordinating center (CCC) supporting PBRNs. PBRNs recruited primary care or pediatric clinics in Oregon (10 clinics), Colorado (5 clinics), North Carolina (5 clinics), and Wisconsin (5 clinics). The goal was to recruit 50 parent-child dyads per clinic. Participants completed screening and enrollment procedures online. PBRNs delivered monthly practice facilitation to clinics to support patient identification and recruitment. A total of 1873 participants initiated screening from July 2018 to February 2021, and 1260 participants were enrolled (67% randomization rate). Recruitment challenges included competing clinic demands, clinic staff turnover/shortages, changes in electronic health record systems, and unreliable internet access. Participant follow-up achieved retention rates of 89% in year 1 and 88% in year 2. Recruited dyads met population demographic targets. Limiting involvement of primary care clinics to identify patients and allowing patients to self-enroll minimized the impact on clinic workflows. The PBRN and CCC infrastructure encouraged enrollment reaching diverse populations. Working with clinics to identify barriers to recruitment and tailoring solutions were instrumental for successful enrollment.",
           "labelZh": null,
-          "textZh": ""
+          "textZh": "「以社區為基礎的皮膚護理、過敏和濕疹評估」(CASCADE) 研究是一項隨機、多中心、單盲的實用性試驗，旨在測試從出生到 24 個月大期間每日使用潤膚劑是否能夠預防或延遲異位性皮膚炎的發作。四個實踐導向研究網絡 (PBRN) 為在複雜的基層醫療環境中（包括在 COVID-19 大流行期間）進行招募和研究實施提供了有效的解決方案。CASCADE 採用分散式資料協調中心和臨床協調中心 (CCC) 來支援 PBRN。PBRN 在奧勒岡州（10 家診所）、科羅拉多州（5 家診所）、北卡羅萊納州（5 家診所）和威斯康辛州（5 家診所）招募了初級保健或兒科診所。目標是每家診所招募 50 對親子。參與者在線上完成篩選和入組程序。PBRN 每月為診所提供實務輔導，以協助患者的識別與招募。從 2018 年 7 月至 2021 年 2 月，共有 1873 名參與者開始篩選，其中 1260 名參與者被納入研究（隨機分配率為 67%）。招募挑戰包括診所需求競爭、診所人員流動率／短缺、電子健康紀錄系統的變更以及不穩定的網路連線。參與者追蹤的留存率在第 1 年達到 89%，在第 2 年達到 88%。招募的配對組符合人口統計目標。限制基層醫療診所參與識別患者，以及"
         }
       ],
       "doi": "10.3122/jabfm.2025.250416R2",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43206166/",
-      "titleZh": ""
+      "titleZh": "支援分散式隨機試驗的實踐導向研究網絡招募策略"
     },
     {
       "pmid": "43173087",
@@ -1358,12 +1487,12 @@
         {
           "text": "Primary care is the front door to sexually transmitted infection (STI) screening in the United States, yet the prevailing approach, a urine specimen and a question about symptoms, was developed for the urethra rather than for the patient. Two decades of data from men who have sex with men (MSM) show that urethral-only testing misses most extragenital gonorrhea and chlamydia infections, most of which cause no symptoms and would otherwise go untreated. These organisms can infect any exposed mucosal site, so exposure, not identity, should determine which sites are tested. We argue that primary care should make exposure-guided extragenital screening-pharyngeal and rectal nucleic acid amplification testing, offered after a competent, routine sexual history-a standard element of preventive care. The evidence is strongest for detecting infections that urogenital testing alone would miss. Estimates of the proportion of extragenital infections missed come largely from MSM and STI clinic populations and may differ in primary care. Outcome trials evaluating whether extragenital screening reduces complications or transmission remain scarce. Guidance already reflects the efficacy of this testing method for men who have sex with men, and, through shared decision making, for women and transgender and gender-diverse patients, but it is not currently recommended for heterosexual cisgender men; for this reason, we propose rectal testing and pharyngeal gonorrhea testing after reported exposure. The US Food and Drug Administration has cleared assays for clinician-collected pharyngeal and rectal specimens since 2019, although self-collection remains assay- and laboratory-dependent. Where testing is available, the rate-limiting step is not technology but the sexual history, and clinicians should swab the sites it identifies.",
           "labelZh": null,
-          "textZh": ""
+          "textZh": "在美國，初級照護是性傳播感染 (STI) 篩檢的第一道關卡，但目前普遍採用的方法（採集尿液檢體並詢問症狀）是針對尿道而非患者而制定的。來自男男性行為者（MSM）長達二十年的資料顯示，僅進行尿道檢測會錯過大多數的生殖器以外部位的淋病和衣原體感染，其中大多數感染不會引起症狀，否則將不會得到治療。這些微生物可以感染任何暴露的黏膜部位，因此應以暴露情況而非性別來決定檢測哪些部位。我們認為，基層醫療應將暴露導向的生殖器以外部位篩檢（咽喉和直腸核酸擴增檢測）作為預防保健的標準項目，該檢測應在進行專業、例行的性史詢問後提供。在檢測單純泌尿生殖系統檢測可能漏診的感染方面，證據最為有力。對未檢出的生殖器外感染比例的估算主要來自男男性行為者 (MSM) 和性傳播感染 (STI) 診所的族群，在初級保健中可能有所不同。評估生殖器外篩檢是否能減少併發症或傳播的結果試驗仍然很少。指南已反映出此檢測方法對男男性行為者以及透過共同決策對女性、跨性別者和性別多元患者的有效性，但目前不建議對異性戀順性別男性採用此方法；因此，我們建議在報告"
         }
       ],
       "doi": "10.3122/jabfm.2026.260237R1",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43173087/",
-      "titleZh": ""
+      "titleZh": "在基層醫療中進行暴露導向的非生殖器部位披衣菌與淋病篩檢的理由"
     },
     {
       "pmid": "43132618",
@@ -1378,30 +1507,30 @@
           "label": "OBJECTIVE",
           "text": "Emerging evidence suggests that inequities in healthcare access can occur during appointment scheduling. This study examined whether patient race, gender, and self-advocacy styles shape appointment access in primary care, and whether requesting an earlier appointment affects scheduling outcomes.",
           "labelZh": "目的",
-          "textZh": ""
+          "textZh": "新證據顯示，在預約掛號的過程中，可能會出現醫療照護資源分配不均的情況。本研究探討了患者的種族、性別和自我主張風格是否會影響初級保健的預約機會，以及要求提前預約是否會影響預約結果。"
         },
         {
           "label": "METHODS",
           "text": "In a telephone-based audit study, 24 trained research assistants used pseudonymous names signaling race and gender to pose as new patients calling primary care clinics in major metropolitan areas of Texas. Callers followed a standardized script to request an initial appointment and, after receiving an offer, were instructed to ask whether an earlier appointment was available using different self-advocacy styles. Of 5760 call attempts, 798 calls met the inclusion criteria and were analyzed. Each call was coded for the appointment offers, wait times, and whether requests for an earlier appointment were accommodated.",
           "labelZh": "方法",
-          "textZh": ""
+          "textZh": "在一項以電話為基礎的稽核研究中，24 名經過訓練的研究助理使用能顯示種族和性別的化名，假扮成新患者，致電德州主要都會區的初級保健診所。來電者依循標準化腳本預約初診，在收到預約時間後，被指示以不同的自我主張風格詢問是否能提前預約。在 5760 次致電嘗試中，有 798 通電話符合納入標準並接受分析。每通電話都針對預約安排、等待時間以及是否滿足提前預約的請求進行編碼。"
         },
         {
           "label": "RESULTS",
           "text": "Scheduling outcomes did not differ significantly by race, gender, or advocacy styles. However, when requests for earlier appointments were accommodated, callers received substantially shorter wait times, regardless of demographic characteristics.",
           "labelZh": "結果",
-          "textZh": ""
+          "textZh": "預約結果在種族、性別或倡議風格方面並無顯著差異。然而，當提前預約的請求獲得滿足時，無論人口統計特徵如何，來電者的等待時間都大大縮短。"
         },
         {
           "label": "CONCLUSIONS",
           "text": "Although we find no evidence of differential treatment based on perceived race, gender, or self-advocacy styles at the scheduling stage, requesting an earlier appointment was associated with meaningful reductions in wait time. These findings suggest that encouraging asking at the scheduling stage may help reduce disparities in timely access to primary care.",
           "labelZh": "結論",
-          "textZh": ""
+          "textZh": "雖然我們沒有發現任何證據顯示在預約階段存在基於種族、性別或自我主張風格的差別待遇，但申請提前預約與等待時間的顯著縮短有關。這些發現表明，鼓勵在預約階段提出要求可能有助於減少及時獲得初級保健方面的差異。"
         }
       ],
       "doi": "10.3122/jabfm.2025.250377R1",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132618/",
-      "titleZh": ""
+      "titleZh": "按患者種族、性別和自我倡導風格劃分的初級保健預約就診機會"
     },
     {
       "pmid": "43132617",
@@ -1415,12 +1544,12 @@
         {
           "text": "In 2024, the Centers for Medicare & Medicaid Services began a national test of the Guiding an Improved Dementia Experience (GUIDE) Model, leveraging decades of research to implement evidence-based comprehensive dementia care. Comprehensive dementia care aligns well with principles of generalist care that support high-value aspects of primary care. However, this important step forward in implementing comprehensive dementia-care models does not specifically address implementation barriers in primary care settings (eg, lack of time, care-team infrastructure). To address primary care implementation barriers, we propose a research agenda that leverages a generalist approach to dementia care while advancing implementation strategies that can increase primary care buy-in, clinician self-efficacy, and care-team capacity.",
           "labelZh": null,
-          "textZh": ""
+          "textZh": "2024 年，聯邦醫療保險與醫療補助服務中心 (Centers for Medicare & Medicaid Services) 開始對「改善失智症照護體驗指南」(Guiding an Improved Dementia Experience, GUIDE) 模型進行全國性測試，運用數十年的研究成果來實施以證據為基礎的全面性失智症照護。全方位失智症照護與全科照護的原則十分契合，這些原則支持初級照護的高價值層面。然而，在實施全面失智症照護模式方面邁出的這重要一步，並未具體解決基層醫療環境中的實施障礙（例如，時間不足、照護團隊基礎設施）。為了克服初級照護的實施障礙，我們提出了一項研究計畫，該計畫運用全科醫學方法來進行失智症照護，同時推動能夠提高初級照護接受度、臨床醫師自我效能和照護團隊能力的實施策略。"
         }
       ],
       "doi": "10.3122/jabfm.2025.250334R1",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132617/",
-      "titleZh": ""
+      "titleZh": "實施全方位失智症照護的初級照護研究議程"
     },
     {
       "pmid": "43132616",
@@ -1434,12 +1563,12 @@
         {
           "text": "Although a wealth of literature on communication between clinicians and patients exists, I believe some things are missing in the mix of co-creating relational agency with patients. I contend one missing element is the distinct interpersonal abilities family physicians use to effect change in patients-what I call signature therapeutic presence (STP). In this article, I (1) set the stage for introducing STP, (2) define it as an actionable concept (explaining the meaning of its three distinctive elements), (3) describe its importance in the everyday practice of family medicine, (4) offer a clinician case study (in which I describe the development of and core values that inform my personal STP), and (5) list several habits of thought and behavior that have helped me cultivate my distinctive relational approach to patients. I encourage family physicians to consider applying these routines not as a regimented strategy for changing how to think, believe, feel, or act, but as inspiration to explore the unique mutual benefits STP can offer both them and their patients.",
           "labelZh": null,
-          "textZh": ""
+          "textZh": "雖然有大量關於臨床醫師與患者之間溝通的文獻，但我認為在與患者共同建立關係主體性的過程中，仍有一些要素有所欠缺。我認為，其中一個缺少的要素是家庭醫師用來促使患者改變的獨特人際能力——我稱之為「獨特治療性陪伴」(STP)。在本文中，我將 (1) 為介紹 STP 奠定基礎，(2) 將其定義為一個可付諸實踐的概念（解釋其三個獨特元素的含義），(3) 闡述其在家庭醫學日常實踐中的重要性，(4) 提供一個臨床醫師案例研究（其中我描述了我個人 STP 的發展過程和核心價值觀），以及 (5) 列舉幾個幫助我培養對患者獨特關係取向的思維和行為習慣。我鼓勵家庭醫師考慮採用這些常規做法，不是作為一種改變思考、信念、感受或行為方式的僵化策略，而是作為一種靈感，以探索 STP 能為他們和患者帶來的獨特互惠。"
         }
       ],
       "doi": "10.3122/jabfm.2025.250404R1",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132616/",
-      "titleZh": ""
+      "titleZh": "強化家庭醫學中的關係實踐：發展個人獨特的治療性陪伴"
     },
     {
       "pmid": "43132615",
@@ -1454,54 +1583,54 @@
           "label": "IMPORTANCE",
           "text": "With a growing physician shortage and significant healthcare disparities in urban underserved communities, this research highlights the importance of a mission-driven medical education program's impact on gradates' intentions to practice in underserved areas.",
           "labelZh": "重要性",
-          "textZh": ""
+          "textZh": "隨著醫師短缺現象日益嚴重，以及都市醫療資源不足社區的醫療服務存在顯著差異，本研究強調了以使命為導向的醫學教育計畫對畢業生在醫療資源不足地區執業意願的影響至關重要。"
         },
         {
           "label": "OBJECTIVE",
           "text": "As the UCLA/Drew Medical Education Program (MEP) phases out, this study evaluates the program's impact on graduates' intentions to practice in underserved communities.",
           "labelZh": "目的",
-          "textZh": ""
+          "textZh": "隨著加州大學洛杉磯分校／杜魯醫學教育計畫 (MEP) 逐漸結束，本研究評估該計畫對畢業生在醫療資源不足的社區執業意願的影響。"
         },
         {
           "label": "DESIGN",
           "text": "A pooled cross-sectional analysis of secondary data from 2010-2023 was conducted using AAMC data for program improvement. The data sources included AAMC biographical files, the Matriculating Student Questionnaire (MSQ), and the Graduation Questionnaire (GQ). The MSQ and GQ were administered at the beginning and end of medical school, respectively.",
           "labelZh": "設計",
-          "textZh": ""
+          "textZh": "使用 AAMC 資料對 2010 年至 2023 年的次級資料進行了匯總橫斷面分析，以期改善計畫。資料來源包括 AAMC 履歷檔案、新生問卷 (MSQ) 和畢業問卷 (GQ)。MSQ 和 GQ 分別在醫學院的入學時和畢業時進行。"
         },
         {
           "label": "PARTICIPANTS",
           "text": "The dataset includes 2035 medical students from UCLA DGSOM (1773 students) and UCLA/Drew MEP (262 students) from 2010-2023 who completed the GQ.",
           "labelZh": "受試者",
-          "textZh": ""
+          "textZh": "該資料集包括 2010 年至 2023 年期間來自加州大學洛杉磯分校醫學院 (UCLA DGSOM) 的 2,035 名醫學生 (1,773 名學生) 和加州大學洛杉磯分校／德魯醫學教育計畫 (UCLA/Drew MEP) 的 262 名學生，他們都完成了 GQ。"
         },
         {
           "label": "EXPOSURE",
           "text": "The primary exposure was enrollment in the UCLA/Drew MEP compared to UCLA.",
           "labelZh": "EXPOSURE",
-          "textZh": ""
+          "textZh": "主要接觸是參與 UCLA/Drew MEP，並與 UCLA 進行比較。"
         },
         {
           "label": "MAIN OUTCOMES AND MEASURES",
           "text": "The main outcome was students' responses to the question, \"Do you plan to work primarily in an underserved area?\" on the GQ, categorized as \"yes,\" \"no,\" or \"undecided.\"",
           "labelZh": "主要結果與測量",
-          "textZh": ""
+          "textZh": "主要結果是學生對 GQ 中「您是否計劃主要在醫療資源不足的地區工作？」這個問題的回應，答案分為「是」、「否」或「未決定」。"
         },
         {
           "label": "RESULTS",
           "text": "GQ data shows that graduates from the UCLA/Drew MEP are more likely to plan to specialize in family medicine (P < 0.001) and practice in underserved areas (P < 0.001) than UCLA students. UCLA/Drew MEP graduates reported higher participation in selected medical school activities (P < 0.001).",
           "labelZh": "結果",
-          "textZh": ""
+          "textZh": "GQ 資料顯示，與加州大學洛杉磯分校 (UCLA) 的學生相比，加州大學洛杉磯分校／杜魯醫學教育計畫 (Drew MEP) 的畢業生更有可能計劃專攻家庭醫學 (P < 0.001) 並在醫療資源不足的地區執業 (P < 0.001)。UCLA/Drew MEP 畢業生報告稱，他們參與特定醫學院活動的比例更高 (P < 0.001)。"
         },
         {
           "label": "CONCLUSIONS AND RELEVANCE",
           "text": "UCLA/Drew Medical Education Program graduates were significantly more likely to report a willingness to practice in underserved areas compared to other UCLA graduates.",
           "labelZh": "結論與意義",
-          "textZh": ""
+          "textZh": "與其他加州大學洛杉磯分校 (UCLA) 的畢業生相比，加州大學洛杉磯分校 (UCLA)/杜魯醫學教育計畫 (Drew Medical Education Program) 的畢業生表示願意在醫療資源不足的地區執業的可能性顯著更高。"
         }
       ],
       "doi": "10.3122/jabfm.2025.250417R1",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132615/",
-      "titleZh": ""
+      "titleZh": "成功培訓初級照護醫師，為城市醫療資源不足的社區服務"
     },
     {
       "pmid": "43132614",
@@ -1515,12 +1644,12 @@
         {
           "text": "The entry of direct-to-consumer hearing devices and smartphone hearing-screening tools has expanded patient awareness of and access to hearing-loss care, yet primary care clinicians are often poorly equipped to identify, discuss, and manage hearing-related concerns. Hearing loss is strongly associated with elevated risk for many significant patient concerns, including social isolation, loneliness, cognitive decline, and falls. The detrimental effects of hearing loss on health and well-being can be mitigated through a wide range of hearing-health interventions and supports. Thus, interprofessional team-based patient care engaging an audiologist can support patients and their primary care clinicians to enrich the health and quality of life for older adults with hearing loss. In this review, we outline a framework for sustainable, evidence-based hearing health care within the primary care setting. The goal of this paper is to provide guidance and resources that empower primary care clinicians and other healthcare professionals to have meaningful hearing-loss conversations and care plans with their patients.",
           "labelZh": null,
-          "textZh": ""
+          "textZh": "直接面向消費者的助聽器和智慧型手機聽力篩檢工具的推出，提高了患者對聽力損失照護的認知並增加了其獲得照護的機會；然而，基層醫療臨床醫師往往缺乏識別、討論和處理聽力相關問題的能力。聽力損失與許多重大患者問題的風險升高有密切關聯，包括社交孤立、孤獨、認知能力下降和跌倒。透過多種聽力保健介入措施與支援，可以減輕聽力損失對健康與福祉的不利影響。因此，由聽力師參與的跨專業團隊式患者照護，可以為患者及其初級照護臨床醫師提供支援，以改善有聽力損失的老年人的健康和生活品質。在本篇綜述中，我們概述了一個在初級照護環境中提供永續、循證聽力保健的框架。本論文的目標是提供指導與資源，使初級照護臨床醫師及其他醫療專業人員能夠與患者進行有意義的聽力損失相關對話，並制定照護計畫。"
         }
       ],
       "doi": "10.3122/jabfm.2025.250317R1",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132614/",
-      "titleZh": ""
+      "titleZh": "基層醫療醫師在聽損患者的照護中扮演核心角色"
     },
     {
       "pmid": "43132613",
@@ -1535,30 +1664,30 @@
           "label": "BACKGROUND",
           "text": "Inhalers containing bronchodilators and corticosteroids are the cornerstone of chronic obstructive pulmonary disease (COPD) pharmacotherapy. Adherence to prescribed medication is critical to successful management. We studied inhaler adherence in a large cohort of COPD patients in Israel to assess the effect of specific inhaler devices and medications on adherence.",
           "labelZh": "背景",
-          "textZh": ""
+          "textZh": "含有支氣管擴張劑和皮質類固醇的吸入器是慢性阻塞性肺病 (COPD) 藥物治療的基石。遵醫囑用藥對於成功管理疾病至關重要。我們對以色列的一大群慢性阻塞性肺病 (COPD) 患者進行了吸入器遵從性研究，以評估特定吸入器裝置和藥物對遵從性的影響。"
         },
         {
           "label": "METHODS",
           "text": "We performed a retrospective cohort study in Clalit Health Service (CHS), an HMO serving > 50% of the population of Israel. We included CHS members, aged 40-80 years, with a diagnosis of COPD who filled ≥ 1 prescription per year in 2017-2019 (regular users) for at least one inhaler containing long-acting beta-adrenergics (LABA), long-acting anti-muscarinics (LAMA), and/or inhaled corticosteroids (ICS). Filled monthly prescriptions were used as a proxy for actual medication use. The primary endpoint was the proportion of adherent users (purchase of ≥ 7 inhalers/yr in 2018).",
           "labelZh": "方法",
-          "textZh": ""
+          "textZh": "我們在 Clalit Health Service (CHS) 進行了一項回顧性世代研究，該 HMO 為以色列超過 50% 的人口提供服務。我們納入了 40 至 80 歲、被診斷患有慢性阻塞性肺病 (COPD) 的 CHS 會員，這些會員在 2017 年至 2019 年期間每年至少領取 1 份處方（經常使用者），處方中至少包含一種含有長效型 β 受體激動劑 (LABA)、長效型抗毒蕈質藥物 (LAMA) 和／或吸入性皮質類固醇 (ICS) 的吸入器。每月領取的處方藥被用作實際用藥情況的替代指標。主要療效指標是依從性使用者的比例（2018 年購買 ≥ 7 個吸入器／年）。"
         },
         {
           "label": "RESULTS",
           "text": "20,413 COPD patients (age 68.4 ± 7.1 years, 58% men, 87% ever smokers) were identified. Of 11,422 regular inhaler purchasers (56% of total), only 6,771 (59%) were adherent. Increasing age, male gender, better socio-economic status, and smoking history were significant predictors of good adherence. Good adherence was more common for inhalers including LAMA. There were significant differences in adherence between inhaler devices. Adherence to once-daily inhalers appeared to be better than twice daily inhalers. Patients with good adherence, however, were more likely to experience exacerbations, to be hospitalized, and to die.",
           "labelZh": "結果",
-          "textZh": ""
+          "textZh": "確定了 20,413 名慢性阻塞性肺病 (COPD) 患者（年齡 68.4 ± 7.1 歲，58% 為男性，87% 為曾經吸菸者）。在 11,422 名經常購買吸入器的患者（佔總數的 56%）中，只有 6,771 人（59%）有遵從性。年齡增長、男性、較好的社會經濟地位和吸菸史是良好遵從性的顯著預測因素。對於包含 LAMA 的吸入器，良好的遵從性更為常見。不同吸入器之間的遵從性存在顯著差異。每日一次吸入器的遵從性似乎優於每日兩次吸入器。然而，依從性良好的患者更可能經歷疾病惡化、住院和死亡。"
         },
         {
           "label": "CONCLUSIONS",
           "text": "Adherence to inhalers in COPD patients was related to drug class, inhaler device, and recommended frequency of use. Adherence was associated with worse outcomes, suggesting sicker patients are more adherent.",
           "labelZh": "結論",
-          "textZh": ""
+          "textZh": "慢性阻塞性肺病 (COPD) 患者對吸入器的依從性與藥物類別、吸入器裝置及建議使用頻率有關。依從性與較差的預後相關，這表明病情較重的患者依從性更高。"
         }
       ],
       "doi": "10.3122/jabfm.2025.250341R1",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132613/",
-      "titleZh": ""
+      "titleZh": "藥物類別與吸入器裝置對慢性阻塞性肺病 (COPD) 患者遵從性的影響"
     },
     {
       "pmid": "43132612",
@@ -1572,411 +1701,12 @@
         {
           "text": "Intra-articular corticosteroid injections are commonly combined with local anesthetics (LAs) in the treatment of common conditions affecting the knee joint to provide immediate analgesia and diagnostic information as well as to diffuse the corticosteroid injection and confirm accurate placement. Despite their common use, there is a lack of clear consensus and guidelines regarding the ideal anesthetic, leading to significant variation in practice patterns. Significant concerns have also been raised regarding toxicity of LA to chondrocytes and tenocytes, both alone and in combination with corticosteroids. This article provides an in-depth discussion regarding the use of LAs in combination with corticosteroids for knee injections, including pharmacological properties, indications for use, current guidelines, and potential complications associated with use.",
           "labelZh": null,
-          "textZh": ""
+          "textZh": "在治療影響膝關節的常見病症時，關節內皮質類固醇注射通常會與局部麻醉劑 (LA) 聯合使用，以提供即時止痛和診斷資訊，以及使皮質類固醇注射液擴散並確認注射位置準確。儘管此類療法十分普遍，但對於理想的麻醉劑仍缺乏明確的共識與指引，導致臨床實踐模式存在顯著差異。此外，人們也對局部麻醉劑（單獨使用或與皮質類固醇合併使用）對軟骨細胞和肌腱細胞的毒性表達了重大疑慮。本文深入探討了局部麻醉劑與皮質類固醇合併用於膝關節注射的情況，包括藥理特性、使用適應症、現行指南以及與使用相關的潛在併發症。"
         }
       ],
       "doi": "10.3122/jabfm.2025.250381R2",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132612/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43073073",
-      "title": "Association of Estimated Insulin Sensitivity With Cardiovascular Disease in Individuals Without Diabetes: Use of Traditional and Machine Learning",
-      "journal": "Ann Fam Med",
-      "category": "家醫科",
-      "date": "2026 Nov 23",
-      "sortDate": "2026-11-23",
-      "authors": "Fang H, Chen X, Qin D, Wang X, Zheng Y, Chen X, Lin J, Chen K",
-      "abstract": [
-        {
-          "label": "BACKGROUND",
-          "text": "The predictive role of the Estimated Insulin Sensitivity (e-IS) index, serving as a surrogate marker for insulin resistance, in cardiovascular disease (CVD) and mechanisms remains underexplored in nondiabetic populations. We aimed to evaluate the association of e-IS with CVD incidence and its predictive utility for CVD risk.",
-          "labelZh": "背景",
-          "textZh": ""
-        },
-        {
-          "label": "METHODS",
-          "text": "We analyzed a national prospective cohort of participants without CVD or diabetes at baseline from the China Health and Retirement Longitudinal Study and an external validation cohort from the Second Affiliated Hospital of Wenzhou Medical University. We used Cox proportional hazards models and restricted cubic splines to explore relations. Mediation analyses were performed to explore whether inflammation and kidney disease mediated the relation between e-IS and CVD outcomes. In addition, we used machine learning to develop an e-IS-based CVD prediction model, which underwent external validation.",
-          "labelZh": "方法",
-          "textZh": ""
-        },
-        {
-          "label": "RESULTS",
-          "text": "A total of 1,083 incident CVD cases occurred. Lower e-IS levels were associated with greater CVD risk, with no evidence of a nonlinear association based on restricted cubic splines. Mediation analysis revealed that high-sensitivity C-reactive protein and estimated glomerular filtration rate accounted for 3.06% and 5.47% of the association with CVD, respectively. Integrating e-IS into a basic model significantly improved the concordance statistic for CVD (0.708 vs 0.684) and yielded robust net reclassification (net reclassification improvement, 0.318; P < .001). The machine learning model achieved area under the curve values of 0.738 for CVD, 0.754 for heart disease, and 0.719 for stroke, respectively, with consistent external validation.",
-          "labelZh": "結果",
-          "textZh": ""
-        },
-        {
-          "label": "CONCLUSIONS",
-          "text": "Our findings indicate that e-IS might be an independent predictor of CVD in nondiabetic populations, mediated in part by high-sensitivity C-reactive protein and estimated glomerular filtration rate. Incorporating e-IS into risk models might enhance prediction accuracy and support personalized risk stratification.Abstract available in: يبرع (Arabic); हिन्दी (Chinese); Francais (French); Deutsch (German); हिन्दी (Hindi); Indonesian (Indonesian); (Japanese); Portugues (Portuguese); Español (Spanish).",
-          "labelZh": "結論",
-          "textZh": ""
-        }
-      ],
-      "doi": "10.1370/afm.250423",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43073073/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43073072",
-      "title": "Telehealth Use by Ethnicity and Language Across Levels of Neighborhood Internet Access: Assessment of Community Health Center Patients With Diabetes",
-      "journal": "Ann Fam Med",
-      "category": "家醫科",
-      "date": "2026 Nov 23",
-      "sortDate": "2026-11-23",
-      "authors": "Lucas JA, Heintzman J, Byhoff E, Larson AE, Mertes G, Datta R, Bailey SR, Marino M",
-      "abstract": [
-        {
-          "label": "BACKGROUND",
-          "text": "Primary care delivery via telehealth has become increasingly common for diabetes care. Lack of equitable internet access, especially for video-based encounters, is a barrier to virtual care and affects Latino patients more than non-Hispanic White patients. The objective of this study was to evaluate the association between telehealth use and patient ethnicity and language and to determine whether neighborhood-level internet access moderates these associations.",
-          "labelZh": "背景",
-          "textZh": ""
-        },
-        {
-          "label": "METHODS",
-          "text": "We used health record data from a national network of community health centers from 929 clinics in 30 US states. This retrospective open cohort included English-preferring Latino patients, Spanish-preferring Latino patients, and non-Hispanic White patients with type 2 diabetes who were receiving care from 2020 to 2024. Using negative binomial regression, we examined adjusted rates of total telehealth encounters, audio-only encounters, and video encounters by ethnicity/language and community-level internet access.",
-          "labelZh": "方法",
-          "textZh": ""
-        },
-        {
-          "label": "RESULTS",
-          "text": "Among 123,541 patients with diabetes, non-Hispanic White patients consistently had the greatest telehealth rates (greatest total telehealth encounter rate: 7.52/year for those with high internet access), and Spanish-preferring Latino patients had the lowest rates (lowest total telehealth encounter rate: 5.06/year for those with low access). Overall, those with high internet access had more total telehealth use than those with low access. Rates of audio-only and video visits were greater for those with high vs low internet access.",
-          "labelZh": "結果",
-          "textZh": ""
-        },
-        {
-          "label": "CONCLUSIONS",
-          "text": "This study showed a lower rate of telehealth delivery in community health centers for Latino patients compared with non-Hispanic White patients, especially for Spanish-preferring Latino patients with lower internet access. This information can be used by clinics to tailor virtual care more equitably.",
-          "labelZh": "結論",
-          "textZh": ""
-        }
-      ],
-      "doi": "10.1370/afm.260125",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43073072/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43073071",
-      "title": "Development of a Clinician-Level Measure of Comprehensiveness and Its Associations With Primary Care Quality",
-      "journal": "Ann Fam Med",
-      "category": "家醫科",
-      "date": "2026 Nov 23",
-      "sortDate": "2026-11-23",
-      "authors": "Chung Y, Bazemore A, Shuemaker J, Bal P, Phillips R",
-      "abstract": [
-        {
-          "label": "PURPOSE",
-          "text": "The purpose of this study was to develop a novel digital quality measure of comprehensiveness for primary care clinicians and to evaluate its association with care quality.",
-          "labelZh": "目的",
-          "textZh": ""
-        },
-        {
-          "label": "METHODS",
-          "text": "We developed a clinician-level comprehensiveness measure based on the range of services provided using existing literature, the American Board of Family Medicine certification scope of practice surveys, and a technical expert panel. We applied the measure to electronic health record data from more than 1,000 primary care practices in the Primary Care Information Management and Evaluation Registry in 2018-2019. We used descriptive analyses to assess variation in clinician comprehensiveness scores, and bivariate and multivariate linear regression models to test associations with quality of care.",
-          "labelZh": "方法",
-          "textZh": ""
-        },
-        {
-          "label": "RESULTS",
-          "text": "The 2,117 primary care clinicians studied had a mean comprehensiveness score of 0.51 on a scale from 0 to 1, with higher scores denoting provision of a greater range of services. Higher scores were associated with better quality of care, particularly with respect to cancer and depression screenings and diabetes care. When scores were converted to a 100-point scale, a 10-point increase in score was associated with a 3.3-percentage point (5.2%), 2.1-percentage point (4.8%), and 2.8-percentage point (4.2%) increase in breast, cervical, and colorectal cancer screening rate, respectively, and a 5.1-percentage point (14.3%) increase in depression screening. Increasing scores were similarly associated with improved quality of diabetes care, but no associations were found with body mass index screening or hypertension control.",
-          "labelZh": "結果",
-          "textZh": ""
-        },
-        {
-          "label": "CONCLUSIONS",
-          "text": "The findings of this study align with those of prior studies of primary care comprehensiveness measures and outcomes. Using expert input and empirical testing, we developed an easily implementable quality measure that meets digital measurement requirements and that is associated with improved quality of clinical care, supporting its integration into performance reporting and value-based payment models.Abstract available in: يبرع (Arabic); हिन्दी (Chinese); Francais (French); Deutsch (German); हिन्दी (Hindi); Indonesian (Indonesian); (Japanese); Portugues (Portuguese); Español (Spanish).",
-          "labelZh": "結論",
-          "textZh": ""
-        }
-      ],
-      "doi": "10.1370/afm.250666",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43073071/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43073070",
-      "title": "Aligned Evidence, Aligned Guidance: 2026-2027 Respiratory Virus Immunization Recommendations from The AAFP, AAP, ACOG, AND IDSA",
-      "journal": "Ann Fam Med",
-      "category": "家醫科",
-      "date": "2026 Nov 23",
-      "sortDate": "2026-11-23",
-      "authors": "Savoy M, Wehr C, Seliby-Perkins L",
-      "abstract": [
-        {
-          "text": "Disruption of the federal vaccine advisory process prompted a coordinated, society-led approach to respiratory virus immunization guidance for the 2026-2027 season. The Vaccine Integrity Project (VIP) at the University of Minnesota Center for Infectious Disease Research and Policy, in collaboration with the American Medical Association and with coordination support from the Council of Medical Specialty Societies, completed systematic reviews of influenza, COVID-19, and respiratory syncytial virus (RSV) immunization. Across 299 studies, the reviews confirmed protection against hospitalization and death and identified no new safety concerns in comparative studies. On September 2, 2026, the American Academy of Family Physicians (AAFP), American Academy of Pediatrics, American College of Obstetricians and Gynecologists, and Infectious Diseases Society of America issued aligned recommendations informed by this evidence. This report explains the shared evidence base, summarizes recommendations by age and population, describes the AAFP review and adoption process, and directs primary care clinicians to implementation and patient resources.",
-          "labelZh": null,
-          "textZh": ""
-        }
-      ],
-      "doi": "10.1370/afm.260718",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43073070/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43073068",
-      "title": "Financial Expectations and Revenue Targets for Academic Family Medicine Departments",
-      "journal": "Ann Fam Med",
-      "category": "家醫科",
-      "date": "2026 Nov 23",
-      "sortDate": "2026-11-23",
-      "authors": "Snellings JE, Williams AJ, Cronholm PF",
-      "abstract": [
-        {
-          "label": "BACKGROUND",
-          "text": "Family medicine (FM) departments face conflicting priorities between academic tripartite missions and institutional demands for financial viability. Despite the recognized value of primary care beyond clinical revenue, there is a lack of literature specifically quantifying financial expectations. This study aimed to explore these expectations, utilizing perspectives of department chairs to provide insights about any differences in current institutional policies, and for planning long-term specialty goals.",
-          "labelZh": "背景",
-          "textZh": ""
-        },
-        {
-          "label": "METHODS",
-          "text": "Nine questions assessing FM department financial expectations and revenue targets were developed and added to the 2024 Council of Academic Family Medicine Educational Research Alliance Department Chair survey, which was distributed to 218 US and Canadian department chairs; data was analyzed using cross-tabulation and χ2 tests.",
-          "labelZh": "方法",
-          "textZh": ""
-        },
-        {
-          "label": "RESULTS",
-          "text": "In fiscal year 2024, 40% of respondents reported operating at a financial loss and 48% indicated that institutional financial expectations hindered mission activities. Most revenue targets were set by non-clinician leaders. Departments operating at a profit or break even were more likely to report explicit expectations for profitability (P = .001), which were associated with perceived mission impact (P = .027). Academic departments were less likely than community-based departments to report institutional acknowledgment of downstream financial contributions from primary care (P = .011).",
-          "labelZh": "結果",
-          "textZh": ""
-        },
-        {
-          "label": "CONCLUSIONS",
-          "text": "Findings highlight ongoing challenges in balancing institutional financial expectations with departmental missions between profitability pressures and mission-driven work in FM departments. Although many institutions acknowledge primary care's broader value, financial expectations continue to influence departmental operations, underscoring the need for models that better account for primary care's unique contributions, cost structures, and role in supporting academic and community missions.",
-          "labelZh": "結論",
-          "textZh": ""
-        }
-      ],
-      "doi": "10.1370/afm.260105",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43073068/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43073066",
-      "title": "Pre-Pregnancy and Contraceptive Care Experiences Among Black and Latina Women With Type 2 Diabetes and Hypertension: A Qualitative Study",
-      "journal": "Ann Fam Med",
-      "category": "家醫科",
-      "date": "2026 Nov 23",
-      "sortDate": "2026-11-23",
-      "authors": "Marshall C, Nguyen A, Kang M, Schiavon SL",
-      "abstract": [
-        {
-          "label": "PURPOSE",
-          "text": "Previous research has shown unmet needs for family planning care for individuals with type 2 diabetes (T2D) and hypertension, both of which disproportionately impact non-Hispanic Black and Hispanic individuals. This study aimed to explore and describe experiences of pre-pregnancy and contraceptive counseling and care among reproductive-aged Black and Latina patients with T2D or hypertension or both.",
-          "labelZh": "目的",
-          "textZh": ""
-        },
-        {
-          "label": "METHODS",
-          "text": "We purposively sampled 32 non-pregnant Black or Latina patients from Federally Qualified Health Centers who had T2D or hypertension or both. We conducted semistructured interviews, asking participants about experiences receiving pre-pregnancy and contraceptive care and about family planning goals and desires. We analyzed data using thematic analysis.",
-          "labelZh": "方法",
-          "textZh": ""
-        },
-        {
-          "label": "RESULTS",
-          "text": "Participants reported receiving limited information from clinicians about the potential impact of T2D or hypertension on pregnancy. However, many parous participants learned about these impacts through their experiences with pregnancy complications. Many participants described feeling pressured by clinicians to use contraception. Participants with hypertension also encountered challenges obtaining their desired contraceptive methods due to their condition. We found that the presence of a strong patient-clinician relationship can positively influence patients' receptivity to clinician-initiated conversations about family planning goals.",
-          "labelZh": "結果",
-          "textZh": ""
-        },
-        {
-          "label": "CONCLUSIONS",
-          "text": "This study indicates a need to develop patient-centered approaches that address information needs and recognize the complexity of pre-pregnancy and contraceptive care in the context of T2D and hypertension. Additionally, greater attention to the unique challenges that Black and Latina women face in their health care must be considered.",
-          "labelZh": "結論",
-          "textZh": ""
-        }
-      ],
-      "doi": "10.1370/afm.260170",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43073066/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43073062",
-      "title": "Effect of Ambulatory Antimicrobial Stewardship Intervention on Respiratory Antibiotic Prescribing in Primary Care Clinics",
-      "journal": "Ann Fam Med",
-      "category": "家醫科",
-      "date": "2026 Nov 23",
-      "sortDate": "2026-11-23",
-      "authors": "Winders HR, Magagnoli J, Bailey P, Kohn J, Battle S, Faulkner-Fennell CM, Steen J, Talente GM, et al.",
-      "abstract": [
-        {
-          "label": "PURPOSE",
-          "text": "Inappropriate antibiotic prescribing remains common in ambulatory settings, particularly for respiratory tract diagnoses (RTDs). We evaluated the effect of an antimicrobial stewardship intervention on antibiotic prescribing for RTDs in primary care clinics.",
-          "labelZh": "目的",
-          "textZh": ""
-        },
-        {
-          "label": "METHODS",
-          "text": "This quasiexperimental cohort study (January 2023-March 2025) categorized RTDs as tier 1 (antibiotics always indicated), tier 2 (sometimes indicated), and tier 3 (never indicated). Twenty clinics received the multifaceted intervention, including monthly clinician feedback reports on antibiotic prescribing for tier 3 RTDs, and 54 clinics served as controls. We used a mixed-effects logistic regression difference-in-differences model to examine the adjusted intervention effect on the rate of antibiotic prescribing for tier 3 RTDs. Secondary outcomes included antibiotic prescribing for all, tier 1, and tier 2 RTDs.",
-          "labelZh": "方法",
-          "textZh": ""
-        },
-        {
-          "label": "RESULTS",
-          "text": "Antibiotic prescribing in visits with tier 3 RTDs as primary diagnoses decreased in the intervention group (3,549/12,567 [28.2%] vs 1,778/12,485 [14.2%]; P < .001) and increased in the control group (16,967/53,515 [31.7%] vs 16,934/50,052 [33.8%]; P < .001). Adjusted difference-in-differences analysis showed a greater decrease with the intervention group (adjusted odds ratio for the intervention-by-evaluation-period interaction, 0.32; 95% CI, 0.29-0.35). Antibiotic prescribing for all RTDs decreased in intervention clinics (42.0% to 33.5%) and increased in control clinics (47.7% to 49.3%) (P < .001). Tier 2 prescribing decreased in the intervention group and increased in the control group (P < .001); however, the intervention group did not show a change for tier 1 RTDs (P = .51).",
-          "labelZh": "結果",
-          "textZh": ""
-        },
-        {
-          "label": "CONCLUSION",
-          "text": "A multifaceted antimicrobial stewardship intervention was associated with a 68% greater relative decrease in antibiotic prescribing compared with control clinics after adjusting for baseline differences and temporal trends.Abstract available in: يبرع (Arabic); हिन्दी (Chinese); Francais (French); Deutsch (German); हिन्दी (Hindi); Indonesian (Indonesian); (Japanese); Portugues (Portuguese); Español (Spanish).",
-          "labelZh": "結論",
-          "textZh": ""
-        }
-      ],
-      "doi": "10.1370/afm.260006",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43073062/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43073061",
-      "title": "Who Will Take Care of Her When I'm Gone? Marriage as a Language of Security in the Exam Room",
-      "journal": "Ann Fam Med",
-      "category": "家醫科",
-      "date": "2026 Nov 23",
-      "sortDate": "2026-11-23",
-      "authors": "Jhawer H",
-      "abstract": [
-        {
-          "text": "When a refugee patient asks her physician whether anyone will marry her daughter, the real question turns out to be about her own mortality. This essay follows that shift and reflects on the instinct to reach for an easy explanation-cultural differences, misinterpretation or the patient's refugee status-rather than the fear underneath it, and what physicians risk missing, clinically and personally, when they do.Abstract available in: يبرع (Arabic); हिन्दी (Chinese); Francais (French); Deutsch (German); हिन्दी (Hindi); Indonesian (Indonesian); (Japanese); Portugues (Portuguese); Español (Spanish).",
-          "labelZh": null,
-          "textZh": ""
-        }
-      ],
-      "doi": "10.1370/afm.260211",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43073061/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43073057",
-      "title": "The Mediating Effect of Quality of Care on the Association Between Interprofessional Primary Care Teams and Health Service Use",
-      "journal": "Ann Fam Med",
-      "category": "家醫科",
-      "date": "2026 Nov 23",
-      "sortDate": "2026-11-23",
-      "authors": "Fernainy P, Godard-Sebillotte C, Lacasse A, Layani G, Longo C, Kaczorowski J, Rodriguez MA, Poitras ME, et al.",
-      "abstract": [
-        {
-          "label": "PURPOSE",
-          "text": "In this study, we evaluated the impact of patient attachment to a family physician practicing in an interprofessional primary care team (IPCT) on health service use, and the mediating effect of quality of care.",
-          "labelZh": "目的",
-          "textZh": ""
-        },
-        {
-          "label": "METHODS",
-          "text": "This retrospective study used the Care Trajectories-Enriched Data (TorSaDE) cohort linking survey data and health administrative data from Quebec. Exposure was attachment to a family physician practicing in an IPCT (vs not practicing in an IPCT). Outcomes were nonurgent emergency department (ED) visits, total ED visits, and hospitalizations. Mediators were timely access, access to routine care, and coordination. Causal mediation analysis decomposed the total effect of IPCTs on the outcomes into 4 effects: controlled direct effect (due to neither mediation nor interaction), reference interaction (due to interaction only), mediated interaction (due to both mediation and interaction), and pure indirect effect (due to mediation only).",
-          "labelZh": "方法",
-          "textZh": ""
-        },
-        {
-          "label": "RESULTS",
-          "text": "Our study cohort included 5,480 patient participants, 75% of whom were attached to a family physician practicing in an IPCT. The total effect of IPCTs on health service use was not statistically significant irrespective of the mediator examined. When timely access was the mediator, however, the mediated interaction was associated with a significant 7% reduction in nonurgent ED visits (P <.05) and a significant 8% reduction in total ED visits (P <.05). In contrast, access to routine care and coordinated care did not significantly mediate the association between having a family physician practicing in an IPCT and health service use.",
-          "labelZh": "結果",
-          "textZh": ""
-        },
-        {
-          "label": "CONCLUSIONS",
-          "text": "Overall, attachment to a family physician practicing in an IPCT was not significantly associated with health service use outcomes. Timely access may function as a key condition for improving the impact of IPCTs on health service use.",
-          "labelZh": "結論",
-          "textZh": ""
-        }
-      ],
-      "doi": "10.1370/afm.250292",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43073057/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43073054",
-      "title": "Primary Care Clinicians' Perspectives on Treatment for Alcohol Use Disorder: A Qualitative Study",
-      "journal": "Ann Fam Med",
-      "category": "家醫科",
-      "date": "2026 Nov 23",
-      "sortDate": "2026-11-23",
-      "authors": "Groome A, Hsiang E, Dunham A, Bariteau R, Santos GM",
-      "abstract": [
-        {
-          "label": "PURPOSE",
-          "text": "Alcohol use disorder (AUD) is the most common substance use disorder in the United States. Primary care clinicians are often the first to identify and initiate treatment for this disorder; however, screening occurs in only 2.6% of visits, and only 3.6% of primary care clinicians prescribe medications for alcohol use disorder (MAUD). In this study, we sought to understand primary care clinicians' experiences treating AUD and identify factors that might preclude patients from receiving treatment.",
-          "labelZh": "目的",
-          "textZh": ""
-        },
-        {
-          "label": "METHODS",
-          "text": "Research staff conducted semistructured interviews with 13 clinicians across various primary care settings, primarily with urban underserved populations in the San Francisco Bay area. Participating clinicians were trained in either family or internal medicine and were asked about their experience treating patients with AUD, as well as their perspectives on treatment options. Interviews were transcribed, coded, and analyzed using thematic analysis.",
-          "labelZh": "方法",
-          "textZh": ""
-        },
-        {
-          "label": "RESULTS",
-          "text": "We identified 3 overarching themes: (1) MAUD prescribing patterns and preference for harm-reduction approaches, (2) gaps between MAUD endorsement and capacity to deliver, and (3) relational and behavioral foundations of effective AUD treatment. Barriers to MAUD included an abstinence-only approach and limited experience prescribing these medications.",
-          "labelZh": "結果",
-          "textZh": ""
-        },
-        {
-          "label": "CONCLUSIONS",
-          "text": "This analysis sheds light on clinicians' experiences managing AUD and offers insights into the factors contributing to its undertreatment. Future research is needed to expand access to long-acting pharmacotherapies and to explore additional harm-reduction strategies such as managed alcohol programs. Enhancing education and patient-clinician relationships can bolster clinician confidence in offering a wide range of pharmacotherapies and improve the treatment of AUD within primary care settings.",
-          "labelZh": "結論",
-          "textZh": ""
-        }
-      ],
-      "doi": "10.1370/afm.260237",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43073054/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43009315",
-      "title": "Dust Storm-Associated Pediatric Allergic Morbidity in Primary Care in Chicago, Illinois",
-      "journal": "Ann Fam Med",
-      "category": "家醫科",
-      "date": "2026 Nov 23",
-      "sortDate": "2026-11-23",
-      "authors": "Raymundo A, Agrawal A, Pappalardo AA, Messmer S",
-      "abstract": [
-        {
-          "text": "We examined the effect of a rare Midwestern dust storm on pediatric allergic morbidity in a Chicago, Illinois primary care setting. As climate and land-use changes expand the geographic range of dust storm activity, primary care clinicians will increasingly encounter environmentally triggered asthma and allergy exacerbations. We performed a retrospective analysis of daily clinic visits before and after the May 16, 2025 dust storm and observed an increase in allergy-related visits, with a significant increase in the first 3 days after the storm. Visit diagnoses included eczema, asthma/reactive airway disease, allergic rhinitis, allergic conjunctivitis, allergic dermatitis, and seasonal allergies. By focusing on primary care rather than emergency department visits, this work highlights the broader burden of dust-related allergic morbidity in the pediatric population. These findings underscore the need for primary care preparedness and community-level mitigation strategies as extreme weather events become more frequent.",
-          "labelZh": null,
-          "textZh": ""
-        }
-      ],
-      "doi": "10.1370/afm.250902",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43009315/",
-      "titleZh": ""
-    },
-    {
-      "pmid": "43009314",
-      "title": "Multicancer Detection Tests: Navigating Promise, Pitfalls, and the Path Forward for Primary Care",
-      "journal": "Ann Fam Med",
-      "category": "家醫科",
-      "date": "2026 Nov 23",
-      "sortDate": "2026-11-23",
-      "authors": "Rubinstein WS, Han PKJ, Samimi G, LeeVan E, Pinsky PF, Swigart T, Martinez-Garcia G, Minasian LM",
-      "abstract": [
-        {
-          "label": "PURPOSE",
-          "text": "Blood-based multicancer detection (MCD) tests are rapidly emerging in clinical practice, offering the potential to detect cancers-including those without established screening modalities-through a single assay. Their expanding commercial availability and growing patient awareness have propelled early clinical adoption despite limited evidence on effectiveness.",
-          "labelZh": "目的",
-          "textZh": ""
-        },
-        {
-          "label": "METHODS",
-          "text": "This special report synthesizes the current landscape of MCD testing and examines the implications for primary care physicians (PCPs), who are often the first clinicians patients approach about these new technologies.",
-          "labelZh": "方法",
-          "textZh": ""
-        },
-        {
-          "label": "RESULTS",
-          "text": "Evidence supporting MCD testing remains immature. A recent systematic review indicates insufficient data regarding mortality benefit, cancer detection outcomes, or quality-of-life impact. Despite this, MCD use is increasing through industry partnerships and health-system-driven implementation programs. Early adopters-including large health systems and cancer centers-have developed navigation pathways, diagnostic follow-up resources, and registries to support real-world evidence generation. Qualitative research with PCPs and physician leaders reveals recurrent concerns: patient-driven demand, insufficient practice guidelines, unclear diagnostic pathways, cost and equity challenges, and malpractice risk. Historical experience with prostate specific antigen (PSA) screening underscores the potential for a de facto standard of care to emerge ahead of robust evidence.",
-          "labelZh": "結果",
-          "textZh": ""
-        },
-        {
-          "label": "CONCLUSIONS",
-          "text": "Primary care physicians face significant informational, procedural, and medicolegal uncertainty as MCD tests proliferate. Responsible integration will require coordinated evidence generation, including contributions from primary care practices. Until stronger evidence emerges, shared decision making (SDM) remains essential for navigating the promise and pitfalls of MCD testing in routine practice. PRIMARY: care physicians are confronting MCD testing issues ahead of evidence, requiring preparedness for patient-driven inquiries, clear SDM practices, and participation in evidence-generationAbstract available in: يبرع (Arabic); हिन्दी (Chinese); Francais (French); Deutsch (German); हिन्दी (Hindi); Indonesian (Indonesian); (Japanese); Portugues (Portuguese); Español (Spanish).",
-          "labelZh": "結論",
-          "textZh": ""
-        }
-      ],
-      "doi": "10.1370/afm.250850",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43009314/",
-      "titleZh": ""
+      "titleZh": "局部麻醉劑與皮質類固醇合併用於膝關節注射"
     }
   ]
 }
