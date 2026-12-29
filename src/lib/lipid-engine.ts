@@ -7,7 +7,6 @@
 // from "drugs.html?q=" to "/drugs?q=" for the SPA router.
 // ═══════════════════════════════════════════════════════════════
 
-/* eslint-disable @typescript-eslint/no-explicit-any */
 
 export type Sex = 'M' | 'F'
 

@@ -81,8 +81,8 @@ function DrugsPage() {
         if (!r.ok) throw new Error(`drugs.json: ${r.status}`)
         const data = await r.json()
         if (!cancelled) setAllDrugs(data)
-      } catch (e: any) {
-        if (!cancelled) setLoadError(e?.message ?? String(e))
+      } catch (e) {
+        if (!cancelled) setLoadError(e instanceof Error ? e.message : String(e))
         return
       }
 

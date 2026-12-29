@@ -175,7 +175,6 @@ function FullVersion() {
       lpa: num(f.lpa), hscrp: num(f.hscrp), statin: f.statin_drug, statinDose: f.statin_dose,
       eze: f.eze, fpg, hba1c, dmMed: f.dmmed,
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [f, tc, hdl, tg, eff.value, eff.source])
 
   const canCalc = num(f.age) != null

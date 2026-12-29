@@ -21,13 +21,16 @@
 
 | 路由 | 用途 |
 |---|---|
-| `/` | Landing page（六項工具導覽）|
+| `/` | Landing page（工具導覽）|
 | `/drugs` | 健保藥品給付規定全文搜尋 |
 | `/lab` | LIS 檢驗報告解讀（貼上 → 自動分類異常 + 產生診斷）|
 | `/lipid` | 高血脂風險評估（台灣 2025 / ESC 2024 / AHA 2026 三大指引；簡化版 tab = 健保 statin 給付判斷）|
 | `/vaccine` | 疫苗查詢（小兒時程依生日推算、成人自費）|
 | `/compare` | 同類藥物比較（SGLT2 / GLP-1；Statin / DOAC 待加入）|
 | `/obesity` | 門診結構化問診（肥胖議題；初診 / 回診 + BMI 對照工具）|
+| `/meds` | 用藥整理（貼上門診用藥清單 → 分類整理）|
+| `/osteoporosis` | 骨鬆門診：問診、藥物比較、運動衛教、病人衛教單 |
+| `/journals` | 頂尖期刊速覽 + 疾管署新聞稿（每週自動更新）|
 
 > 移植原則：**引擎/資料邏輯**從舊版逐行照搬到 `src/lib/*-engine.ts`，**UI** 用 React + Tailwind 重寫。
 
@@ -99,11 +102,14 @@ fmdrlan.github.io/
 │
 ├── scripts/
 │   ├── check_update.py        檢查健保署 PDF 更新
-│   └── parse_pdf.py           PDF 解析 + 產生 changelog
+│   ├── parse_pdf.py           PDF 解析 + 產生 changelog
+│   ├── fetch_journals.py      期刊速覽
+│   └── fetch_cdc_news.py      疾管署新聞稿
 │
 └── .github/workflows/
-    ├── deploy.yml             build + 部署到 Pages
-    └── update.yml             每週自動更新藥品資料
+    ├── deploy.yml             build + 部署到 Pages（push 或資料更新完成時觸發）
+    ├── update.yml             每週自動更新藥品資料
+    └── journals.yml           每週更新期刊速覽與疾管署新聞稿
 ```
 
 ---
