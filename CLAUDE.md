@@ -15,9 +15,10 @@ pnpm dev        # http://localhost:5173 (vite.config allowedHosts permits .trycl
 pnpm build      # tsc -b && vite build && cp dist/index.html dist/404.html
 pnpm lint       # eslint .
 pnpm preview
+pnpm test       # vitest; single file: pnpm vitest run src/lib/lipid-engine.test.ts
 ```
 
-There is no test suite. Python (`requirements.txt`, plus `curl_cffi` in CI) is only used by the data scripts in `scripts/`.
+`pnpm test` runs vitest (`src/lib/*.test.ts`). The lipid-engine tests are snapshot regressions of current output, not verified clinical answers — after an intentional engine change, review the snapshot diff and run `pnpm test -u`. `deploy.yml` runs tests before building. Python (`requirements.txt`, plus `curl_cffi` in CI) is only used by the data scripts in `scripts/`.
 
 ## Architecture
 

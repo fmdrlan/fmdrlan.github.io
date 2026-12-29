@@ -46,6 +46,7 @@ pnpm dev       # 本機開發伺服器（http://localhost:5173）
 pnpm build     # tsc -b && vite build && cp dist/index.html dist/404.html
 pnpm preview   # 預覽 production build
 pnpm lint      # eslint
+pnpm test      # vitest（引擎回歸測試）
 ```
 
 `vite.config.ts` 的 `server.allowedHosts` 已放行 `.trycloudflare.com`，方便用 Cloudflare quick tunnel 遠端預覽（改完 config 記得重啟 `pnpm dev` 才會生效）。

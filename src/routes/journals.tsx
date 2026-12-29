@@ -211,7 +211,7 @@ function CdcCard({ item: n }: { item: CdcItem }) {
         <button
           type="button"
           onClick={() => setOpen((v) => !v)}
-          className="mt-2 inline-flex items-center gap-1 text-[12.5px] text-accent/80 transition-colors hover:text-accent"
+          className="mt-2 inline-flex items-center gap-1 text-[12.5px] text-accent/80 transition-colors hover:text-accent relative after:absolute after:-inset-x-2 after:-inset-y-2.5 after:content-['']"
         >
           <ChevronDown
             className={`h-3.5 w-3.5 transition-transform ${open ? 'rotate-180' : ''}`}
@@ -266,7 +266,7 @@ function ArticleCard({ article: a }: { article: Article }) {
             <button
               type="button"
               onClick={() => setOpen((v) => !v)}
-              className="inline-flex items-center gap-1 text-[12.5px] text-accent/80 transition-colors hover:text-accent"
+              className="inline-flex items-center gap-1 text-[12.5px] text-accent/80 transition-colors hover:text-accent relative after:absolute after:-inset-x-2 after:-inset-y-2.5 after:content-['']"
             >
               <ChevronDown
                 className={`h-3.5 w-3.5 transition-transform ${open ? 'rotate-180' : ''}`}

@@ -699,7 +699,7 @@ function InfoTip({ tip }: { tip: string }) {
       <button
         type="button"
         aria-label="說明"
-        className="inline-flex h-4 w-4 cursor-help items-center justify-center rounded-full border border-accent/35 bg-accent/[0.18] text-[10px] font-bold not-italic leading-none text-accent"
+        className="relative inline-flex h-4 w-4 cursor-help items-center justify-center rounded-full after:absolute after:-inset-2 after:content-[''] border border-accent/35 bg-accent/[0.18] text-[10px] font-bold not-italic leading-none text-accent"
       >
         !
       </button>

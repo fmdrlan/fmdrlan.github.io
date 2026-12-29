@@ -1,0 +1,579 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ASCVD 已用 statin > AHA PREVENT 1`] = `
+"<div class="risk-badge risk-veryhigh">Very high risk（非常高）</div><div class="result-metric">
+    <span class="metric-label">LDL-C 目標</span>
+    <span class="metric-value target">< 55 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">non-HDL-C 目標</span>
+    <span class="metric-value target">< 85 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">目前 LDL-C</span>
+    <span class="metric-value ">82 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">達標狀況</span>
+    <span class="metric-value ">✗ 未達標（差 27 mg/dL）</span>
+  </div><div class="reasoning-box">
+    <div class="reasoning-label">推論依據</div>
+    • 臨床 ASCVD → 二級預防（AHA 2026 Figure 11: Very high-risk）<br>• ASCVD 類型：ACS、PCI<br>• Very high-risk 條件：CKD（eGFR 58）合併 ASCVD、近期 ACS 或 1 年內 MI<br>• 目標：LDL-C <55 mg/dL（且降幅 ≥50%），non-HDL-C <85 mg/dL（COR 1）
+  </div>"
+`;
+
+exports[`ASCVD 已用 statin > ESC 1`] = `
+"<div class="risk-badge risk-veryhigh">Very high risk（非常高）</div><div class="score-display">
+      <div class="score-big score">7.2<small style="font-size:14px">%</small></div>
+      <div class="score-label">SCORE2 10年 CVD 風險</div>
+    </div><div class="result-metric">
+    <span class="metric-label">LDL-C 目標</span>
+    <span class="metric-value target">< 55 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">non-HDL-C 目標</span>
+    <span class="metric-value target">< 85 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">目前 LDL-C</span>
+    <span class="metric-value ">82 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">達標狀況</span>
+    <span class="metric-value ">✗ 未達標（差 27 mg/dL）</span>
+  </div><div class="reasoning-box">
+    <div class="reasoning-label">推論依據</div>
+    • Documented ASCVD（ACS、PCI）→ Very high risk
+  </div><div class="drivers-block">
+      <div class="drivers-label">SCORE2 主要貢獻因子</div>
+      <div class="drivers-chips"><span class="driver-chip">年齡 68 歲</span></div>
+    </div>"
+`;
+
+exports[`ASCVD 已用 statin > 健保給付 1`] = `
+"<div class="nhi-section"><div class="nhi-section-title">降膽固醇藥物（Statin）</div><div class="coverage-item covered">
+    <span class="coverage-icon">✅</span>
+    <span class="coverage-text">
+      <strong>表一（新制）｜非常高風險（表一）</strong><br>
+      • 臨床確診 ASCVD（ACS、PCI） → 非常高風險<br>• LDL-C 82 mg/dL ≥70 → 符合起始治療條件<br>• 目標：LDL-C <70 mg/dL（次要目標 non-HDL-C <100 mg/dL，目前 118）<br>• 起始治療：中至高強度 statin 或合併 ezetimibe（與風險因子處置並行）<br>• 起始 6–8 週後追蹤；未達標 → 高強度/最大耐受 statin ± non-statin（ezetimibe、PCSK9 單抗、siRNA、ATP citrate lyase 抑制劑）<br>• 更動治療 1–3 個月內追蹤；達標後每 6 個月追蹤血脂<br>• 心血管風險因子（1/6）：年齡（68歲，男≥45）
+    </span>
+  </div><div class="coverage-item covered">
+    <span class="coverage-icon">✅</span>
+    <span class="coverage-text">
+      <strong>表二（舊制）｜第一類（急性冠心症／PCI／CABG）</strong><br>
+      • LDL-C 82 mg/dL ≥70 → 符合給付<br>• 目標：LDL-C <70 mg/dL<br>• 追蹤：第一年每 3–6 個月，第二年後至少每 6–12 個月
+      <br>• 表二危險因子（1/5）：年齡（68歲）
+    </span>
+  </div><div class="nhi-note">
+    115/9/1 起<b>新舊制並行</b>：多數品項適用表一，附件2 清單所列品項仍只適用表二，開藥前先確認品項落在哪一張表。<br>
+    成大院內品項：<b>表一（新制）</b>Lipitor 40mg（atorvastatin）、Rosuvastatin 10mg、Dehypotin 40mg（pravastatin）、Zulitor 4mg（pitavastatin）、Linicor 20/500（lovastatin+niacin）；含 ezetimibe 者 Ezetrol 10mg、Tonvasca 2/10、Vytorin 20/10（皆 6–8 週制）
+    ｜<b>表二（舊制）</b>Crestor 20mg、Lescol XL 80mg（fluvastatin）、Livalo 2mg、Caduet 5/20 與 5/10（BC24392100／BC24391100）
+  </div>
+      <div class="quick-action-row">
+        <span class="quick-action-label">查健保給付規定</span>
+        <a href="/drugs?q=Atorvastatin" class="quick-action-chip">Atorvastatin</a>
+        <a href="/drugs?q=Rosuvastatin" class="quick-action-chip">Rosuvastatin</a>
+        <a href="/drugs?q=Pitavastatin" class="quick-action-chip">Pitavastatin</a>
+        <a href="/drugs?q=Simvastatin"  class="quick-action-chip">Simvastatin</a>
+      </div>
+    </div><div class="nhi-section"><div class="nhi-section-title">降 TG 藥物（Fibrate / 魚油等）</div><div class="coverage-item not-covered">
+    <span class="coverage-icon">❌</span>
+    <span class="coverage-text">
+      <strong>降 TG 藥物</strong><br>
+      • 未達給付條件：TG 150 mg/dL <200<br>• 追蹤：第一年每 3–6 個月，第二年後至少每 6–12 個月
+    </span>
+  </div></div><div class="nhi-section"><div class="nhi-section-title">Ezetimibe（如 Ezetrol）</div><div class="coverage-item covered">
+    <span class="coverage-icon">✅</span>
+    <span class="coverage-text">
+      <strong>Ezetimibe</strong><br>
+      • 使用 Statin 單一治療 6–8 週後 LDL-C 82 mg/dL 仍 ≥ 目標值 70 mg/dL → 可合併 Ezetimibe<br>• 適用診斷：原發性高膽固醇血症、HoFH、植物脂醇血症<br>• 成大品項 Ezetrol 10mg、複方 Vytorin 20/10、Tonvasca 2/10 皆適用 6–8 週新制（特定學名藥品項才需 3 個月）
+    </span>
+  </div>
+      <div class="quick-action-row">
+        <span class="quick-action-label">查健保給付規定</span>
+        <a href="/drugs?q=Ezetimibe" class="quick-action-chip">Ezetimibe</a>
+      </div>
+    </div><div class="nhi-section"><div class="nhi-section-title">PCSK9 抑制劑<br><small style="color:var(--color-text-muted);font-weight:400">Evolocumab（Repatha）/ Alirocumab（Praluent）</small></div><div class="coverage-item conditional">
+    <span class="coverage-icon">⚠️</span>
+    <span class="coverage-text">
+      <strong>PCSK9 抑制劑</strong><br>
+      • 重大心血管事件：ACS、PCI ✓<br>• 尚未完成最大耐受療程：Statin 劑量需升至高強度（rosuvastatin 20mg 或 atorvastatin ≥40mg）；尚未加上 Ezetimibe 10mg<br>• 需事前審查，每次核准 12 個月<br>• LDL-C 下降未達 30% → 不再給付
+    </span>
+  </div></div>"
+`;
+
+exports[`ASCVD 已用 statin > 台灣 2025 1`] = `
+"<div class="risk-badge risk-veryhigh">非常高風險</div><div class="result-metric">
+    <span class="metric-label">LDL-C 目標</span>
+    <span class="metric-value target">< 70 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">non-HDL-C 目標</span>
+    <span class="metric-value target">< 100 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">目前 LDL-C</span>
+    <span class="metric-value ">82 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">達標狀況</span>
+    <span class="metric-value ">✗ 未達標（差 12 mg/dL）</span>
+  </div><div class="result-metric">
+    <span class="metric-label">目前 non-HDL-C</span>
+    <span class="metric-value ">118 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">代謝症候群（2/5 項）</span>
+    <span class="metric-value ">未符合（2/5項）</span>
+  </div><div class="reasoning-box">
+    <div class="reasoning-label">推論依據</div>
+    • 臨床確診 ASCVD（ACS、PCI）→ 非常高風險
+  </div>"
+`;
+
+exports[`calcStatinTable2（健保 2.6.1 表二） > ACS/PCI/CABG 1`] = `
+{
+  "category": "第一類（急性冠心症／PCI／CABG）",
+  "covered": true,
+  "followUp": "追蹤：第一年每 3–6 個月，第二年後至少每 6–12 個月",
+  "ldlThreshold": 70,
+  "needLifestyle": false,
+  "reasons": [
+    "LDL-C 75 mg/dL ≥70 → 符合給付",
+    "目標：LDL-C <70 mg/dL",
+    "追蹤：第一年每 3–6 個月，第二年後至少每 6–12 個月",
+  ],
+  "rfItems": [
+    "年齡（60歲）",
+  ],
+  "tcThreshold": null,
+}
+`;
+
+exports[`calcStatinTable2（健保 2.6.1 表二） > 兩個危險因子 1`] = `
+{
+  "category": "第三類（≥2 個危險因子：高血壓、年齡（50歲）、吸菸、HDL-C 38 mg/dL <40）",
+  "covered": true,
+  "followUp": "",
+  "ldlThreshold": 130,
+  "needLifestyle": true,
+  "reasons": [
+    "TC 210 mg/dL ≥200 或 LDL-C 135 mg/dL ≥130 → 符合給付",
+    "目標：TC <200 mg/dL 或 LDL-C <130 mg/dL",
+    "需先有 3–6 個月非藥物治療",
+  ],
+  "rfItems": [
+    "高血壓",
+    "年齡（50歲）",
+    "吸菸",
+    "HDL-C 38 mg/dL <40",
+  ],
+  "tcThreshold": 200,
+}
+`;
+
+exports[`calcStatinTable2（健保 2.6.1 表二） > 其他心血管疾病 1`] = `
+{
+  "category": "第二類（心血管疾病或糖尿病）",
+  "covered": true,
+  "followUp": "可與藥物治療並行（不需非藥物治療期）",
+  "ldlThreshold": 100,
+  "needLifestyle": false,
+  "reasons": [
+    "TC 190 mg/dL ≥160 或 LDL-C 110 mg/dL ≥100 → 符合給付",
+    "目標：TC <160 mg/dL 或 LDL-C <100 mg/dL",
+    "可與藥物治療並行（不需非藥物治療期）",
+  ],
+  "rfItems": [
+    "年齡（70歲）",
+  ],
+  "tcThreshold": 160,
+}
+`;
+
+exports[`calcStatinTable2（健保 2.6.1 表二） > 無危險因子 1`] = `
+{
+  "category": "第五類（0 個危險因子）",
+  "covered": false,
+  "followUp": "",
+  "ldlThreshold": 190,
+  "needLifestyle": true,
+  "reasons": [
+    "LDL-C 165 mg/dL <190，未達起始給付條件",
+    "目標：LDL-C <190 mg/dL",
+    "需先有 3–6 個月非藥物治療",
+  ],
+  "rfItems": [],
+  "tcThreshold": null,
+}
+`;
+
+exports[`calcStatinTable2（健保 2.6.1 表二） > 糖尿病 1`] = `
+{
+  "category": "第二類（心血管疾病或糖尿病）",
+  "covered": true,
+  "followUp": "可與藥物治療並行（不需非藥物治療期）",
+  "ldlThreshold": 100,
+  "needLifestyle": false,
+  "reasons": [
+    "TC 180 mg/dL ≥160 或 LDL-C 105 mg/dL ≥100 → 符合給付",
+    "目標：TC <160 mg/dL 或 LDL-C <100 mg/dL",
+    "可與藥物治療並行（不需非藥物治療期）",
+  ],
+  "rfItems": [
+    "年齡（55歲）",
+  ],
+  "tcThreshold": 160,
+}
+`;
+
+exports[`computeEffectiveLDL > 有實測 LDL 時用實測值 1`] = `
+{
+  "source": "measured",
+  "value": 150,
+}
+`;
+
+exports[`computeEffectiveLDL > 沒有 LDL 時以 Friedewald 計算 1`] = `
+{
+  "source": "calculated",
+  "value": 180,
+}
+`;
+
+exports[`低風險年輕女性 > AHA PREVENT 1`] = `
+"<div class="risk-badge risk-low">Low risk（低度）</div><div class="score-display">
+      <div class="score-big score">0.3<small style="font-size:14px">%</small></div>
+      <div class="score-label">PREVENT-ASCVD 10年風險</div>
+    </div><div class="result-metric">
+    <span class="metric-label">LDL-C 目標</span>
+    <span class="metric-value target">< 160 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">non-HDL-C 目標</span>
+    <span class="metric-value target">< 190 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">目前 LDL-C</span>
+    <span class="metric-value ">115 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">達標狀況</span>
+    <span class="metric-value ">✓ 已達標</span>
+  </div><div class="reasoning-box">
+    <div class="reasoning-label">推論依據</div>
+    • PREVENT 0.3%，<3% → Low risk
+  </div>"
+`;
+
+exports[`低風險年輕女性 > ESC 1`] = `
+"<div class="risk-badge risk-low">Low risk（低度）</div><div class="score-display">
+      <div class="score-big score">0.1<small style="font-size:14px">%</small></div>
+      <div class="score-label">SCORE2 10年 CVD 風險</div>
+    </div><div class="result-metric">
+    <span class="metric-label">LDL-C 目標</span>
+    <span class="metric-value target">< 116 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">non-HDL-C 目標</span>
+    <span class="metric-value target">< 145 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">目前 LDL-C</span>
+    <span class="metric-value ">115 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">達標狀況</span>
+    <span class="metric-value ">✓ 已達標</span>
+  </div><div class="reasoning-box">
+    <div class="reasoning-label">推論依據</div>
+    • SCORE2 0.1%，<2% → Low risk
+  </div>"
+`;
+
+exports[`低風險年輕女性 > 健保給付 1`] = `
+"<div class="nhi-section"><div class="nhi-section-title">降膽固醇藥物（Statin）</div><div class="coverage-item not-covered">
+    <span class="coverage-icon">❌</span>
+    <span class="coverage-text">
+      <strong>表一（新制）｜0 項心血管風險因子（表一）</strong><br>
+      • 無心血管風險因子 → 0 項心血管風險因子<br>• LDL-C 115 mg/dL <160，未達起始治療血脂值<br>• 目標：LDL-C <160 mg/dL<br>• 給藥前應有 3–6 個月生活型態改變；未達標再給中強度 statin<br>• 中強度 statin 治療 6–8 週未達標 → 高強度/最大耐受劑量，或合併 non-statin 治療<br>• 達標後每 6–12 個月追蹤血脂
+    </span>
+  </div><div class="coverage-item not-covered">
+    <span class="coverage-icon">❌</span>
+    <span class="coverage-text">
+      <strong>表二（舊制）｜第五類（0 個危險因子）</strong><br>
+      • LDL-C 115 mg/dL <190，未達起始給付條件<br>• 目標：LDL-C <190 mg/dL<br>• 需先有 3–6 個月非藥物治療
+      
+    </span>
+  </div><div class="nhi-note">
+    115/9/1 起<b>新舊制並行</b>：多數品項適用表一，附件2 清單所列品項仍只適用表二，開藥前先確認品項落在哪一張表。<br>
+    成大院內品項：<b>表一（新制）</b>Lipitor 40mg（atorvastatin）、Rosuvastatin 10mg、Dehypotin 40mg（pravastatin）、Zulitor 4mg（pitavastatin）、Linicor 20/500（lovastatin+niacin）；含 ezetimibe 者 Ezetrol 10mg、Tonvasca 2/10、Vytorin 20/10（皆 6–8 週制）
+    ｜<b>表二（舊制）</b>Crestor 20mg、Lescol XL 80mg（fluvastatin）、Livalo 2mg、Caduet 5/20 與 5/10（BC24392100／BC24391100）
+  </div></div><div class="nhi-section"><div class="nhi-section-title">降 TG 藥物（Fibrate / 魚油等）</div><div class="coverage-item not-covered">
+    <span class="coverage-icon">❌</span>
+    <span class="coverage-text">
+      <strong>降 TG 藥物</strong><br>
+      • 未達給付條件：TG 90 mg/dL <200<br>• 追蹤：第一年每 3–6 個月，第二年後至少每 6–12 個月
+    </span>
+  </div></div><div class="nhi-section"><div class="nhi-section-title">Ezetimibe（如 Ezetrol）</div><div class="coverage-item covered">
+    <span class="coverage-icon">✅</span>
+    <span class="coverage-text">
+      <strong>Ezetimibe</strong><br>
+      • 未使用 Statin（Statin 不耐受）→ 可單獨使用 Ezetimibe<br>• 條件：對 statin 發生無法耐受之藥物不良反應（如 Severe myalgia、Myositis）<br>• 適用診斷：原發性高膽固醇血症、HoFH、植物脂醇血症<br>• 成大品項 Ezetrol 10mg、複方 Vytorin 20/10、Tonvasca 2/10 皆適用 6–8 週新制（特定學名藥品項才需 3 個月）
+    </span>
+  </div>
+      <div class="quick-action-row">
+        <span class="quick-action-label">查健保給付規定</span>
+        <a href="/drugs?q=Ezetimibe" class="quick-action-chip">Ezetimibe</a>
+      </div>
+    </div><div class="nhi-section"><div class="nhi-section-title">PCSK9 抑制劑<br><small style="color:var(--color-text-muted);font-weight:400">Evolocumab（Repatha）/ Alirocumab（Praluent）</small></div><div class="coverage-item not-covered">
+    <span class="coverage-icon">❌</span>
+    <span class="coverage-text">
+      <strong>PCSK9 抑制劑</strong><br>
+      • 無臨床 ASCVD → 不符合 PCSK9 抑制劑給付（重大心血管事件後一年內才符合）
+    </span>
+  </div></div>"
+`;
+
+exports[`低風險年輕女性 > 台灣 2025 1`] = `
+"<div class="risk-badge risk-low">低度風險</div><div class="result-metric">
+    <span class="metric-label">LDL-C 目標</span>
+    <span class="metric-value target">< 130 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">non-HDL-C 目標</span>
+    <span class="metric-value target">< 160 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">目前 LDL-C</span>
+    <span class="metric-value ">115 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">達標狀況</span>
+    <span class="metric-value ">✓ 已達標</span>
+  </div><div class="result-metric">
+    <span class="metric-label">目前 non-HDL-C</span>
+    <span class="metric-value ">130 mg/dL</span>
+  </div><div class="reasoning-box">
+    <div class="reasoning-label">推論依據</div>
+    • 無主要心血管危險因子 → 低度風險
+  </div>"
+`;
+
+exports[`只有 TC/HDL/TG（Friedewald） > AHA PREVENT 1`] = `
+"<div class="risk-badge risk-moderate">Borderline / Intermediate</div><div class="score-display">
+      <div class="score-big score">4.7<small style="font-size:14px">%</small></div>
+      <div class="score-label">PREVENT-ASCVD 10年風險</div>
+    </div><div class="result-metric">
+    <span class="metric-label">LDL-C 目標</span>
+    <span class="metric-value target">< 100 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">non-HDL-C 目標</span>
+    <span class="metric-value target">< 130 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">達標狀況</span>
+    <span class="metric-value ">—</span>
+  </div><div class="reasoning-box">
+    <div class="reasoning-label">推論依據</div>
+    • PREVENT 4.7%，3% 至 <5% → Borderline risk
+  </div><div class="drivers-block">
+      <div class="drivers-label">PREVENT 主要貢獻因子</div>
+      <div class="drivers-chips"><span class="driver-chip">抽菸</span><span class="driver-chip">SBP 135 mmHg</span></div>
+    </div>"
+`;
+
+exports[`只有 TC/HDL/TG（Friedewald） > ESC 1`] = `
+"<div class="risk-badge risk-moderate">Moderate risk（中度）</div><div class="score-display">
+      <div class="score-big score">4.8<small style="font-size:14px">%</small></div>
+      <div class="score-label">SCORE2 10年 CVD 風險</div>
+    </div><div class="result-metric">
+    <span class="metric-label">LDL-C 目標</span>
+    <span class="metric-value target">< 100 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">non-HDL-C 目標</span>
+    <span class="metric-value target">< 130 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">達標狀況</span>
+    <span class="metric-value ">—</span>
+  </div><div class="reasoning-box">
+    <div class="reasoning-label">推論依據</div>
+    • SCORE2 4.8%，≥2% 且 <10% → Moderate risk
+  </div><div class="drivers-block">
+      <div class="drivers-label">SCORE2 主要貢獻因子</div>
+      <div class="drivers-chips"><span class="driver-chip">抽菸</span><span class="driver-chip">TC 260 mg/dL</span></div>
+    </div>"
+`;
+
+exports[`只有 TC/HDL/TG（Friedewald） > 健保給付 1`] = `
+"<div class="nhi-section"><div class="nhi-section-title">降膽固醇藥物（Statin）</div><div class="coverage-item not-covered">
+    <span class="coverage-icon">❌</span>
+    <span class="coverage-text">
+      <strong>表一（新制）｜中風險（表一）</strong><br>
+      • ≥2 項心血管風險因子（年齡（55歲，女≥55）、早發冠心病家族史、抽菸） → 中風險<br>• LDL-C 未填，無法判斷（請先檢測完整血脂）<br>• 目標：LDL-C <115 mg/dL（次要目標 non-HDL-C <145 mg/dL，目前 210）<br>• 給藥前應有 3–6 個月生活型態改變；未達標再給中強度 statin<br>• 中強度 statin 治療 6–8 週未達標 → 高強度/最大耐受劑量，或合併 non-statin 治療<br>• 達標後每 6–12 個月追蹤血脂<br>• 心血管風險因子（3/6）：年齡（55歲，女≥55）、早發冠心病家族史、抽菸
+    </span>
+  </div><div class="coverage-item covered">
+    <span class="coverage-icon">✅</span>
+    <span class="coverage-text">
+      <strong>表二（舊制）｜第三類（≥2 個危險因子：年齡（55歲）、早發冠心病家族史、吸菸）</strong><br>
+      • TC 260 mg/dL ≥200 → 符合給付<br>• 目標：TC <200 mg/dL 或 LDL-C <130 mg/dL<br>• 需先有 3–6 個月非藥物治療
+      <br>• 表二危險因子（3/5）：年齡（55歲）、早發冠心病家族史、吸菸
+    </span>
+  </div><div class="nhi-note">
+    115/9/1 起<b>新舊制並行</b>：多數品項適用表一，附件2 清單所列品項仍只適用表二，開藥前先確認品項落在哪一張表。<br>
+    成大院內品項：<b>表一（新制）</b>Lipitor 40mg（atorvastatin）、Rosuvastatin 10mg、Dehypotin 40mg（pravastatin）、Zulitor 4mg（pitavastatin）、Linicor 20/500（lovastatin+niacin）；含 ezetimibe 者 Ezetrol 10mg、Tonvasca 2/10、Vytorin 20/10（皆 6–8 週制）
+    ｜<b>表二（舊制）</b>Crestor 20mg、Lescol XL 80mg（fluvastatin）、Livalo 2mg、Caduet 5/20 與 5/10（BC24392100／BC24391100）
+  </div></div><div class="nhi-section"><div class="nhi-section-title">降 TG 藥物（Fibrate / 魚油等）</div><div class="coverage-item not-covered">
+    <span class="coverage-icon">❌</span>
+    <span class="coverage-text">
+      <strong>降 TG 藥物</strong><br>
+      • 未達給付條件：TG 150 mg/dL <200<br>• 追蹤：第一年每 3–6 個月，第二年後至少每 6–12 個月
+    </span>
+  </div></div><div class="nhi-section"><div class="nhi-section-title">Ezetimibe（如 Ezetrol）</div><div class="coverage-item covered">
+    <span class="coverage-icon">✅</span>
+    <span class="coverage-text">
+      <strong>Ezetimibe</strong><br>
+      • 未使用 Statin（Statin 不耐受）→ 可單獨使用 Ezetimibe<br>• 條件：對 statin 發生無法耐受之藥物不良反應（如 Severe myalgia、Myositis）<br>• 適用診斷：原發性高膽固醇血症、HoFH、植物脂醇血症<br>• 成大品項 Ezetrol 10mg、複方 Vytorin 20/10、Tonvasca 2/10 皆適用 6–8 週新制（特定學名藥品項才需 3 個月）
+    </span>
+  </div>
+      <div class="quick-action-row">
+        <span class="quick-action-label">查健保給付規定</span>
+        <a href="/drugs?q=Ezetimibe" class="quick-action-chip">Ezetimibe</a>
+      </div>
+    </div><div class="nhi-section"><div class="nhi-section-title">PCSK9 抑制劑<br><small style="color:var(--color-text-muted);font-weight:400">Evolocumab（Repatha）/ Alirocumab（Praluent）</small></div><div class="coverage-item not-covered">
+    <span class="coverage-icon">❌</span>
+    <span class="coverage-text">
+      <strong>PCSK9 抑制劑</strong><br>
+      • 無臨床 ASCVD → 不符合 PCSK9 抑制劑給付（重大心血管事件後一年內才符合）
+    </span>
+  </div></div>"
+`;
+
+exports[`只有 TC/HDL/TG（Friedewald） > 台灣 2025 1`] = `
+"<div class="risk-badge risk-moderate">中度風險</div><div class="result-metric">
+    <span class="metric-label">LDL-C 目標</span>
+    <span class="metric-value target">< 115 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">non-HDL-C 目標</span>
+    <span class="metric-value target">< 145 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">達標狀況</span>
+    <span class="metric-value ">—</span>
+  </div><div class="result-metric">
+    <span class="metric-label">目前 non-HDL-C</span>
+    <span class="metric-value ">210 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">代謝症候群（2/5 項）</span>
+    <span class="metric-value ">未符合（2/5項）</span>
+  </div><div class="reasoning-box">
+    <div class="reasoning-label">推論依據</div>
+    • 心血管危險因子（3 項）：年齡（55歲，女≥55歲）、早發冠心病家族史、抽菸<br>• ≥2 項危險因子 → 中度風險
+  </div>"
+`;
+
+exports[`糖尿病合併高血壓男性 > AHA PREVENT 1`] = `
+"<div class="risk-badge risk-high">High risk（高度）</div><div class="score-display">
+      <div class="score-big score">15.7<small style="font-size:14px">%</small></div>
+      <div class="score-label">PREVENT-ASCVD 10年風險</div>
+    </div><div class="result-metric">
+    <span class="metric-label">LDL-C 目標</span>
+    <span class="metric-value target">< 70 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">non-HDL-C 目標</span>
+    <span class="metric-value target">< 100 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">目前 LDL-C</span>
+    <span class="metric-value ">150 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">達標狀況</span>
+    <span class="metric-value ">✗ 未達標（差 80 mg/dL）</span>
+  </div><div class="reasoning-box">
+    <div class="reasoning-label">推論依據</div>
+    • DM 40–75歲，PREVENT 15.7%，≥10% → High risk<br>• 目標：LDL-C <70 mg/dL，non-HDL-C <100 mg/dL
+  </div><div class="drivers-block">
+      <div class="drivers-label">PREVENT 主要貢獻因子</div>
+      <div class="drivers-chips"><span class="driver-chip">糖尿病</span><span class="driver-chip">SBP 148 mmHg</span><span class="driver-chip">HDL 38 mg/dL 偏低</span><span class="driver-chip">年齡 62 歲</span></div>
+    </div>"
+`;
+
+exports[`糖尿病合併高血壓男性 > ESC 1`] = `
+"<div class="risk-badge risk-high">High risk（高度）</div><div class="score-display">
+      <div class="score-big score">7.6<small style="font-size:14px">%</small></div>
+      <div class="score-label">SCORE2 10年 CVD 風險</div>
+    </div><div class="result-metric">
+    <span class="metric-label">LDL-C 目標</span>
+    <span class="metric-value target">< 70 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">non-HDL-C 目標</span>
+    <span class="metric-value target">< 100 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">目前 LDL-C</span>
+    <span class="metric-value ">150 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">達標狀況</span>
+    <span class="metric-value ">✗ 未達標（差 80 mg/dL）</span>
+  </div><div class="reasoning-box">
+    <div class="reasoning-label">推論依據</div>
+    • DM 無靶器官損傷，有額外危險因子 → High risk
+  </div><div class="drivers-block">
+      <div class="drivers-label">SCORE2 主要貢獻因子</div>
+      <div class="drivers-chips"><span class="driver-chip">SBP 148 mmHg</span><span class="driver-chip">HDL 38 mg/dL 偏低</span><span class="driver-chip">年齡 62 歲</span></div>
+    </div>"
+`;
+
+exports[`糖尿病合併高血壓男性 > 健保給付 1`] = `
+"<div class="nhi-section"><div class="nhi-section-title">降膽固醇藥物（Statin）</div><div class="coverage-item covered">
+    <span class="coverage-icon">✅</span>
+    <span class="coverage-text">
+      <strong>表一（新制）｜高風險（表一）</strong><br>
+      • 糖尿病 → 高風險<br>• 慢性腎臟病（UACR 45 mg/g，需持續 ≥3 個月） → 高風險<br>• LDL-C 150 mg/dL ≥100 → 符合起始治療條件<br>• 目標：LDL-C <100 mg/dL（次要目標 non-HDL-C <130 mg/dL，目前 192）<br>• 起始治療：中至高強度 statin 或合併 ezetimibe（與風險因子處置並行）<br>• 起始 6–8 週後追蹤；未達標 → 高強度/最大耐受 statin ± non-statin（ezetimibe、PCSK9 單抗、siRNA、ATP citrate lyase 抑制劑）<br>• 更動治療 1–3 個月內追蹤；達標後每 6 個月追蹤血脂<br>• 心血管風險因子（4/6）：高血壓、年齡（62歲，男≥45）、HDL-C 38 mg/dL（男<40/女<50）、代謝症候群（5/5 項）
+    </span>
+  </div><div class="coverage-item covered">
+    <span class="coverage-icon">✅</span>
+    <span class="coverage-text">
+      <strong>表二（舊制）｜第二類（心血管疾病或糖尿病）</strong><br>
+      • TC 230 mg/dL ≥160 或 LDL-C 150 mg/dL ≥100 → 符合給付<br>• 目標：TC <160 mg/dL 或 LDL-C <100 mg/dL<br>• 可與藥物治療並行（不需非藥物治療期）
+      <br>• 表二危險因子（3/5）：高血壓、年齡（62歲）、HDL-C 38 mg/dL <40
+    </span>
+  </div><div class="nhi-note">
+    115/9/1 起<b>新舊制並行</b>：多數品項適用表一，附件2 清單所列品項仍只適用表二，開藥前先確認品項落在哪一張表。<br>
+    成大院內品項：<b>表一（新制）</b>Lipitor 40mg（atorvastatin）、Rosuvastatin 10mg、Dehypotin 40mg（pravastatin）、Zulitor 4mg（pitavastatin）、Linicor 20/500（lovastatin+niacin）；含 ezetimibe 者 Ezetrol 10mg、Tonvasca 2/10、Vytorin 20/10（皆 6–8 週制）
+    ｜<b>表二（舊制）</b>Crestor 20mg、Lescol XL 80mg（fluvastatin）、Livalo 2mg、Caduet 5/20 與 5/10（BC24392100／BC24391100）
+  </div>
+      <div class="quick-action-row">
+        <span class="quick-action-label">查健保給付規定</span>
+        <a href="/drugs?q=Atorvastatin" class="quick-action-chip">Atorvastatin</a>
+        <a href="/drugs?q=Rosuvastatin" class="quick-action-chip">Rosuvastatin</a>
+        <a href="/drugs?q=Pitavastatin" class="quick-action-chip">Pitavastatin</a>
+        <a href="/drugs?q=Simvastatin"  class="quick-action-chip">Simvastatin</a>
+      </div>
+    </div><div class="nhi-section"><div class="nhi-section-title">降 TG 藥物（Fibrate / 魚油等）</div><div class="coverage-item covered">
+    <span class="coverage-icon">✅</span>
+    <span class="coverage-text">
+      <strong>降 TG 藥物</strong><br>
+      • TG 210 mg/dL ≥200 且（TC/HDL-C 6.1 >5 或 HDL-C 38 mg/dL <40）→ 符合給付<br>• 目標：TG <200 mg/dL<br>• 可與藥物治療並行（不需非藥物治療期）<br>• 追蹤：第一年每 3–6 個月，第二年後至少每 6–12 個月
+    </span>
+  </div></div><div class="nhi-section"><div class="nhi-section-title">Ezetimibe（如 Ezetrol）</div><div class="coverage-item covered">
+    <span class="coverage-icon">✅</span>
+    <span class="coverage-text">
+      <strong>Ezetimibe</strong><br>
+      • 未使用 Statin（Statin 不耐受）→ 可單獨使用 Ezetimibe<br>• 條件：對 statin 發生無法耐受之藥物不良反應（如 Severe myalgia、Myositis）<br>• 適用診斷：原發性高膽固醇血症、HoFH、植物脂醇血症<br>• 成大品項 Ezetrol 10mg、複方 Vytorin 20/10、Tonvasca 2/10 皆適用 6–8 週新制（特定學名藥品項才需 3 個月）
+    </span>
+  </div>
+      <div class="quick-action-row">
+        <span class="quick-action-label">查健保給付規定</span>
+        <a href="/drugs?q=Ezetimibe" class="quick-action-chip">Ezetimibe</a>
+      </div>
+    </div><div class="nhi-section"><div class="nhi-section-title">PCSK9 抑制劑<br><small style="color:var(--color-text-muted);font-weight:400">Evolocumab（Repatha）/ Alirocumab（Praluent）</small></div><div class="coverage-item not-covered">
+    <span class="coverage-icon">❌</span>
+    <span class="coverage-text">
+      <strong>PCSK9 抑制劑</strong><br>
+      • 無臨床 ASCVD → 不符合 PCSK9 抑制劑給付（重大心血管事件後一年內才符合）
+    </span>
+  </div></div>"
+`;
+
+exports[`糖尿病合併高血壓男性 > 台灣 2025 1`] = `
+"<div class="risk-badge risk-high">高度風險</div><div class="result-metric">
+    <span class="metric-label">LDL-C 目標</span>
+    <span class="metric-value target">< 100 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">non-HDL-C 目標</span>
+    <span class="metric-value target">< 130 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">目前 LDL-C</span>
+    <span class="metric-value ">150 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">達標狀況</span>
+    <span class="metric-value ">✗ 未達標（差 50 mg/dL）</span>
+  </div><div class="result-metric">
+    <span class="metric-label">目前 non-HDL-C</span>
+    <span class="metric-value ">192 mg/dL</span>
+  </div><div class="result-metric">
+    <span class="metric-label">代謝症候群（5/5 項）</span>
+    <span class="metric-value ">✓ 符合（≥3項）</span>
+  </div><div class="reasoning-box">
+    <div class="reasoning-label">推論依據</div>
+    • 糖尿病 → 高風險<br>• 慢性腎臟病（UACR 45 mg/g）→ 高風險
+  </div>"
+`;
