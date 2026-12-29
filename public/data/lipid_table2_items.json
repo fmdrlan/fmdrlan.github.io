@@ -187,7 +187,7 @@
   {
     "ingredient": "atorvastatin",
     "code": "AC55272100",
-    "name": "Atorva film-coated tablets 10mg \"Standard\" (atorvastatin)"
+    "name": "Atorva film-coated tablets 10mg \"Standard\"(atorvastatin)"
   },
   {
     "ingredient": "atorvastatin",
@@ -232,7 +232,7 @@
   {
     "ingredient": "atorvastatin",
     "code": "AC57805100",
-    "name": "Atorva F.C. tab. 20mg \"Standard\" (atorvastatin)"
+    "name": "Atorva F.C. tab. 20mg \"Standard\"(atorvastatin)"
   },
   {
     "ingredient": "atorvastatin",
@@ -313,11 +313,6 @@
     "ingredient": "atorvastatin",
     "code": "AC52301100",
     "name": "Lipiminus F.C tablets 40mg"
-  },
-  {
-    "ingredient": "atorvastatin",
-    "code": "AC57930100",
-    "name": "Atova F.C. tablets 10mg \"Yu Sheng\""
   },
   {
     "ingredient": "atorvastatin",
@@ -486,18 +481,8 @@
   },
   {
     "ingredient": "pitavastatin",
-    "code": "BC25350100",
-    "name": "Livalo tablets 2mg"
-  },
-  {
-    "ingredient": "pitavastatin",
     "code": "AA58648100",
     "name": "Pitarty F.C. tablets 2mg"
-  },
-  {
-    "ingredient": "pitavastatin",
-    "code": "BC27002100",
-    "name": "Livalo OD tablets 2mg"
   },
   {
     "ingredient": "pitavastatin",
@@ -555,7 +540,7 @@
     "name": "Lavitol film coated tablets 4mg"
   },
   {
-    "ingredient": "pravastatin及fenofibrate複方",
+    "ingredient": "pravastati及fenofibrate複方",
     "code": "BC26169100",
     "name": "Pravafen 40mg/160mg hard capsules"
   },
