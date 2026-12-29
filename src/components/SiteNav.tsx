@@ -1,7 +1,7 @@
 import { Home, Search, FlaskConical, TrendingUp, Syringe, Scale, Weight, BookOpen, Bone, Pill } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import { Link, useRouterState } from '@tanstack/react-router'
-import type { ReactNode } from 'react'
+import { useEffect, useRef, type ReactNode } from 'react'
 
 type NavItem = { href: string; label: string; icon: LucideIcon }
 
@@ -24,15 +24,17 @@ function isReactRoute(href: string) {
 function NavLink({
   href,
   className,
+  current,
   children,
 }: {
   href: string
   className: string
+  current?: boolean
   children: ReactNode
 }) {
   if (isReactRoute(href)) {
     return (
-      <Link to={href} className={className}>
+      <Link to={href} className={className} aria-current={current ? 'page' : undefined}>
         {children}
       </Link>
     )
@@ -46,9 +48,19 @@ function NavLink({
 
 export function SiteNav() {
   const pathname = useRouterState({ select: (s) => s.location.pathname })
+  const navRef = useRef<HTMLElement>(null)
+
+  // 手機上選單會橫向捲動，把目前所在的項目捲到可見範圍中間
+  useEffect(() => {
+    const nav = navRef.current
+    const active = nav?.querySelector<HTMLElement>('[aria-current="page"]')
+    if (!nav || !active) return
+    nav.scrollLeft = active.offsetLeft - (nav.clientWidth - active.offsetWidth) / 2
+  }, [pathname])
 
   return (
     <nav
+      ref={navRef}
       aria-label="主選單"
       className="sticky top-0 z-50 flex overflow-x-auto border-b border-border bg-bg2 px-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
     >
@@ -66,6 +78,7 @@ export function SiteNav() {
           <NavLink
             key={item.href}
             href={item.href}
+            current={isActive}
             className={`flex items-center gap-[7px] whitespace-nowrap border-b-2 px-4 pt-3 pb-2.5 text-sm no-underline transition-colors ${
               isActive
                 ? 'border-accent text-accent'

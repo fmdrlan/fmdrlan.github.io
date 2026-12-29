@@ -38,7 +38,7 @@ function LipidPage() {
         </div>
 
         <Tabs defaultValue="full" className="gap-6">
-          <TabsList variant="line" className="w-full justify-start border-b border-border">
+          <TabsList variant="line" className="w-full justify-start overflow-x-auto overflow-y-hidden border-b border-border">
             <TabsTrigger value="full" className="flex-none">
               完整版（3 大指引 + 健保）
             </TabsTrigger>
@@ -209,7 +209,7 @@ function FullVersion() {
           <PasteButton onClick={() => setLisOpen(true)} />
         </div>
 
-        <div className="grid grid-cols-[repeat(auto-fill,minmax(160px,1fr))] gap-x-4 gap-y-3">
+        <div className="grid grid-cols-2 gap-x-3 gap-y-3 sm:grid-cols-[repeat(auto-fill,minmax(160px,1fr))] sm:gap-x-4">
           {/* 基本資料 */}
           <SectionLabel>基本資料</SectionLabel>
           <NumField label="年齡" unit="歲" value={f.age} onChange={(v) => set('age', v)} placeholder="例：65" />
@@ -444,7 +444,7 @@ function SimpleVersion() {
           <PasteButton onClick={() => setLisOpen(true)} />
         </div>
 
-        <div className="grid grid-cols-[repeat(auto-fill,minmax(160px,1fr))] gap-x-4 gap-y-3">
+        <div className="grid grid-cols-2 gap-x-3 gap-y-3 sm:grid-cols-[repeat(auto-fill,minmax(160px,1fr))] sm:gap-x-4">
           <SectionLabel>基本資料</SectionLabel>
           <NumField label="年齡" unit="歲" value={f.age} onChange={(v) => set('age', v)} placeholder="例：65" />
           <Toggle label="性別" value={f.sex} onChange={(v) => set('sex', v as Sex)} options={[{ v: 'M', l: '男' }, { v: 'F', l: '女' }]} />
@@ -703,7 +703,7 @@ function InfoTip({ tip }: { tip: string }) {
       >
         !
       </button>
-      <span className="pointer-events-none absolute bottom-full left-1/2 z-[9999] mb-2 w-[280px] max-w-[calc(100vw-32px)] -translate-x-1/2 rounded-lg border border-accent/30 bg-[#1c2740] px-3 py-2 text-[13px] font-normal leading-relaxed text-text opacity-0 shadow-[0_4px_20px_rgba(0,0,0,0.55)] transition-opacity duration-150 group-hover:opacity-100 group-focus-within:opacity-100">
+      <span className="pointer-events-none absolute bottom-full left-1/2 z-[9999] mb-2 w-[280px] max-w-[calc(100vw-32px)] -translate-x-1/2 rounded-lg border border-accent/30 bg-[#1c2740] px-3 py-2 text-[13px] font-normal leading-relaxed text-text hidden shadow-[0_4px_20px_rgba(0,0,0,0.55)] group-hover:block group-focus-within:block">
         {tip}
       </span>
     </span>
