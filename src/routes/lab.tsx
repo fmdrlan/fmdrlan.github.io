@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any -- lab-engine 的解析結果本身就是 any[]，此處沿用 */
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { createFileRoute } from '@tanstack/react-router'
 import { ChevronDown, Copy } from 'lucide-react'

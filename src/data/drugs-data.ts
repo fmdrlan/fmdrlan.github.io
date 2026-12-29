@@ -12,16 +12,6 @@ export type Drug = {
   is_appendix?: boolean
 }
 
-export type DrugItem = {
-  code: string
-  name_en: string
-  name_zh?: string
-  ingredient?: string
-  atc?: string
-  section?: string
-  section_link?: string
-}
-
 export const TIPS = [
   'Pregabalin', 'Tramadol', 'PPI', 'SGLT2', '類風濕', '糖尿病',
   'Adalimumab', '干擾素', 'Gabapentin', 'GLP-1', '生物製劑', 'semaglutide',

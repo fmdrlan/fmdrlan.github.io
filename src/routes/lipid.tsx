@@ -154,6 +154,7 @@ function FullVersion() {
     }
     const sex = params.get('sex')
     if (sex && (sex.toUpperCase() === 'M' || sex.toUpperCase() === 'F')) patch.sex = sex.toUpperCase() as Sex
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- 只在首次載入時匯入 URL 參數
     if (Object.keys(patch).length) setF((p) => ({ ...p, ...patch }))
     window.history.replaceState(null, '', window.location.pathname)
   }, [])
@@ -838,6 +839,7 @@ function LisPasteModal({
   const parsed = useMemo(() => (text.trim() ? parseLisPaste(text) : null), [text])
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- 對話框關閉時清空貼上內容
     if (!open) setText('')
   }, [open])
 

@@ -13,7 +13,7 @@ Requires Node 22 + pnpm.
 ```bash
 pnpm dev        # http://localhost:5173 (vite.config allowedHosts permits .trycloudflare.com; restart dev after editing config)
 pnpm build      # tsc -b && vite build && cp dist/index.html dist/404.html
-pnpm lint       # eslint . (≈18 known errors remain: `any` in lab.tsx, set-state-in-effect)
+pnpm lint       # eslint .
 pnpm preview
 ```
 
@@ -26,8 +26,6 @@ There is no test suite. Python (`requirements.txt`, plus `curl_cffi` in CI) is o
 **Engines vs UI**: clinical logic lives in pure TS modules in `src/lib/*-engine.ts` (lab, lipid, obesity, meds, osteoporosis-intake) and static data in `src/data/` and `src/lib/*-data.ts`. Routes are the UI layer on top. Engines were ported line-for-line from an earlier non-React version, so keep logic changes deliberate and separate from UI changes.
 
 **Runtime JSON in `public/data/`**: several tools `fetch('/data/*.json')` at runtime (lab: `lab_dict.json` + `dx_rules.json`; drugs: `drugs.json`, `lipid_table2_items.json`; compare: `sglt2.json`/`glp1.json`; journals: `journals.json`, `cdc_news.json`). Editing these JSON files takes effect directly — there is no embed/sync step.
-
-`/drugs` also tries to fetch `/data/drug_items.json` (per-section drug item list, powers the "本章適用藥品" panel and item-search fallback); no pipeline produces it, so it 404s and that feature is dormant.
 
 **SPA on GitHub Pages**: build copies `dist/index.html` to `dist/404.html` so deep links like `/drugs` load the app (HTTP status is 404 on those; expected).
 

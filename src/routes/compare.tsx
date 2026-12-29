@@ -84,6 +84,7 @@ function ComparePage() {
 
   useEffect(() => {
     let cancelled = false
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- 切換藥物類別時先清空舊資料
     setData(null)
     setLoadError(null)
     ;(async () => {

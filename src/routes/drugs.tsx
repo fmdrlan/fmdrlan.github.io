@@ -5,7 +5,7 @@ import { Search, X, Copy, Check, Link2, MessageSquare, ChevronDown } from 'lucid
 import { SiteNav } from '@/components/SiteNav'
 import { Section261, type Table2Item } from '@/components/drugs/Section261'
 import { Input } from '@/components/ui/input'
-import { TIPS, type Drug, type DrugItem, type DrugBlock } from '@/data/drugs-data'
+import { TIPS, type Drug, type DrugBlock } from '@/data/drugs-data'
 import {
   getSearchTerms,
   termMatches,
@@ -38,7 +38,6 @@ function DrugsPage() {
   const navigate = useNavigate()
 
   const [allDrugs, setAllDrugs] = useState<Drug[]>([])
-  const [drugItems, setDrugItems] = useState<DrugItem[]>([])
   const [table2Items, setTable2Items] = useState<Table2Item[]>([])
   const [query, setQuery] = useState(urlQuery ?? '')
   const [debouncedQuery, setDebouncedQuery] = useState(urlQuery ?? '')
@@ -86,15 +85,13 @@ function DrugsPage() {
         return
       }
 
-      const [items, t2, ver, chk] = await Promise.all([
-        fetchJson<DrugItem[]>('/data/drug_items.json'),
+      const [t2, ver, chk] = await Promise.all([
         fetchJson<Table2Item[]>('/data/lipid_table2_items.json'),
         fetchText('/data/last_version.txt'),
         fetchText('/data/last_check.txt'),
       ])
       if (cancelled) return
 
-      if (items) setDrugItems(items)
       if (t2) setTable2Items(t2)
       if (ver) {
         const v = ver.trim()
@@ -146,33 +143,6 @@ function DrugsPage() {
     })
   }, [allDrugs])
 
-  const itemFuse = useMemo(() => {
-    if (!drugItems.length) return null
-    return new Fuse(drugItems, {
-      keys: [
-        { name: 'name_zh', weight: 0.4 },
-        { name: 'name_en', weight: 0.4 },
-        { name: 'ingredient', weight: 0.15 },
-        { name: 'atc', weight: 0.05 },
-      ],
-      threshold: 0.3,
-      includeScore: true,
-      minMatchCharLength: 2,
-      ignoreLocation: true,
-    })
-  }, [drugItems])
-
-  const itemsBySection = useMemo(() => {
-    const map = new Map<string, DrugItem[]>()
-    for (const it of drugItems) {
-      if (!it.section) continue
-      const arr = map.get(it.section) ?? []
-      arr.push(it)
-      map.set(it.section, arr)
-    }
-    return map
-  }, [drugItems])
-
   // ── Search ──
   const results = useMemo<Drug[]>(() => {
     if (!debouncedQuery || !drugFuse) return []
@@ -200,37 +170,8 @@ function DrugsPage() {
       }
     }
 
-    // Section fallback via item search
-    if (itemFuse && merged.length < 5) {
-      const itemHits = itemFuse.search(debouncedQuery, { limit: 10 })
-      for (const r of itemHits) {
-        const sec = r.item.section
-        if (!sec) continue
-        const candidates = [sec]
-        const parts = sec.split('.')
-        for (let i = parts.length - 1; i >= 2; i--) {
-          candidates.push(parts.slice(0, i).join('.'))
-        }
-        for (const c of candidates) {
-          const matched = allDrugs.filter((d) => {
-            if (d.is_appendix || seen.has(d.id)) return false
-            const m = d.title.match(/^([\d.]+?)\.?(?=\D|$)/)
-            if (!m) return false
-            return m[1].replace(/\.$/, '') === c
-          })
-          if (matched.length > 0) {
-            for (const d of matched) {
-              merged.push(d)
-              seen.add(d.id)
-            }
-            break
-          }
-        }
-      }
-    }
-
     return merged.slice(0, 100)
-  }, [debouncedQuery, allDrugs, drugFuse, itemFuse])
+  }, [debouncedQuery, allDrugs, drugFuse])
 
   // ── Keyboard shortcuts: / to focus, Esc to blur ──
   useEffect(() => {
@@ -315,7 +256,6 @@ function DrugsPage() {
                 expanded={expanded.has(drug.id)}
                 onToggle={() => toggleExpanded(drug.id)}
                 allDrugs={allDrugs}
-                itemsBySection={itemsBySection}
                 table2Items={table2Items}
                 dataVersion={versionRaw}
                 onRelatedClick={jumpToDrug}
@@ -443,7 +383,6 @@ function DrugCard({
   expanded,
   onToggle,
   allDrugs,
-  itemsBySection,
   table2Items,
   dataVersion,
   onRelatedClick,
@@ -453,7 +392,6 @@ function DrugCard({
   expanded: boolean
   onToggle: () => void
   allDrugs: Drug[]
-  itemsBySection: Map<string, DrugItem[]>
   table2Items: Table2Item[]
   dataVersion: string
   onRelatedClick: (id: Drug['id']) => void
@@ -509,7 +447,6 @@ function DrugCard({
             <Blocks blocks={drug.blocks} fallbackContent={drug.content} query={query} />
           )}
           <CopyButton drug={drug} />
-          <SectionItems drug={drug} itemsBySection={itemsBySection} />
           <RelatedDrugs drug={drug} allDrugs={allDrugs} onClick={onRelatedClick} />
         </div>
       )}
@@ -601,86 +538,6 @@ function CopyButton({ drug }: { drug: Drug }) {
       {copied ? <Check className="h-3.5 w-3.5" strokeWidth={1.8} /> : <Copy className="h-3.5 w-3.5" strokeWidth={1.8} />}
       <span>{copied ? '已複製' : '複製條文'}</span>
     </button>
-  )
-}
-
-function SectionItems({
-  drug,
-  itemsBySection,
-}: {
-  drug: Drug
-  itemsBySection: Map<string, DrugItem[]>
-}) {
-  if (!drug.title) return null
-  const fullSection = getSectionFromTitle(drug.title)
-  if (!fullSection) return null
-
-  const tries = [fullSection]
-  const parts = fullSection.split('.')
-  for (let i = parts.length - 1; i >= 2; i--) {
-    tries.push(parts.slice(0, i).join('.'))
-  }
-  let items: DrugItem[] = []
-  let matchedSection = fullSection
-  for (const s of tries) {
-    if (itemsBySection.has(s)) {
-      items = itemsBySection.get(s)!
-      matchedSection = s
-      break
-    }
-  }
-  if (items.length === 0) return null
-
-  const MAX = 20
-  const shown = items.slice(0, MAX)
-  const more = items.length - shown.length
-  const isSubsection = matchedSection !== fullSection
-
-  return (
-    <div className="mt-4 border-t border-border pt-3.5">
-      <div className="mb-2 flex items-center gap-1.5 text-xs text-text-muted">
-        📋 本章適用藥品
-        <span className="rounded-full bg-surface2 px-1.5 py-[1px] font-mono text-[11px] text-text-muted">
-          {items.length} 筆
-        </span>
-        {isSubsection && (
-          <span className="text-[11px] text-text-light">（對應章節 {matchedSection}，本章 + 子章節）</span>
-        )}
-      </div>
-      <div className="max-h-[280px] overflow-y-auto rounded-md border border-border bg-black/[0.18] px-2 py-1.5">
-        {shown.map((it, i) => (
-          <div
-            key={`${it.code}-${i}`}
-            className="flex items-center gap-2 border-b border-white/[0.03] border-dashed px-1 py-1 text-xs last:border-b-0"
-          >
-            <span className="min-w-[96px] flex-shrink-0 font-mono text-text-light">{it.code}</span>
-            <span className="flex flex-1 flex-col gap-px">
-              <span className="text-text">{it.name_en}</span>
-              {it.name_zh && <span className="text-[11px] text-text-muted">{it.name_zh}</span>}
-            </span>
-            {it.atc && (
-              <span className="flex-shrink-0 rounded border border-accent/30 bg-accent/10 px-1.5 font-mono text-[10.5px] text-accent">
-                {it.atc}
-              </span>
-            )}
-            {it.section_link && (
-              <a
-                href={it.section_link}
-                target="_blank"
-                rel="noopener"
-                title="健保署原始連結"
-                className="flex-shrink-0 rounded px-1 py-0.5 text-text-muted no-underline hover:bg-accent-dim hover:text-accent"
-              >
-                ↗
-              </a>
-            )}
-          </div>
-        ))}
-        {more > 0 && (
-          <div className="py-1.5 text-center text-[11px] text-text-light">…還有 {more} 筆未顯示</div>
-        )}
-      </div>
-    </div>
   )
 }
 
